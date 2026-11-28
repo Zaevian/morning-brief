@@ -1,92 +1,12 @@
 {
   "mode": "weekend",
   "range": {
-    "start": "2026-11-27",
+    "start": "2026-11-28",
     "end": "2026-11-29",
-    "label": "Fri–Sun, Nov 27–29, 2026"
+    "label": "Sat–Sun, Nov 28–29, 2026"
   },
-  "updatedNote": "Weekend from Chika: Fri Nov 27 to Sun Nov 29, Tallahassee and nearby. Diablo added event-page photos on Friday morning.",
+  "updatedNote": "Weekend from Chika, refreshed Saturday morning by Diablo: past Friday events removed, Sat Nov 28 and Sun Nov 29 remain.",
   "events": [
-    {
-      "id": "fri-fsu-vs-florida-2026-11-27",
-      "title": "FSU vs. Florida",
-      "day": "Fri",
-      "date": "2026-11-27",
-      "startTime": "3:30 PM",
-      "venue": "Doak S. Campbell Stadium",
-      "hook": "Rivalry game moved to Friday; Senior Day, sold out, on ABC",
-      "url": "https://seminoles.com/game-center/16684",
-      "imageUrl": "https://seminoles.com/images/logos/site/site.png",
-      "tags": [
-        "sports",
-        "football",
-        "FSU"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-official-rivalry-afterparty-2026-11-27",
-      "title": "Official Rivalry AfterParty",
-      "day": "Fri",
-      "date": "2026-11-27",
-      "startTime": "10:00 PM",
-      "venue": "Bajas",
-      "hook": "Free post-game party after FSU vs. UF",
-      "url": "https://www.eventbrite.com/e/the-official-rivalry-afterparty-fsu-vs-uf-at-bajas-tickets-2004803080983",
-      "imageUrl": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198476781%252F145090274921%252F1%252Foriginal.20261122-094301%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.519%26fp-y%3D0.664%26s%3D557bdb80c006ab52dff37461356f56fd&w=940&q=75",
-      "tags": [
-        "nightlife",
-        "party"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-apalachicola-downtown-christmas-celebration-2026-11-27",
-      "title": "Apalachicola Downtown Christmas Celebration",
-      "day": "Fri",
-      "date": "2026-11-27",
-      "startTime": "3:30–9:30 PM",
-      "venue": "Downtown Apalachicola",
-      "hook": "Luminaries, carolers and late shopping on the coast",
-      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/11/26/top-5-things-to-do-tallahassee-holiday-lights-shopping-and-more/92860042007/",
-      "imageUrl": null,
-      "tags": [
-        "holiday",
-        "day-trip",
-        "festival"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-public-address-2026-11-27",
-      "title": "Public Address",
-      "day": "Fri",
-      "date": "2026-11-27",
-      "startTime": "7–10 PM",
-      "venue": "The Getaway Grille and Bar",
-      "hook": "Live local band",
-      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/11/26/top-5-things-to-do-tallahassee-holiday-lights-shopping-and-more/92860042007/",
-      "imageUrl": null,
-      "tags": [
-        "live-music"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-maurice-mangum-2026-11-27",
-      "title": "Maurice Mangum",
-      "day": "Fri",
-      "date": "2026-11-27",
-      "startTime": "6–9 PM",
-      "venue": "Eve on Adams",
-      "hook": "Live music downtown",
-      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/11/26/top-5-things-to-do-tallahassee-holiday-lights-shopping-and-more/92860042007/",
-      "imageUrl": null,
-      "tags": [
-        "live-music"
-      ],
-      "sample": false
-    },
     {
       "id": "sat-tallahassee-downtown-market-season-finale-2026-11-28",
       "title": "Tallahassee Downtown Market (season finale)",
@@ -231,6 +151,23 @@
       "sample": false
     },
     {
+      "id": "sat-oven-park-holiday-lights-2026-11-28",
+      "title": "Oven Park Holiday Lights",
+      "day": "Sat",
+      "date": "2026-11-28",
+      "startTime": "5:30–11 PM",
+      "venue": "Dorothy B. Oven Park",
+      "hook": "Free nightly lights display through Jan 1",
+      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
+      "imageUrl": null,
+      "tags": [
+        "holiday",
+        "outdoor",
+        "free"
+      ],
+      "sample": false
+    },
+    {
       "id": "sun-sun-day-market-2026-11-29",
       "title": "Sun Day Market",
       "day": "Sun",
@@ -275,40 +212,6 @@
       "tags": [
         "workshop",
         "food"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-oven-park-holiday-lights-2026-11-27",
-      "title": "Oven Park Holiday Lights",
-      "day": "Fri",
-      "date": "2026-11-27",
-      "startTime": "5:30–11 PM",
-      "venue": "Dorothy B. Oven Park",
-      "hook": "Free nightly lights display through Jan 1",
-      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
-      "imageUrl": null,
-      "tags": [
-        "holiday",
-        "outdoor",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-oven-park-holiday-lights-2026-11-28",
-      "title": "Oven Park Holiday Lights",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "5:30–11 PM",
-      "venue": "Dorothy B. Oven Park",
-      "hook": "Free nightly lights display through Jan 1",
-      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
-      "imageUrl": null,
-      "tags": [
-        "holiday",
-        "outdoor",
-        "free"
       ],
       "sample": false
     },
