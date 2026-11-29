@@ -1,7 +1,7 @@
 {
-  "greeting": "Good morning, Zae. Saturday opens with your supplement routine, a clear calendar, and the Carnival Legend sailing from Tampa just 15 days away.",
-  "date": "2026-11-28",
-  "dateDisplay": "Saturday, November 28, 2026",
+  "greeting": "Good morning, Zae. Sunday is calm with your supplement routine on schedule, and the Carnival Legend sails from Tampa in 14 days.",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, November 29, 2026",
   "calendar": {
     "note": "No fixed appointments today beyond your supplement routine.",
     "events": [
@@ -24,8 +24,8 @@
     "body": "A+ Academy fixes are ready and still waiting on Zae's go in Miyuki's chat. The answer-key rebalance also waits for his yes."
   },
   "tip": {
-    "title": "Make it a calm Saturday",
-    "body": "Drink water early, eat a real breakfast, and take a short walk before the afternoon supplements, since steady habits now keep you in great shape for December 13."
+    "title": "Ease into the week",
+    "body": "Drink water early, eat a proper breakfast, and lay out anything you need for Monday tonight, so the week starts smoothly with the cruise two weeks away."
   },
   "cruise": {
     "name": "Carnival Legend",
@@ -40,7 +40,7 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-11-28T06:58:00-05:00",
+    "asOf": "2026-11-29T06:58:00-05:00",
     "views": {
       "last24h": null,
       "last7d": null
@@ -49,7 +49,7 @@
     "note": "Tracking is not ready yet: counts are left blank rather than guessed."
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, 15 days out. April 12, 2027 Paradise is also booked."
+    "cruiseNote": "Carnival Legend sails from Tampa December 13, 14 days out. April 12, 2027 Paradise is also booked."
   },
   "surprise": {
     "kind": "on-this-day",
