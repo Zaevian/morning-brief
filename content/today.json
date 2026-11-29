@@ -52,19 +52,19 @@
     "cruiseNote": "Carnival Legend sails from Tampa December 13, 15 days out. April 12, 2027 Paradise is also booked."
   },
   "surprise": {
-    "kind": "port",
-    "eyebrow": "Legend port preview · Saturday, November 28, 2026",
-    "title": "Your Grand Bahama stop opened just 16 months ago, and Shaq was there on day one",
-    "body": "Your Grand Bahama stop on the Legend is Carnival's newest beach destination, set midweek on most published itineraries (December 16, though a couple of sources swap it with Half Moon Cay, so confirm in the Hub app). It is not a separate private island; it sits on the south coast of Grand Bahama, built only for Carnival guests and staffed by locals. Carnival Vista was the first ship to call on Saturday, July 19, 2025, and Chief Fun Officer Shaquille O'Neal opened the basketball courts in person, signing balls for guests. The pier started with two berths and a 2026 expansion, finished ahead of schedule in June, added two more, so up to four ships now tie up and you walk straight off with no tender. Inside are five themed portals around Paradise Plaza and its Suncastle slide tower, a mile-long beach, two big freshwater lagoons, and more than 30 places to eat. The money plan for a $0 day: one Island Eats meal is included, plus chairs, umbrellas, trams and the lagoons, but after that even water and soda are charged with about a 20% service charge, the whole place is cashless, and the Suncastle slides may carry a fee, so leave cash aboard and set a Sail & Sign cap. Back home today it stays dry and mostly cloudy, topping out near 65. Fifteen days until you sail on December 13.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Celebration_Key_Sand_Castle_2026.jpg/1280px-Celebration_Key_Sand_Castle_2026.jpg",
+    "kind": "on-this-day",
+    "eyebrow": "On this day · Sunday, November 29, 2026",
+    "title": "Pong turns 54 today, and its first breakdown was a coin box stuffed with quarters",
+    "body": "Atari released Pong to arcades on November 29, 1972, and it became the first commercially successful video game. It began as a training exercise: Nolan Bushnell asked new hire Allan Alcorn to build a simple ping-pong game, and the result surprised Bushnell and Ted Dabney so much that they decided to sell it. Alcorn built it from transistor-transistor logic chips rather than software, split each paddle into eight segments so the outer edges send the ball off at sharper angles, and made the ball speed up the longer a rally lasted. When Bushnell asked for a roaring crowd, Alcorn had no room for that circuitry, so he pulled the famous beeps straight out of the TV's sync generator. The prototype was a $75 Hitachi black-and-white set in a four-foot wooden cabinet, placed in Andy Capp's Tavern in August 1972. A few days later the bar called to say it was broken; the coin mechanism had simply overflowed with quarters. Atari passed 8,000 cabinets by the end of 1974, and a home version sold through Sears for Christmas 1975. It now sits in the Smithsonian collection. A nice A+ thought for the day: every sound and bounce in that game was hardware, not code. Back home it stays overcast and mild, near 67 this afternoon with about a 43% rain chance and sunset at 5:36 PM. Fourteen days until the Legend sails from Tampa on December 13.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Signed_Pong_Cabinet.jpg/800px-Signed_Pong_Cabinet.jpg",
     "link": {
-      "label": "Read the opening-day story",
-      "url": "https://www.carnivalcorp.com/carnival-vista-unlocks-celebration-key-with-a-slam-dunk/"
+      "label": "Read the full Pong story",
+      "url": "https://en.wikipedia.org/wiki/Pong"
     },
     "source": {
-      "label": "Carnival Corporation newsroom; Cruise Turtle pier report; The Carnival Cruise Blog guide; NWS Tallahassee forecast. Photo: Samuel Felinton Photography, CC BY 4.0, Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Celebration_Key_Sand_Castle_2026.jpg"
+      "label": "Wikipedia (Pong); Open-Meteo forecast. Photo: Chris Rand, CC BY-SA 3.0, Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg"
     },
-    "accent": "#0e7c86"
+    "accent": "#1f8a3b"
   }
 }
