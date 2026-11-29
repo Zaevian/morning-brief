@@ -1,172 +1,12 @@
 {
   "mode": "weekend",
   "range": {
-    "start": "2026-11-28",
+    "start": "2026-11-29",
     "end": "2026-11-29",
-    "label": "Sat–Sun, Nov 28–29, 2026"
+    "label": "Sun, Nov 29, 2026"
   },
-  "updatedNote": "Weekend from Chika, refreshed Saturday morning by Diablo: past Friday events removed, Sat Nov 28 and Sun Nov 29 remain.",
+  "updatedNote": "Sunday refresh by Diablo: Saturday events removed, Sunday picks re-verified against their event pages.",
   "events": [
-    {
-      "id": "sat-tallahassee-downtown-market-season-finale-2026-11-28",
-      "title": "Tallahassee Downtown Market (season finale)",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "9 AM–1 PM",
-      "venue": "Ponce de Leon Park",
-      "hook": "Last market of the season: artists, makers, food trucks",
-      "url": "https://www.tlhdowntown.com/downtownmarket",
-      "imageUrl": "https://static1.squarespace.com/static/5ef648067e57953592260022/t/67a4dfd12f467309264e991b/1645195064858/Copy+of+Copy+of+Unnamed+Design+%28Facebook+Cover%29+%282%29.png?format=1500w",
-      "tags": [
-        "market",
-        "food",
-        "local"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-wandering-star-quilters-holiday-bazaar-2026-11-28",
-      "title": "Wandering Star Quilters Holiday Bazaar",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "9 AM–3 PM",
-      "venue": "Amicus Brewing Ventures",
-      "hook": "Handmade holiday shopping at a brewery",
-      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/11/26/top-5-things-to-do-tallahassee-holiday-lights-shopping-and-more/92860042007/",
-      "imageUrl": null,
-      "tags": [
-        "market",
-        "holiday"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-pastries-poinsettias-pop-up-market-2026-11-28",
-      "title": "Pastries & Poinsettias + Pop-Up Market",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "11 AM–1 PM (market until 4 PM)",
-      "venue": "LeMoyne Arts",
-      "hook": "Pastries, poinsettia cocktails, Hot Tamale live on the porch",
-      "url": "https://tallahasseearts.org/event/lemoyne-arts-pastries-poinsettias-with-pop-up-market/",
-      "imageUrl": null,
-      "tags": [
-        "arts",
-        "market",
-        "live-music"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-tallytrad-and-deja-blu-2026-11-28",
-      "title": "TallyTrad and Deja Blu",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "3–9 PM",
-      "venue": "Amicus Brewing Ventures",
-      "hook": "An afternoon into evening of live music",
-      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/11/26/top-5-things-to-do-tallahassee-holiday-lights-shopping-and-more/92860042007/",
-      "imageUrl": null,
-      "tags": [
-        "live-music"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-sapian-2026-11-28",
-      "title": "SAPIAN",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "4:00 PM",
-      "venue": "The Garden at Potbelly's",
-      "hook": "Ticketed garden show on College Ave",
-      "url": "https://www.pigtally.com/tickets",
-      "imageUrl": "https://static.wixstatic.com/media/f80e9e_987e1a2cfd41445e957722f34ebc0072%7Emv2.png/v1/fit/w_2500,h_1330,al_c/f80e9e_987e1a2cfd41445e957722f34ebc0072%7Emv2.png",
-      "tags": [
-        "live-music",
-        "venue"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-night-prowl-2026-11-28",
-      "title": "Night Prowl",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "6–7:30 PM",
-      "venue": "Tallahassee Museum",
-      "hook": "Guided night tour of nocturnal animals, $16",
-      "url": "https://tallahasseemuseum.org/events/night-prowl-2/",
-      "imageUrl": "https://tallahasseemuseum.org/wp-content/uploads/2020/10/OWLadjusted.jpg",
-      "tags": [
-        "outdoor",
-        "nature"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-toys-for-tots-party-hot-tamale-lee-c-payton-the--2026-11-28",
-      "title": "Toys for Tots Party: Hot Tamale + Lee C. Payton & the LCP Band",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "7:00 PM",
-      "venue": "Bird's Oyster Shack",
-      "hook": "No cover; bring an unwrapped toy",
-      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/11/26/top-5-things-to-do-tallahassee-holiday-lights-shopping-and-more/92860042007/",
-      "imageUrl": null,
-      "tags": [
-        "live-music",
-        "charity"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-stephen-hafer-2026-11-28",
-      "title": "Stephen Hafer",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "6–9 PM",
-      "venue": "The Getaway Grille and Bar",
-      "hook": "Live music on Allen Rd",
-      "url": "https://musiclocal.org/events/stephen-hafer-at-the-getaway-grille-and-bar-2026-11-28-30rwu3",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/MhNVuUUDtPCEEbZHqV2qrXvV1D0857T6L5FXDJccyP4/crop/ZXZlbnRzLzJkMzA2ZmRiLTdiYmUtNDJjOS1iOTJlLTFiYTVkNzJjZTZiOS5qcGVn?w=1200&h=630&y=0",
-      "tags": [
-        "live-music"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-jen-anders-solo-2026-11-28",
-      "title": "Jen Anders Solo",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "9 PM–12 AM",
-      "venue": "The Brass Tap Tallahassee",
-      "hook": "Late-night solo set",
-      "url": "https://jenandersmusic.com/event/6791079/786186724/jen-anders-solo-at-the-brass-tap-tallahassee",
-      "imageUrl": "https://images.zoogletools.com/s:bzglfiles/u/722399/baee6689eff609b8ffee5d247e99633b1c644260/original/jamlogo2-0.png/!!/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
-      "tags": [
-        "live-music"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-oven-park-holiday-lights-2026-11-28",
-      "title": "Oven Park Holiday Lights",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "startTime": "5:30–11 PM",
-      "venue": "Dorothy B. Oven Park",
-      "hook": "Free nightly lights display through Jan 1",
-      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
-      "imageUrl": null,
-      "tags": [
-        "holiday",
-        "outdoor",
-        "free"
-      ],
-      "sample": false
-    },
     {
       "id": "sun-sun-day-market-2026-11-29",
       "title": "Sun Day Market",
@@ -220,7 +60,7 @@
       "title": "Oven Park Holiday Lights",
       "day": "Sun",
       "date": "2026-11-29",
-      "startTime": "5:30–11 PM",
+      "startTime": "6–11 PM",
       "venue": "Dorothy B. Oven Park",
       "hook": "Free nightly lights display through Jan 1",
       "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
