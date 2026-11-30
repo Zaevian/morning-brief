@@ -1,74 +1,123 @@
 {
-  "mode": "weekend",
+  "mode": "week",
   "range": {
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "label": "Sun, Nov 29, 2026"
+    "start": "2026-11-30",
+    "end": "2026-12-03",
+    "label": "Mon-Thu, Nov 30-Dec 3, 2026"
   },
-  "updatedNote": "Sunday refresh by Diablo: Saturday events removed, Sunday picks re-verified against their event pages.",
+  "updatedNote": "Monday refresh by Diablo: a music-heavy week with FSU's PRISM showcase Tuesday, plus trivia, blues, and the Oven Park lights every night.",
   "events": [
     {
-      "id": "sun-sun-day-market-2026-11-29",
-      "title": "Sun Day Market",
-      "day": "Sun",
-      "date": "2026-11-29",
-      "startTime": "11 AM–3 PM",
-      "venue": "Bannerman Crossings",
-      "hook": "50+ farmers and makers, food, drinks, live music",
-      "url": "https://fun4tallykids.com/calendar/eventdetail/286861/-/sun-day-market-at-bannerman-crossings",
-      "imageUrl": null,
+      "id": "mon-fsu-guitar-ensemble-2026-11-30",
+      "title": "FSU Guitar Ensemble Concert",
+      "day": "Mon",
+      "date": "2026-11-30",
+      "venue": "Dohnányi Recital Hall, FSU",
+      "startTime": "7:30 PM",
+      "hook": "A relaxed Monday night of student guitar ensembles on campus.",
+      "url": "https://calendar.fsu.edu/event/guitar-ensemble-concert-8013",
+      "imageUrl": "https://localist-images.azureedge.net/photos/500507/huge/9f45094cb0f4f19b164a6cea1e4040873cfd8ad5.jpg",
       "tags": [
-        "market",
-        "food",
-        "live-music"
+        "live music",
+        "campus"
       ],
       "sample": false
     },
     {
-      "id": "sun-sundays-with-maurice-2026-11-29",
-      "title": "Sundays with Maurice",
-      "day": "Sun",
-      "date": "2026-11-29",
-      "startTime": "4–7 PM",
-      "venue": "The Getaway Grille and Bar",
-      "hook": "Maurice Mangum plus happy-hour specials",
-      "url": "https://musiclocal.org/events/sundays-with-maurice-at-the-getaway-grille-and-bar-2026-11-29-mcc2gx",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/4iR6sYZcJ2K0dZRWh1g-4PdONkSV6oduBfBflJfspvU/crop/ZXZlbnRzLzE4NmYyNTEwLWUwYzMtNDgyNi1hYjE4LWU3MTM4NWZhMGVjNS5qcGVn?w=1200&h=630&y=0",
-      "tags": [
-        "live-music"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sun-tea-blending-workshop-2026-11-29",
-      "title": "Tea Blending Workshop",
-      "day": "Sun",
-      "date": "2026-11-29",
-      "startTime": "4:30 PM",
-      "venue": "Argonaut Coffee",
-      "hook": "Hands-on tea blending",
-      "url": "https://www.eventbrite.com/e/tea-blending-workshop-with-argonaut-coffee-tickets-2005230114251",
-      "imageUrl": null,
-      "tags": [
-        "workshop",
-        "food"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sun-oven-park-holiday-lights-2026-11-29",
+      "id": "mon-oven-park-lights-2026-11-30",
       "title": "Oven Park Holiday Lights",
-      "day": "Sun",
-      "date": "2026-11-29",
-      "startTime": "5:30–11 PM",
+      "day": "Mon",
+      "date": "2026-11-30",
       "venue": "Dorothy B. Oven Park",
-      "hook": "Free nightly lights display through Jan 1",
+      "neighborhood": "Thomasville Road",
+      "startTime": "6-10 PM",
+      "hook": "Free nightly light display just up Thomasville Road; good any evening this week.",
       "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
       "imageUrl": null,
       "tags": [
         "holiday",
-        "outdoor",
+        "outdoors",
         "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "tue-jim-croft-prism-2026-12-01",
+      "title": "Jim Croft PRISM Concert",
+      "day": "Tue",
+      "date": "2026-12-01",
+      "venue": "Ruby Diamond Concert Hall",
+      "startTime": "7:30 PM",
+      "hook": "FSU bands from chamber groups to the Marching Chiefs in one immersive showcase.",
+      "url": "https://music.fsu.edu/event/jim-croft-prism-concert-1-of-4/",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "campus"
+      ],
+      "sample": false
+    },
+    {
+      "id": "tue-tsc-jazz-band-2026-12-01",
+      "title": "TSC Jazz Band Festive Concert",
+      "day": "Tue",
+      "date": "2026-12-01",
+      "venue": "Maguire Center at Westminster Oaks",
+      "startTime": "7:00 PM",
+      "hook": "Free big band holiday set from Tallahassee State College's jazz band.",
+      "url": "https://tallahasseearts.org/event/tsc-jazz-band-festive-concert/",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "wed-proof-trivia-2026-12-02",
+      "title": "Trivia Night with Nate",
+      "day": "Wed",
+      "date": "2026-12-02",
+      "venue": "Proof Brewing Company",
+      "neighborhood": "South Monroe",
+      "startTime": "7:00 PM",
+      "hook": "Free weekly trivia in the beer garden; grab a team and a pint.",
+      "url": "https://visittallahassee.com/events/trivia-night-with-nate-at-proof-brewing/",
+      "imageUrl": null,
+      "tags": [
+        "trivia",
+        "drinks",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "thu-blues-jam-getaway-2026-12-03",
+      "title": "Blues Jam with Brett & \"Dangerous\" Dave",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "venue": "The Getaway Grille and Bar",
+      "startTime": "6-9 PM",
+      "hook": "Tallahassee's long-running blues jam, hosted by Brett and Dangerous Dave.",
+      "url": "https://musiclocal.org/events/blues-jam-at-the-getaway-grille-and-bar-2026-12-03-gh2x5h",
+      "imageUrl": "https://media.prod.musiclocal.org/v1/UIQA-JACgeW4RUcXw45He3mlW3csqLcqivWICZKWG60/crop/ZXZlbnRzLzk5ZGExNmJlLWEyZDYtNDcxNS1iZmY2LWVmMjI1OTkyNzRiMS5qcGVn?w=1200&h=1200&y=0",
+      "tags": [
+        "live music"
+      ],
+      "sample": false
+    },
+    {
+      "id": "thu-maurice-mangum-hub-2026-12-03",
+      "title": "Maurice Mangum at The Hub",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "venue": "The Hub at Feather Oaks",
+      "startTime": "6-9 PM",
+      "hook": "Maurice Mangum plays live from 6 to 9 on Thursday evening.",
+      "url": "https://musiclocal.org/events/maurice-mangum-at-the-hub-at-feather-oaks-2026-12-03-q7ihdt",
+      "imageUrl": "https://media.prod.musiclocal.org/v1/AoK56ZIAxyffHrJ37ymq1tO-QZw3SCMhHeFeQlaMlt4/crop/cGVyZm9ybWVycy9jYmEyMjU4My0yNmY3LTQ5M2MtODlhYi1iY2NkMDBhMTdkODkuanBlZw?w=1200&h=1200&y=70",
+      "tags": [
+        "live music"
       ],
       "sample": false
     }
