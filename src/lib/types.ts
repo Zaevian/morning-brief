@@ -116,6 +116,36 @@ export type OttomanLesson = {
   link: string;
 };
 
+
+/** Optional today.json `bills` section. Omit the key entirely to leave the home page unchanged. */
+export type BillsNext7Day = {
+  date: string;
+  name: string;
+  amount: number;
+  account: string;
+};
+
+export type BillsMonthEnd = {
+  account: string;
+  amount: number;
+  note?: string;
+};
+
+export type BillsNewThisWeek = {
+  name: string;
+  amount: number;
+  cadence: string;
+  account: string;
+};
+
+export type BillsSection = {
+  /** YYYY-MM-DD */
+  asOf: string;
+  next7Days: BillsNext7Day[];
+  monthEndByAccount: BillsMonthEnd[];
+  newThisWeek: BillsNewThisWeek[];
+};
+
 export type TodayBrief = {
   greeting: string;
   date: string;
@@ -144,4 +174,5 @@ export type TodayBrief = {
   };
   siteStats?: SiteStats;
   surprise?: Surprise;
+  bills?: BillsSection;
 };
