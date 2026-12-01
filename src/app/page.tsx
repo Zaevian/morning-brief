@@ -1,11 +1,14 @@
 import today from "../../content/today.json";
+import billsExample from "../../content/bills.example.json";
 import type { SiteStats, TodayBrief } from "@/lib/types";
 import { fetchTallahasseeWeather } from "@/lib/weather";
+import { parseBills, searchFlagOn } from "@/lib/bills";
 import { WeatherCard } from "@/components/WeatherCard";
 import { CruiseCountdown } from "@/components/CruiseCountdown";
 import { SiteStatsCard } from "@/components/SiteStatsCard";
 import { SurpriseCard } from "@/components/SurpriseCard";
 import { OttomanCard } from "@/components/OttomanCard";
+import { BillsCard } from "@/components/BillsCard";
 
 type BriefExtras = {
   gradArena?: string;
@@ -25,7 +28,18 @@ function joinCopy(note: string | undefined, extra: string | undefined): string |
   return parts.length > 0 ? parts.join(" ") : undefined;
 }
 
-export default async function Home() {
+type HomeProps = {
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+};
+
+export default async function Home({ searchParams }: HomeProps) {
+  const params = searchParams ? await searchParams : undefined;
+  const billsDemo = searchFlagOn(params, "billsDemo");
+  const maskAccounts = searchFlagOn(params, "maskAccounts");
+  // Example fixture only when ?billsDemo=1. today.json is left without a bills key,
+  // so the home page without the flag renders exactly as it does today.
+  const bills = billsDemo ? parseBills(billsExample) : parseBills(brief.bills);
+
   const weather = await fetchTallahasseeWeather(
     brief.weather.lat,
     brief.weather.lon
@@ -88,6 +102,10 @@ export default async function Home() {
             </p>
           ) : null}
         </section>
+
+        {bills ? (
+          <BillsCard bills={bills} maskAccounts={maskAccounts} example={billsDemo} />
+        ) : null}
 
         <section className="card p-5 sm:p-6 border-[rgba(196,181,253,0.25)]">
           <p className="text-xs uppercase tracking-[0.18em] text-[var(--accent-2)] mb-2">

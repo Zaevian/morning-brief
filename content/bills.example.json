@@ -1,0 +1,46 @@
+{
+  "asOf": "2026-12-01",
+  "next7Days": [
+    {
+      "date": "2026-12-02",
+      "name": "Example Streaming Service",
+      "amount": 12.99,
+      "account": "Sample Checking"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Demo Cloud Storage",
+      "amount": 2.99,
+      "account": "Example Visa 0000"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Sample Utility Co.",
+      "amount": 48.0,
+      "account": "Demo Credit Union 1111"
+    }
+  ],
+  "monthEndByAccount": [
+    {
+      "account": "Example Visa 0000",
+      "amount": 120.0,
+      "note": "Example note: includes a fictional card minimum"
+    },
+    {
+      "account": "Sample Checking",
+      "amount": 75.5
+    },
+    {
+      "account": "Demo Credit Union 1111",
+      "amount": 48.0
+    }
+  ],
+  "newThisWeek": [
+    {
+      "name": "Fictional Newsletter",
+      "amount": 5.0,
+      "cadence": "monthly",
+      "account": "Sample Checking"
+    }
+  ]
+}
