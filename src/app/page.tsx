@@ -35,9 +35,9 @@ type HomeProps = {
 export default async function Home({ searchParams }: HomeProps) {
   const params = searchParams ? await searchParams : undefined;
   const billsDemo = searchFlagOn(params, "billsDemo");
-  const maskAccounts = searchFlagOn(params, "maskAccounts");
   // Example fixture only when ?billsDemo=1. today.json is left without a bills key,
   // so the home page without the flag renders exactly as it does today.
+  // Account endings (e.g. "Visa 4270") are always stripped; only the account name is shown.
   const bills = billsDemo ? parseBills(billsExample) : parseBills(brief.bills);
 
   const weather = await fetchTallahasseeWeather(
@@ -104,7 +104,7 @@ export default async function Home({ searchParams }: HomeProps) {
         </section>
 
         {bills ? (
-          <BillsCard bills={bills} maskAccounts={maskAccounts} example={billsDemo} />
+          <BillsCard bills={bills} maskAccounts={true} example={billsDemo} />
         ) : null}
 
         <section className="card p-5 sm:p-6 border-[rgba(196,181,253,0.25)]">

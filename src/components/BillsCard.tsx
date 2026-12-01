@@ -9,11 +9,11 @@ import {
 
 export function BillsCard({
   bills,
-  maskAccounts = false,
+  maskAccounts = true,
   example = false,
 }: {
   bills: BillsSection;
-  /** When true, show only the account name and hide endings such as "Visa 0000". */
+  /** When true (the production default), show only the account name and hide endings such as "Visa 4270". */
   maskAccounts?: boolean;
   /** Marks fixture data so a public preview cannot be mistaken for real bills. */
   example?: boolean;

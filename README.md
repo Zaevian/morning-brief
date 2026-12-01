@@ -32,6 +32,44 @@ When present and valid, an **Ottoman lesson** card renders right under the Proje
 
 The eyebrow reads `Ottoman lesson <lessonNumber> of <totalLessons>`. The type is `OttomanLesson` in `src/lib/types.ts`.
 
+### Optional `bills` (Bills card)
+
+When present and valid, a **Bills** card renders on the home page with upcoming bills for the next 7 days, month-end totals by account, and any newly found bills this week. If the `bills` key is omitted, or the object is invalid, the card is not shown.
+
+To apply a daily bills file, copy its object into `content/today.json` under the `bills` key. Amounts must be numbers (not strings). Dates must be `YYYY-MM-DD`.
+
+The card always hides card or account endings. Only account names are shown, such as "X Money", "Addition Financial", and "Envision". If a daily file still includes an ending such as `Visa 4270`, that ending is stripped automatically. Prefer writing the account name only in the file.
+
+| Field | Type | Rule |
+| --- | --- | --- |
+| `asOf` | string | Date the totals were prepared, `YYYY-MM-DD` |
+| `next7Days` | array | Each item: `date` (`YYYY-MM-DD`), `name`, `amount` (number), `account` |
+| `monthEndByAccount` | array | Each item: `account`, `amount` (number), optional `note` |
+| `newThisWeek` | array | Each item: `name`, `amount` (number), `cadence`, `account`. Use an empty array when there are none; the list is hidden when empty. |
+
+```json
+"bills": {
+  "asOf": "2026-12-01",
+  "next7Days": [
+    {
+      "date": "2026-12-02",
+      "name": "Example Streaming Service",
+      "amount": 12.99,
+      "account": "Sample Checking"
+    }
+  ],
+  "monthEndByAccount": [
+    {
+      "account": "Sample Checking",
+      "amount": 75.5
+    }
+  ],
+  "newThisWeek": []
+}
+```
+
+A fictional fixture is in `content/bills.example.json`. The type is `BillsSection` in `src/lib/types.ts`.
+
 Daily fun events live in `content/fun.json` and render at `/fun` (the **Fun** tab: "Fun this week" Mon-Thu, "Fun this weekend" Fri-Sun, in Eastern time). `/weekend` permanently redirects to `/fun`. Schema, template (`content/fun._template.json`), examples, and the daily handoff are in [ADD-FUN.md](ADD-FUN.md).
 
 ## Local
