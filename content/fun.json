@@ -1,37 +1,21 @@
 {
   "mode": "week",
   "range": {
-    "start": "2026-11-30",
+    "start": "2026-12-01",
     "end": "2026-12-03",
-    "label": "Mon-Thu, Nov 30-Dec 3, 2026"
+    "label": "Tue-Thu, Dec 1-3, 2026"
   },
-  "updatedNote": "Monday refresh by Diablo: a music-heavy week with FSU's PRISM showcase Tuesday, plus trivia, blues, and the Oven Park lights every night.",
+  "updatedNote": "Tuesday refresh by Diablo: FSU's PRISM showcase and a free TSC jazz set tonight, trivia Wednesday, blues and acoustic soul Thursday, and the Oven Park lights every night.",
   "events": [
     {
-      "id": "mon-fsu-guitar-ensemble-2026-11-30",
-      "title": "FSU Guitar Ensemble Concert",
-      "day": "Mon",
-      "date": "2026-11-30",
-      "venue": "Dohnányi Recital Hall, FSU",
-      "startTime": "7:30 PM",
-      "hook": "A relaxed Monday night of student guitar ensembles on campus.",
-      "url": "https://calendar.fsu.edu/event/guitar-ensemble-concert-8013",
-      "imageUrl": "https://localist-images.azureedge.net/photos/500507/huge/9f45094cb0f4f19b164a6cea1e4040873cfd8ad5.jpg",
-      "tags": [
-        "live music",
-        "campus"
-      ],
-      "sample": false
-    },
-    {
-      "id": "mon-oven-park-lights-2026-11-30",
+      "id": "tue-oven-park-lights-2026-12-01",
       "title": "Oven Park Holiday Lights",
-      "day": "Mon",
-      "date": "2026-11-30",
+      "day": "Tue",
+      "date": "2026-12-01",
       "venue": "Dorothy B. Oven Park",
       "neighborhood": "Thomasville Road",
       "startTime": "6-10 PM",
-      "hook": "Free nightly light display just up Thomasville Road; good any evening this week.",
+      "hook": "Free nightly light display just up Thomasville Road; good any evening through Thursday.",
       "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
       "imageUrl": null,
       "tags": [
