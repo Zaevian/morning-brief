@@ -52,19 +52,19 @@
     "cruiseNote": "Carnival Legend sails from Tampa December 13, 13 days out. April 12, 2027 Paradise is also booked."
   },
   "surprise": {
-    "kind": "port",
-    "eyebrow": "Port preview · Celebration Key, Grand Bahama · Wednesday, December 16",
-    "title": "Your third stop is younger than a year and a half, and it has the world's tallest sandcastle",
-    "body": "Carnival opened Celebration Key on Grand Bahama on July 19, 2025, when Carnival Vista made the first official call with nearly 5,000 guests aboard. The project cost about $600 million, and Carnival says it sits on 379 acres, with 68 developed in the first phase. The centerpiece is the Suncastle, a 10-story sandcastle structure that Carnival calls the world's tallest, with two waterslides each about 350 feet long. Around it are the two largest freshwater lagoons in the Caribbean, a mile-long white sand beach, and more than 30 places to eat and drink. Celebration Key is the first private destination Carnival built only for its own guests. The Legend docks there from 8 AM to 4 PM on Wednesday, December 16, and it can be a $0 day: the beach, lagoons, slide tower, chairs, umbrellas, trams, live music at Paradise Plaza, and one walk-up Island Eats meal are all included. The island is cashless, so leave the cash on the ship and set a Sail & Sign spending cap before you walk off. Back home the sun sets at 5:36 PM tonight. Thirteen days until the Legend sails from Tampa on December 13.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Carnival_Conquest_%28ship%2C_2002%29_docked_in_Celebration_Key_%28February_2026%29.jpg/960px-Carnival_Conquest_%28ship%2C_2002%29_docked_in_Celebration_Key_%28February_2026%29.jpg",
+    "kind": "golden-hour",
+    "eyebrow": "Golden hour tonight · Tallahassee · Tuesday, December 1",
+    "title": "Tonight's light is a clean one: clear skies right through sunset",
+    "body": "The morning gray burns off by mid-morning, and Open-Meteo shows almost no cloud from noon on, with zero cloud cover by 5 PM and no chance of rain all day. Golden hour runs from about 5:00 to 5:36 PM, when the sun drops from six degrees above the horizon to sunset, so faces get that warm, low, flattering light. Blue hour follows from about 5:52 to 6:02 PM, ending with civil twilight, which is the moment for campus buildings glowing against a deep blue sky. It should be about 61F at 5 PM and near 56F by 6 PM, so a light layer is enough. With December graduation portraits in season, this is the kind of evening worth keeping in mind for a Grad Arena shoot or a quick test walk with the camera. These are also the earliest sunsets of the year, so the window opens before most people leave work. Twelve days until the Legend sails from Tampa on December 13.",
+    "imageUrl": null,
     "link": {
-      "label": "Carnival's Celebration Key fact sheet",
-      "url": "https://www.carnival-news.com/destinations/celebration-key"
+      "label": "Today's sunrise, sunset and twilight times",
+      "url": "https://sunrise-sunset.org/us/tallahassee-fl"
     },
     "source": {
-      "label": "Carnival News (opening release and fact sheet); U.S. News Travel; sunrise-sunset.org. Photo: Carnival Conquest docked at Celebration Key, Jack Adamenko, CC0, Wikimedia Commons",
-      "url": "https://www.carnival-news.com/2025/07/19/carnival-cruise-line-opens-600m-celebration-key-its-spectacular-new-exclusive-destination"
+      "label": "Open-Meteo hourly forecast; sunrise-sunset.org twilight times; golden and blue hour from solar elevation (+6 to -6 degrees)",
+      "url": "https://open-meteo.com/"
     },
-    "accent": "#0e7c9a"
+    "accent": "#d9822b"
   }
 }
