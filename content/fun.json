@@ -1,21 +1,21 @@
 {
   "mode": "week",
   "range": {
-    "start": "2026-12-01",
+    "start": "2026-12-02",
     "end": "2026-12-03",
-    "label": "Tue-Thu, Dec 1-3, 2026"
+    "label": "Wed-Thu, Dec 2-3, 2026"
   },
-  "updatedNote": "Tuesday refresh by Diablo: FSU's PRISM showcase and a free TSC jazz set tonight, trivia Wednesday, blues and acoustic soul Thursday, and the Oven Park lights every night.",
+  "updatedNote": "Wednesday refresh by Diablo: PRISM at Ruby Diamond and trivia at Proof tonight, then Wingo Bingo, blues, and acoustic soul Thursday, with the Oven Park lights every night.",
   "events": [
     {
-      "id": "tue-oven-park-lights-2026-12-01",
+      "id": "wed-oven-park-lights-2026-12-02",
       "title": "Oven Park Holiday Lights",
-      "day": "Tue",
-      "date": "2026-12-01",
+      "day": "Wed",
+      "date": "2026-12-02",
       "venue": "Dorothy B. Oven Park",
       "neighborhood": "Thomasville Road",
       "startTime": "6-10 PM",
-      "hook": "Free nightly light display just up Thomasville Road; good any evening through Thursday.",
+      "hook": "Free nightly light display just up Thomasville Road; good any evening this week.",
       "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
       "imageUrl": null,
       "tags": [
@@ -26,34 +26,18 @@
       "sample": false
     },
     {
-      "id": "tue-jim-croft-prism-2026-12-01",
-      "title": "Jim Croft PRISM Concert",
-      "day": "Tue",
-      "date": "2026-12-01",
+      "id": "wed-jim-croft-prism-2026-12-02",
+      "title": "Jim Croft PRISM Concert (2 of 4)",
+      "day": "Wed",
+      "date": "2026-12-02",
       "venue": "Ruby Diamond Concert Hall",
       "startTime": "7:30 PM",
       "hook": "FSU bands from chamber groups to the Marching Chiefs in one immersive showcase.",
-      "url": "https://music.fsu.edu/event/jim-croft-prism-concert-1-of-4/",
+      "url": "https://music.fsu.edu/event/jim-croft-prism-concert-2-of-4/",
       "imageUrl": null,
       "tags": [
         "live music",
         "campus"
-      ],
-      "sample": false
-    },
-    {
-      "id": "tue-tsc-jazz-band-2026-12-01",
-      "title": "TSC Jazz Band Festive Concert",
-      "day": "Tue",
-      "date": "2026-12-01",
-      "venue": "Maguire Center at Westminster Oaks",
-      "startTime": "7:00 PM",
-      "hook": "Free big band holiday set from Tallahassee State College's jazz band.",
-      "url": "https://tallahasseearts.org/event/tsc-jazz-band-festive-concert/",
-      "imageUrl": null,
-      "tags": [
-        "live music",
-        "free"
       ],
       "sample": false
     },
@@ -71,6 +55,40 @@
       "tags": [
         "trivia",
         "drinks",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "thu-jim-croft-prism-2026-12-03",
+      "title": "Jim Croft PRISM Concert (3 of 4)",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "venue": "Ruby Diamond Concert Hall",
+      "startTime": "7:30 PM",
+      "hook": "Another night of the FSU bands showcase if Wednesday does not fit.",
+      "url": "https://music.fsu.edu/event/jim-croft-prism-concert-3-of-4/",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "campus"
+      ],
+      "sample": false
+    },
+    {
+      "id": "thu-wingo-bingo-2026-12-03",
+      "title": "Wingo Bingo at Island Wing Company",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "venue": "Island Wing Company Grill & Bar",
+      "neighborhood": "Market District",
+      "startTime": "7-9 PM",
+      "hook": "Free bingo night, first Thursday of the month, with wings close at hand.",
+      "url": "https://visittallahassee.com/events/wingo-bingo-at-island-wing-company/",
+      "imageUrl": null,
+      "tags": [
+        "games",
+        "food",
         "free"
       ],
       "sample": false
