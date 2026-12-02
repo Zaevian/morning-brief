@@ -52,18 +52,20 @@
     "cruiseNote": "Carnival Legend sails from Tampa December 13, 12 days out. April 12, 2027 Paradise is also booked."
   },
   "surprise": {
-    "kind": "golden-hour",
-    "eyebrow": "Golden hour tonight · Tallahassee · Tuesday, December 1",
-    "title": "Tonight's light is a clean one: clear skies right through sunset",
-    "body": "The morning gray burns off by mid-morning, and Open-Meteo shows almost no cloud from noon on, with zero cloud cover by 5 PM and no chance of rain all day. Golden hour runs from about 5:00 to 5:36 PM, when the sun drops from six degrees above the horizon to sunset, so faces get that warm, low, flattering light. Blue hour follows from about 5:52 to 6:02 PM, ending with civil twilight, which is the moment for campus buildings glowing against a deep blue sky. It should be about 61F at 5 PM and near 56F by 6 PM, so a light layer is enough. With December graduation portraits in season, this is the kind of evening worth keeping in mind for a Grad Arena shoot or a quick test walk with the camera. These are also the earliest sunsets of the year, so the window opens before most people leave work. Twelve days until the Legend sails from Tampa on December 13.",
+    "kind": "on-this-day",
+    "eyebrow": "On this day · December 2, 1942 · 84 years ago",
+    "title": "A pile of black bricks under a football stand changed the world",
+    "body": "On December 2, 1942, in a squash court beneath the abandoned west stands of the University of Chicago's Stagg Field, Enrico Fermi's team started the first human-made self-sustaining nuclear chain reaction. Fermi called Chicago Pile-1 \"a crude pile of black bricks and wooden timbers\": 45,000 machined graphite blocks with uranium metal and oxide tucked inside, stacked by hand starting November 16. It had no radiation shielding and no cooling system, because it ran at only about half a watt. With 49 scientists watching, Leona Woods called out the neutron counts while George Weil, the only person on the floor, eased the last control rod out six inches at a time. The pile ran for about four and a half minutes, Eugene Wigner opened a bottle of Chianti that everyone drank from paper cups, and Arthur Compton phoned the news in an impromptu code: \"The Italian navigator has landed in the New World.\" Today in Tallahassee looks dry, from about 47F to 65F with no rain in the forecast and sunset at 5:35 PM. Eleven days until the Legend sails from Tampa on December 13.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Stagg_Field_reactor.jpg/960px-Stagg_Field_reactor.jpg",
+    "imageAlt": "Illustration of Chicago Pile-1 being brought to criticality beneath Stagg Field, December 2, 1942",
     "link": {
-      "label": "Today's sunrise, sunset and twilight times",
-      "url": "https://sunrise-sunset.org/us/tallahassee-fl"
+      "label": "Read the full Chicago Pile-1 story",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
     },
     "source": {
-      "label": "Open-Meteo hourly forecast; sunrise-sunset.org twilight times; golden and blue hour from solar elevation (+6 to -6 degrees)",
-      "url": "https://open-meteo.com/"
+      "label": "Wikipedia, Chicago Pile-1; image: Melvin A. Miller, Argonne National Laboratory (public domain, Wikimedia Commons); Open-Meteo forecast",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
     },
-    "accent": "#d9822b"
+    "accent": "#3b82f6"
   }
 }
