@@ -53,19 +53,19 @@
   },
   "surprise": {
     "kind": "on-this-day",
-    "eyebrow": "On this day · December 2, 1942 · 84 years ago",
-    "title": "A pile of black bricks under a football stand changed the world",
-    "body": "On December 2, 1942, in a squash court beneath the abandoned west stands of the University of Chicago's Stagg Field, Enrico Fermi's team started the first human-made self-sustaining nuclear chain reaction. Fermi called Chicago Pile-1 \"a crude pile of black bricks and wooden timbers\": 45,000 machined graphite blocks with uranium metal and oxide tucked inside, stacked by hand starting November 16. It had no radiation shielding and no cooling system, because it ran at only about half a watt. With 49 scientists watching, Leona Woods called out the neutron counts while George Weil, the only person on the floor, eased the last control rod out six inches at a time. The pile ran for about four and a half minutes, Eugene Wigner opened a bottle of Chianti that everyone drank from paper cups, and Arthur Compton phoned the news in an impromptu code: \"The Italian navigator has landed in the New World.\" Today in Tallahassee looks dry, from about 47F to 65F with no rain in the forecast and sunset at 5:35 PM. Eleven days until the Legend sails from Tampa on December 13.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Stagg_Field_reactor.jpg/960px-Stagg_Field_reactor.jpg",
-    "imageAlt": "Illustration of Chicago Pile-1 being brought to criticality beneath Stagg Field, December 2, 1942",
+    "eyebrow": "On this day · December 3, 1994 · 32 years ago",
+    "title": "Nintendo's betrayal built the PlayStation",
+    "body": "On December 3, 1994, Sony released the PlayStation in Japan for ¥39,800, one week after the Sega Saturn, and shops had long queues. It exists because of a breakup. Sony had been building a CD-ROM add-on for the Super Nintendo, and on the first day of CES Sony announced the partnership and its \"Play Station.\" At 9 AM the next morning, Nintendo's Howard Lincoln walked on stage and revealed that Nintendo was now allied with Philips, in what has been called \"the greatest ever betrayal\" in the industry. Furious, Sony chief Norio Ohga and engineer Ken Kutaragi decided to build their own console. It sold 100,000 units on day one. When the US launch came, Sony's Steve Race stepped up at the first E3 after Sega announced the Saturn at $399, said only \"Two ninety-nine,\" and walked off to applause. Under the hood sat a 32-bit MIPS R3000 at 33.8688 MHz, a fun A+ CPU footnote, and its games came on CDs instead of cartridges, which helped lead the industry's move away from cartridges. It became the first entertainment platform to ship over 100 million units. Today in Tallahassee stays gray and dry, about 61F to 70F with a 3% rain chance and sunset at 5:35 PM. Ten days until the Legend sails from Tampa on December 13.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/PSX-Console-wController.jpg/960px-PSX-Console-wController.jpg",
+    "imageAlt": "Original gray Sony PlayStation console with its controller",
     "link": {
-      "label": "Read the full Chicago Pile-1 story",
-      "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+      "label": "Read the full PlayStation story",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
     },
     "source": {
-      "label": "Wikipedia, Chicago Pile-1; image: Melvin A. Miller, Argonne National Laboratory (public domain, Wikimedia Commons); Open-Meteo forecast",
-      "url": "https://en.wikipedia.org/wiki/Chicago_Pile-1"
+      "label": "Wikipedia, PlayStation (console); image: Evan-Amos (public domain, Wikimedia Commons); Open-Meteo forecast",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
     },
-    "accent": "#3b82f6"
+    "accent": "#6366f1"
   }
 }
