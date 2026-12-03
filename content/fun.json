@@ -1,60 +1,26 @@
 {
   "mode": "week",
   "range": {
-    "start": "2026-12-02",
+    "start": "2026-12-03",
     "end": "2026-12-03",
-    "label": "Wed-Thu, Dec 2-3, 2026"
+    "label": "Thu, Dec 3, 2026"
   },
-  "updatedNote": "Wednesday refresh by Diablo: PRISM at Ruby Diamond and trivia at Proof tonight, then Wingo Bingo, blues, and acoustic soul Thursday, with the Oven Park lights every night.",
+  "updatedNote": "Thursday refresh by Diablo: PRISM at Ruby Diamond, Wingo Bingo, blues, and live acoustic tonight, plus the Oven Park lights.",
   "events": [
     {
-      "id": "wed-oven-park-lights-2026-12-02",
+      "id": "thu-oven-park-lights-2026-12-03",
       "title": "Oven Park Holiday Lights",
-      "day": "Wed",
-      "date": "2026-12-02",
+      "day": "Thu",
+      "date": "2026-12-03",
       "venue": "Dorothy B. Oven Park",
       "neighborhood": "Thomasville Road",
       "startTime": "6-10 PM",
-      "hook": "Free nightly light display just up Thomasville Road; good any evening this week.",
+      "hook": "Free nightly light display just up Thomasville Road, open 6 to 10 PM tonight.",
       "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
       "imageUrl": null,
       "tags": [
         "holiday",
         "outdoors",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "wed-jim-croft-prism-2026-12-02",
-      "title": "Jim Croft PRISM Concert (2 of 4)",
-      "day": "Wed",
-      "date": "2026-12-02",
-      "venue": "Ruby Diamond Concert Hall",
-      "startTime": "7:30 PM",
-      "hook": "FSU bands from chamber groups to the Marching Chiefs in one immersive showcase.",
-      "url": "https://music.fsu.edu/event/jim-croft-prism-concert-2-of-4/",
-      "imageUrl": null,
-      "tags": [
-        "live music",
-        "campus"
-      ],
-      "sample": false
-    },
-    {
-      "id": "wed-proof-trivia-2026-12-02",
-      "title": "Trivia Night with Nate",
-      "day": "Wed",
-      "date": "2026-12-02",
-      "venue": "Proof Brewing Company",
-      "neighborhood": "South Monroe",
-      "startTime": "7:00 PM",
-      "hook": "Free weekly trivia in the beer garden; grab a team and a pint.",
-      "url": "https://visittallahassee.com/events/trivia-night-with-nate-at-proof-brewing/",
-      "imageUrl": null,
-      "tags": [
-        "trivia",
-        "drinks",
         "free"
       ],
       "sample": false
@@ -66,7 +32,7 @@
       "date": "2026-12-03",
       "venue": "Ruby Diamond Concert Hall",
       "startTime": "7:30 PM",
-      "hook": "Another night of the FSU bands showcase if Wednesday does not fit.",
+      "hook": "FSU bands from chamber groups to the Marching Chiefs in one immersive showcase.",
       "url": "https://music.fsu.edu/event/jim-croft-prism-concert-3-of-4/",
       "imageUrl": null,
       "tags": [
