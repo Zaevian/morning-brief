@@ -1,7 +1,7 @@
 {
-  "greeting": "Good morning, Zae. The Carnival Legend sails from Tampa in 11 days, and tonight offers the Oven Park holiday lights and an FSU PRISM concert if you want an evening out.",
-  "date": "2026-12-02",
-  "dateDisplay": "Wednesday, December 2, 2026",
+  "greeting": "Good morning, Zae. The Carnival Legend sails from Tampa in 10 days, and today is a clean day to get ahead on packing and keep your routine steady.",
+  "date": "2026-12-03",
+  "dateDisplay": "Thursday, December 3, 2026",
   "calendar": {
     "note": "No fixed appointments today beyond your supplement routine.",
     "events": [
@@ -20,12 +20,12 @@
     ]
   },
   "projectMove": {
-    "title": "Line up a graduation portrait shoot",
-    "body": "December commencement season is the busiest stretch for Grad Arena 850. A good move today is to post one fresh portrait from the campus gallery and make sure your booking page is the link in your Instagram bio. The held fixes still wait for your yes."
+    "title": "Give Grad Arena 850 a December push",
+    "body": "Commencement season is the best stretch for graduation portraits, so post one fresh portrait today and confirm your booking link is the one in your Instagram bio. The held Grad Arena fixes still wait for your yes."
   },
   "tip": {
-    "title": "Start the cruise packing list",
-    "body": "With the Legend sailing in 11 days, set out your passport card and write a short packing list today so the last week stays calm."
+    "title": "Lay out your cruise documents",
+    "body": "With the Legend sailing in 10 days, set your passport card where you will see it and jot down a short packing list so the final week stays calm."
   },
   "cruise": {
     "name": "Carnival Legend",
@@ -40,7 +40,7 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-02T06:55:00-05:00",
+    "asOf": "2026-12-03T06:55:00-05:00",
     "views": {
       "last24h": null,
       "last7d": null
@@ -49,7 +49,7 @@
     "note": "Tracking is not ready yet: counts are left blank rather than guessed."
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, 11 days out. April 12, 2027 Paradise is also booked."
+    "cruiseNote": "Carnival Legend sails from Tampa December 13, 10 days out. April 12, 2027 Paradise is also booked."
   },
   "surprise": {
     "kind": "on-this-day",
