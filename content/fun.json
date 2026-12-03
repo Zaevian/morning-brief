@@ -1,91 +1,323 @@
 {
-  "mode": "week",
+  "mode": "weekend",
   "range": {
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "label": "Thu, Dec 3, 2026"
+    "start": "2026-12-04",
+    "end": "2026-12-06",
+    "label": "Fri–Sun, Dec 4–6, 2026"
   },
-  "updatedNote": "Thursday refresh by Diablo: PRISM at Ruby Diamond, Wingo Bingo, blues, and live acoustic tonight, plus the Oven Park lights.",
+  "updatedNote": "Weekend from Chika: Fri Dec 4 – Sun Dec 6 Tallahassee. Image URLs for the Winter Festival, Pat Ramsey blues fest, and I See Everything; others use default card art. Downtown Market is closed for the season.",
   "events": [
     {
-      "id": "thu-oven-park-lights-2026-12-03",
-      "title": "Oven Park Holiday Lights",
-      "day": "Thu",
-      "date": "2026-12-03",
-      "venue": "Dorothy B. Oven Park",
-      "neighborhood": "Thomasville Road",
-      "startTime": "6-10 PM",
-      "hook": "Free nightly light display just up Thomasville Road, open 6 to 10 PM tonight.",
-      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
+      "id": "fri-first-friday-at-railroad-square-2026-12-04",
+      "title": "First Friday at Railroad Square",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "startTime": "6–9 PM",
+      "venue": "Railroad Square Art District, 620 Railroad Sq",
+      "hook": "Free art-district crawl: open galleries, shops, live music, food.",
+      "url": "https://tallahasseearts.org/event/first-fridays-railroad-square-25/",
       "imageUrl": null,
       "tags": [
-        "holiday",
-        "outdoors",
+        "art",
+        "market",
+        "live music",
         "free"
       ],
       "sample": false
     },
     {
-      "id": "thu-jim-croft-prism-2026-12-03",
-      "title": "Jim Croft PRISM Concert (3 of 4)",
-      "day": "Thu",
-      "date": "2026-12-03",
-      "venue": "Ruby Diamond Concert Hall",
-      "startTime": "7:30 PM",
-      "hook": "FSU bands from chamber groups to the Marching Chiefs in one immersive showcase.",
-      "url": "https://music.fsu.edu/event/jim-croft-prism-concert-3-of-4/",
+      "id": "fri-camellia-christmas-2026-12-04",
+      "title": "Camellia Christmas",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "startTime": "6–9 PM",
+      "venue": "Maclay Gardens State Park, 3540 Thomasville Rd",
+      "hook": "Once-a-year decorated Maclay House, live music, hot cider & cookies. Free.",
+      "url": "https://www.floridastateparks.org/events/camellia-christmas-3",
       "imageUrl": null,
       "tags": [
+        "holiday",
+        "outdoor",
         "live music",
-        "campus"
+        "free"
       ],
       "sample": false
     },
     {
-      "id": "thu-wingo-bingo-2026-12-03",
-      "title": "Wingo Bingo at Island Wing Company",
-      "day": "Thu",
-      "date": "2026-12-03",
-      "venue": "Island Wing Company Grill & Bar",
-      "neighborhood": "Market District",
-      "startTime": "7-9 PM",
-      "hook": "Free bingo night, first Thursday of the month, with wings close at hand.",
-      "url": "https://visittallahassee.com/events/wingo-bingo-at-island-wing-company/",
+      "id": "fri-get-the-led-out-led-zeppelin-tribute-2026-12-04",
+      "title": "Get The Led Out (Led Zeppelin tribute)",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "startTime": "Doors 7 PM, show 8 PM",
+      "venue": "The Moon, 1105 E Lafayette St",
+      "hook": "Big-room Zeppelin tribute, 18+.",
+      "url": "https://www.moonevents.com/events/detail/get-the-led-out-1583411",
       "imageUrl": null,
       "tags": [
-        "games",
+        "live music",
+        "concert",
+        "rock"
+      ],
+      "sample": false
+    },
+    {
+      "id": "fri-pineapple-tuesday-st-soleil-mira-lazuli-dandelio-2026-12-04",
+      "title": "Pineapple Tuesday, St. Soleil, Mira Lazuli, Dandelioness",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "startTime": "Doors 8 PM, music 8:30 PM",
+      "venue": "The Bark, 507 All Saints St",
+      "hook": "Four-band local bill at the All Saints DIY spot.",
+      "url": "https://musiclocal.org/events/pineapple-tuesday-and-st-soleil-at-the-bark-2026-12-04-xmizyt",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "DIY",
+        "local bands"
+      ],
+      "sample": false
+    },
+    {
+      "id": "fri-mickee-s-holiday-faust-tacular-2026-12-04",
+      "title": "Mickee's Holiday Faust-tacular",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "startTime": "Doors 7 PM, show 8 PM (select dates Dec 4–12)",
+      "venue": "Mickee Faust Club, 2011 S Monroe St",
+      "hook": "Offbeat holiday comedy skits, sing-alongs, food truck. $15–20.",
+      "url": "https://www.mickeefaust.com/tickets/",
+      "imageUrl": null,
+      "tags": [
+        "comedy",
+        "holiday",
+        "theater"
+      ],
+      "sample": false
+    },
+    {
+      "id": "fri-tlhmssv-tlhdnb-drum-bass-2026-12-04",
+      "title": "TLHMSSV (TLHDNB drum & bass)",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "startTime": "8 PM–midnight",
+      "venue": "NorthFlora Collective, 609 Railroad Sq",
+      "hook": "Rends, Ryan Lunar, Hawkstar, Seraphim. $5 before 9, $10 after (cash), 18+.",
+      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/12/03/from-winter-festival-to-market-days-top-5-things-to-do-tallahassee/93038396007/",
+      "imageUrl": null,
+      "tags": [
+        "electronic",
+        "DIY",
+        "nightlife"
+      ],
+      "sample": false
+    },
+    {
+      "id": "fri-pat-ramsey-hospice-benefit-blues-festival-day-1-2026-12-04",
+      "title": "Pat Ramsey Hospice Benefit Blues Festival (Day 1)",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "startTime": "7 PM",
+      "venue": "American Legion Hall, 229 Lake Ella Dr",
+      "hook": "20+ blues bands over 3 days for hospice. $15/day, $30 weekend.",
+      "url": "https://musiclocal.org/events/2026-pat-ramsey-hospice-benefit-blues-festival-at-legion-hall-2026-12-06-0joxcp",
+      "imageUrl": "https://media.prod.musiclocal.org/v1/eEfzE7OUxxsGwOjukqGMI6lVUCXtG5AgxKxdba2WeGw/crop/ZXZlbnRzLzgwZWRkZTc2LWQ5YjktNGJmNi04Y2QxLTczNzRjNTE4MmI2NS5qcGVn?w=1200&h=1200&y=0",
+      "tags": [
+        "live music",
+        "blues",
+        "benefit"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-40th-annual-winter-festival-2026-12-05",
+      "title": "40th Annual Winter Festival",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "startTime": "3–10 PM (lighting 6, Jingle Bell Run 6:15, parade 7:15)",
+      "venue": "Downtown Tallahassee",
+      "hook": "The big one: 4 stages, food & craft vendors, Candy Cane Lane, night parade. Free; heavy road closures.",
+      "url": "https://city.talgov.com/parks/winter_festival",
+      "imageUrl": "https://www.tallahassee.com/gcdn/presto/2022/12/04/PTAL/86740e83-3ae8-466f-9359-066340853209-jingle4.jpg?crop=1279,720,x0,y77&width=1279&height=720&format=pjpg&auto=webp",
+      "tags": [
+        "festival",
+        "holiday",
+        "live music",
         "food",
         "free"
       ],
       "sample": false
     },
     {
-      "id": "thu-blues-jam-getaway-2026-12-03",
-      "title": "Blues Jam with Brett & \"Dangerous\" Dave",
-      "day": "Thu",
-      "date": "2026-12-03",
-      "venue": "The Getaway Grille and Bar",
-      "startTime": "6-9 PM",
-      "hook": "Tallahassee's long-running blues jam, hosted by Brett and Dangerous Dave.",
-      "url": "https://musiclocal.org/events/blues-jam-at-the-getaway-grille-and-bar-2026-12-03-gh2x5h",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/UIQA-JACgeW4RUcXw45He3mlW3csqLcqivWICZKWG60/crop/ZXZlbnRzLzk5ZGExNmJlLWEyZDYtNDcxNS1iZmY2LWVmMjI1OTkyNzRiMS5qcGVn?w=1200&h=1200&y=0",
+      "id": "sat-market-days-2026-12-05",
+      "title": "Market Days",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "startTime": "10 AM–5 PM",
+      "venue": "North Florida Fairgrounds, 441 E Paul Russell Rd",
+      "hook": "300+ juried artists & craftspeople — prime gift shopping. Also Sunday.",
+      "url": "https://marketdays.org/",
+      "imageUrl": null,
       "tags": [
-        "live music"
+        "market",
+        "art",
+        "shopping"
       ],
       "sample": false
     },
     {
-      "id": "thu-maurice-mangum-hub-2026-12-03",
-      "title": "Maurice Mangum at The Hub",
-      "day": "Thu",
-      "date": "2026-12-03",
-      "venue": "The Hub at Feather Oaks",
-      "startTime": "6-9 PM",
-      "hook": "Maurice Mangum plays live from 6 to 9 on Thursday evening.",
-      "url": "https://musiclocal.org/events/maurice-mangum-at-the-hub-at-feather-oaks-2026-12-03-q7ihdt",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/AoK56ZIAxyffHrJ37ymq1tO-QZw3SCMhHeFeQlaMlt4/crop/cGVyZm9ybWVycy9jYmEyMjU4My0yNmY3LTQ5M2MtODlhYi1iY2NkMDBhMTdkODkuanBlZw?w=1200&h=1200&y=70",
+      "id": "sat-christmas-at-the-grove-2026-12-05",
+      "title": "Christmas at The Grove",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "startTime": "10 AM–2 PM (tree lighting 1:30)",
+      "venue": "The Grove Museum, 902 N Monroe St",
+      "hook": "Free: nature & curator tours, music, crafts, lawn games, treats.",
+      "url": "https://dos.fl.gov/communications/press-releases/2026/the-grove-museum-hosts-christmas-at-the-grove/",
+      "imageUrl": null,
       "tags": [
-        "live music"
+        "holiday",
+        "history",
+        "outdoor",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-i-see-everything-semester-sendoff-2026-12-05",
+      "title": "I See Everything: Semester Sendoff",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "startTime": "8 PM",
+      "venue": "The Yard TLH, 1901 Dahlia Dr",
+      "hook": "Scrapbook, Suffice (last TLH show for a while), Sleep John B, Blame.2, fightfightharm. $10.",
+      "url": "https://musiclocal.org/events/i-see-everything-semester-sendoff-at-the-yard-tlh-2026-12-05-phc1uf",
+      "imageUrl": "https://media.prod.musiclocal.org/v1/z_cCbFTrLMXuOYoCyYJ7PtkRv_TvuKULJJDgBcN5vnE/crop/ZXZlbnRzLzA3NWU5ZDg2LTFiOGQtNDc2YS04YTZkLTQwOTZiMjc5OWRmNi5qcGVn?w=1200&h=1200&y=0",
+      "tags": [
+        "live music",
+        "DIY",
+        "house show",
+        "local bands"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-stranger-than-fiction-2026-12-05",
+      "title": "Stranger Than Fiction",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "startTime": "7–10 PM",
+      "venue": "The Getaway Grille and Bar, 2386 Allen Rd",
+      "hook": "Throwback covers in Eddie's Beer Garden.",
+      "url": "https://musiclocal.org/events/stranger-than-fiction-at-the-getaway-grille-and-bar-2026-12-05-5o4mxa",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "covers"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-pat-ramsey-hospice-benefit-blues-festival-day-2-2026-12-05",
+      "title": "Pat Ramsey Hospice Benefit Blues Festival (Day 2)",
+      "day": "Sat",
+      "date": "2026-12-05",
+      "startTime": "From 2 PM",
+      "venue": "American Legion Hall, 229 Lake Ella Dr",
+      "hook": "Day 2 of the blues benefit, catered food on site.",
+      "url": "https://musiclocal.org/events/2026-pat-ramsey-hospice-benefit-blues-festival-at-legion-hall-2026-12-06-0joxcp",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "blues",
+        "benefit"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-market-days-day-2-2026-12-06",
+      "title": "Market Days (Day 2)",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "startTime": "10 AM–4 PM",
+      "venue": "North Florida Fairgrounds, 441 E Paul Russell Rd",
+      "hook": "Second shot at the 300+ artist market, usually calmer.",
+      "url": "https://marketdays.org/",
+      "imageUrl": null,
+      "tags": [
+        "market",
+        "art",
+        "shopping"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-pat-ramsey-hospice-benefit-blues-festival-day-3-2026-12-06",
+      "title": "Pat Ramsey Hospice Benefit Blues Festival (Day 3)",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "startTime": "2–10 PM",
+      "venue": "American Legion Hall, 229 Lake Ella Dr",
+      "hook": "Roger \"Hurricane\" Wilson, Wild Ginger, Kettle Black, JC & the Backscratchers + more.",
+      "url": "https://musiclocal.org/events/2026-pat-ramsey-hospice-benefit-blues-festival-at-legion-hall-2026-12-06-0joxcp",
+      "imageUrl": "https://media.prod.musiclocal.org/v1/eEfzE7OUxxsGwOjukqGMI6lVUCXtG5AgxKxdba2WeGw/crop/ZXZlbnRzLzgwZWRkZTc2LWQ5YjktNGJmNi04Y2QxLTczNzRjNTE4MmI2NS5qcGVn?w=1200&h=1200&y=0",
+      "tags": [
+        "live music",
+        "blues",
+        "benefit"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-block-party-window-dreams-rachel-hillman-band-mi-2026-12-06",
+      "title": "Block Party: Window Dreams, Rachel Hillman Band, Miracle Roy",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "startTime": "4–9 PM",
+      "venue": "226 E Palmer Ave",
+      "hook": "Outdoor neighborhood block party with three local acts.",
+      "url": "https://musiclocal.org/events/block-party-at-226-east-palmer-avenue-2026-12-06-8mozob",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "DIY",
+        "outdoor",
+        "local bands"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-local-metal-noise-2026-12-06",
+      "title": "Local Metal & Noise",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "startTime": "7–10 PM",
+      "venue": "The Bark, 507 All Saints St",
+      "hook": "Experimentations in Irritation, I'm Dying, Zercher — loud Sunday night.",
+      "url": "https://musiclocal.org/events/local-metal-and-noise-at-the-bark-2026-12-06-f601ip",
+      "imageUrl": null,
+      "tags": [
+        "live music",
+        "DIY",
+        "metal",
+        "noise"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-candy-cane-lane-lights-2026-12-06",
+      "title": "Candy Cane Lane lights",
+      "day": "Sun",
+      "date": "2026-12-06",
+      "startTime": "6–9 PM nightly through Dec 20",
+      "venue": "McCarty Park, 129 W Park Ave",
+      "hook": "Free light stroll under the oaks; opens Sat at Winter Festival.",
+      "url": "https://visittallahassee.com/events/candy-cane-lane-holiday-lights/",
+      "imageUrl": null,
+      "tags": [
+        "holiday",
+        "lights",
+        "outdoor",
+        "free"
       ],
       "sample": false
     }
