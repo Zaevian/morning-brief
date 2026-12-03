@@ -67,5 +67,58 @@
       "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
     },
     "accent": "#6366f1"
+  },
+  "bills": {
+    "asOf": "2026-12-03",
+    "next7Days": [
+      {
+        "date": "2026-12-04",
+        "name": "Klarna Amazon",
+        "amount": 19.67,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-05",
+        "name": "Google One 100 GB",
+        "amount": 1.99,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-05",
+        "name": "Spotify (PayPal)",
+        "amount": 14.85,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-06",
+        "name": "Upgrade loan (Carnival)",
+        "amount": 78.04,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-09",
+        "name": "Klarna Greyhound",
+        "amount": 18.12,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-09",
+        "name": "Upgrade loan (Carnival)",
+        "amount": 67.47,
+        "account": "X Money"
+      }
+    ],
+    "monthEndByAccount": [
+      {
+        "account": "X Money",
+        "amount": 580.14
+      },
+      {
+        "account": "Addition Financial",
+        "amount": 519.06,
+        "note": "includes $120 credit card minimums"
+      }
+    ],
+    "newThisWeek": []
   }
 }
