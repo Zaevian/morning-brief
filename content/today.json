@@ -52,21 +52,21 @@
     "cruiseNote": "Carnival Legend sails from Tampa December 13, 10 days out. April 12, 2027 Paradise is also booked."
   },
   "surprise": {
-    "kind": "on-this-day",
-    "eyebrow": "On this day · December 3, 1994 · 32 years ago",
-    "title": "Nintendo's betrayal built the PlayStation",
-    "body": "On December 3, 1994, Sony released the PlayStation in Japan for ¥39,800, one week after the Sega Saturn, and shops had long queues. It exists because of a breakup. Sony had been building a CD-ROM add-on for the Super Nintendo, and on the first day of CES Sony announced the partnership and its \"Play Station.\" At 9 AM the next morning, Nintendo's Howard Lincoln walked on stage and revealed that Nintendo was now allied with Philips, in what has been called \"the greatest ever betrayal\" in the industry. Furious, Sony chief Norio Ohga and engineer Ken Kutaragi decided to build their own console. It sold 100,000 units on day one. When the US launch came, Sony's Steve Race stepped up at the first E3 after Sega announced the Saturn at $399, said only \"Two ninety-nine,\" and walked off to applause. Under the hood sat a 32-bit MIPS R3000 at 33.8688 MHz, a fun A+ CPU footnote, and its games came on CDs instead of cartridges, which helped lead the industry's move away from cartridges. It became the first entertainment platform to ship over 100 million units. Today in Tallahassee stays gray and dry, about 61F to 70F with a 3% rain chance and sunset at 5:35 PM. Ten days until the Legend sails from Tampa on December 13.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/PSX-Console-wController.jpg/960px-PSX-Console-wController.jpg",
-    "imageAlt": "Original gray Sony PlayStation console with its controller",
+    "kind": "show",
+    "eyebrow": "Tonight · Friday, December 4 · 6 to 9 PM",
+    "title": "Camellia Christmas at Maclay Gardens, once a year",
+    "body": "Only one night a year is the historic Maclay House decorated with fresh Christmas greenery and crisp white camellias, and tonight is that night. Camellia Christmas runs 6 to 9 PM at Maclay Gardens State Park, 3540 Thomasville Road, right next door to your usual Wawa. It is free during the event, with donations welcome for the Friends of Maclay Gardens, who pour hot cider and hand out cookies. You can tour the decorated house, browse a silent auction, visit Santa, and hear live music. It slots neatly after your 5:25 PM BioLife visit, with plenty of evening left before 9. Today stays warm and gray, about 68F to 73F under full cloud, with rain chances peaking near 24% around 5 to 6 PM and easing to about 7% by 7 PM. Sunset is 5:35 PM, so the house will be lit against a dark garden. Nine days until the Legend sails from Tampa on December 13.",
     "link": {
-      "label": "Read the full PlayStation story",
-      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+      "label": "Camellia Christmas event details",
+      "url": "https://www.floridastateparks.org/events/camellia-christmas-3"
     },
     "source": {
-      "label": "Wikipedia, PlayStation (console); image: Evan-Amos (public domain, Wikimedia Commons); Open-Meteo forecast",
-      "url": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+      "label": "Florida State Parks event page; image: State Library and Archives of Florida (public domain, Wikimedia Commons); Open-Meteo forecast",
+      "url": "https://www.floridastateparks.org/events/camellia-christmas-3"
     },
-    "accent": "#6366f1"
+    "accent": "#be123c",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Close-up_view_of_flowers_at_Maclay_Gardens_State_Park-_Tallahassee%2C_Florida_%283340539053%29.jpg",
+    "imageAlt": "Close-up of flowers at Maclay Gardens State Park in Tallahassee"
   },
   "bills": {
     "asOf": "2026-12-04",
