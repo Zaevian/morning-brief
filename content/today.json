@@ -1,9 +1,9 @@
 {
-  "greeting": "Good morning, Zae. The Carnival Legend sails from Tampa in 10 days, and today is a clean day to get ahead on packing and keep your routine steady.",
-  "date": "2026-12-03",
-  "dateDisplay": "Thursday, December 3, 2026",
+  "greeting": "Good morning, Zae. The Carnival Legend sails from Tampa in 9 days, and tonight is the one evening a year Maclay Gardens opens its decorated house for Camellia Christmas.",
+  "date": "2026-12-04",
+  "dateDisplay": "Friday, December 4, 2026",
   "calendar": {
-    "note": "No fixed appointments today beyond your supplement routine.",
+    "note": "Only your supplement routine is fixed today, which leaves the evening open for Camellia Christmas at Maclay Gardens from 6 to 9 PM.",
     "events": [
       {
         "time": "8:00 AM",
@@ -20,12 +20,12 @@
     ]
   },
   "projectMove": {
-    "title": "Give Grad Arena 850 a December push",
-    "body": "Commencement season is the best stretch for graduation portraits, so post one fresh portrait today and confirm your booking link is the one in your Instagram bio. The held Grad Arena fixes still wait for your yes."
+    "title": "Post one Grad Arena portrait before the weekend",
+    "body": "Graduation season rewards steady posting, so share one fresh portrait today and make sure your booking link is the one in your bio. The held Grad Arena fixes still wait for your yes."
   },
   "tip": {
-    "title": "Lay out your cruise documents",
-    "body": "With the Legend sailing in 10 days, set your passport card where you will see it and jot down a short packing list so the final week stays calm."
+    "title": "Start the cruise packing list",
+    "body": "With the Legend sailing in 9 days, write a short packing list tonight and set your passport card where you will see it, so the final week stays calm."
   },
   "cruise": {
     "name": "Carnival Legend",
@@ -40,7 +40,7 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-03T06:55:00-05:00",
+    "asOf": "2026-12-04T06:55:00-05:00",
     "views": {
       "last24h": null,
       "last7d": null
@@ -49,13 +49,14 @@
     "note": "Tracking is not ready yet: counts are left blank rather than guessed."
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, 10 days out. April 12, 2027 Paradise is also booked."
+    "cruiseNote": "Carnival Legend sails from Tampa December 13, 9 days out. April 12, 2027 Paradise is also booked.",
+    "weatherNote": "Tallahassee: warm and gray, about 68 to 73, with a small rain chance near 5 to 6 PM and sunset at 5:35 PM."
   },
   "surprise": {
     "kind": "show",
     "eyebrow": "Tonight · Friday, December 4 · 6 to 9 PM",
     "title": "Camellia Christmas at Maclay Gardens, once a year",
-    "body": "Only one night a year is the historic Maclay House decorated with fresh Christmas greenery and crisp white camellias, and tonight is that night. Camellia Christmas runs 6 to 9 PM at Maclay Gardens State Park, 3540 Thomasville Road, right next door to your usual Wawa. It is free during the event, with donations welcome for the Friends of Maclay Gardens, who pour hot cider and hand out cookies. You can tour the decorated house, browse a silent auction, visit Santa, and hear live music. It slots neatly after your 5:25 PM BioLife visit, with plenty of evening left before 9. Today stays warm and gray, about 68F to 73F under full cloud, with rain chances peaking near 24% around 5 to 6 PM and easing to about 7% by 7 PM. Sunset is 5:35 PM, so the house will be lit against a dark garden. Nine days until the Legend sails from Tampa on December 13.",
+    "body": "Only one night a year is the historic Maclay House decorated with fresh Christmas greenery and crisp white camellias, and tonight is that night. Camellia Christmas runs 6 to 9 PM at Maclay Gardens State Park, 3540 Thomasville Road, right next door to your usual Wawa. It is free during the event, with donations welcome for the Friends of Maclay Gardens, who pour hot cider and hand out cookies. You can tour the decorated house, browse a silent auction, visit Santa, and hear live music. Today stays warm and gray, about 68F to 73F under full cloud, with rain chances peaking near 24% around 5 to 6 PM and easing to about 7% by 7 PM. Sunset is 5:35 PM, so the house will be lit against a dark garden. Nine days until the Legend sails from Tampa on December 13.",
     "link": {
       "label": "Camellia Christmas event details",
       "url": "https://www.floridastateparks.org/events/camellia-christmas-3"
