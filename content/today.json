@@ -1,9 +1,9 @@
 {
-  "greeting": "Good morning, Zae. The Carnival Legend sails from Tampa in 9 days, and tonight is the one evening a year Maclay Gardens opens its decorated house for Camellia Christmas.",
-  "date": "2026-12-04",
-  "dateDisplay": "Friday, December 4, 2026",
+  "greeting": "Good morning, Zae. It is a warm Saturday near 78, and the Carnival Legend sails from Tampa in 8 days.",
+  "date": "2026-12-05",
+  "dateDisplay": "Saturday, December 5, 2026",
   "calendar": {
-    "note": "Only your supplement routine is fixed today, which leaves the evening open for Camellia Christmas at Maclay Gardens from 6 to 9 PM.",
+    "note": "Only your supplement routine is fixed today, so the weekend is yours to use.",
     "events": [
       {
         "time": "8:00 AM",
@@ -20,12 +20,12 @@
     ]
   },
   "projectMove": {
-    "title": "Post one Grad Arena portrait before the weekend",
-    "body": "Graduation season rewards steady posting, so share one fresh portrait today and make sure your booking link is the one in your bio. The held Grad Arena fixes still wait for your yes."
+    "title": "Post one Grad Arena portrait this weekend",
+    "body": "Graduation season rewards steady posting, so share one fresh portrait today and confirm your booking link is the one in your bio. The held Grad Arena fixes still wait for your yes."
   },
   "tip": {
-    "title": "Start the cruise packing list",
-    "body": "With the Legend sailing in 9 days, write a short packing list tonight and set your passport card where you will see it, so the final week stays calm."
+    "title": "Set out your cruise documents",
+    "body": "With the Legend sailing in 8 days, put your passport card where you will see it and draft a short packing list this weekend, so the final week stays calm."
   },
   "cruise": {
     "name": "Carnival Legend",
@@ -40,7 +40,7 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-04T06:55:00-05:00",
+    "asOf": "2026-12-05T06:55:00-05:00",
     "views": {
       "last24h": null,
       "last7d": null
@@ -49,8 +49,8 @@
     "note": "Tracking is not ready yet: counts are left blank rather than guessed."
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, 9 days out. April 12, 2027 Paradise is also booked.",
-    "weatherNote": "Tallahassee: warm and gray, about 68 to 73, with a small rain chance near 5 to 6 PM and sunset at 5:35 PM."
+    "cruiseNote": "Carnival Legend sails from Tampa December 13, 8 days out. April 12, 2027 Paradise is also booked.",
+    "weatherNote": "Tallahassee: warm, about 67 to 78, with a 19% rain chance and sunset at 5:36 PM."
   },
   "surprise": {
     "kind": "on-this-day",
