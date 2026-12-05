@@ -70,14 +70,8 @@
     "imageAlt": "Close-up of flowers at Maclay Gardens State Park in Tallahassee"
   },
   "bills": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "next7Days": [
-      {
-        "date": "2026-12-04",
-        "name": "Klarna Amazon",
-        "amount": 19.67,
-        "account": "X Money"
-      },
       {
         "date": "2026-12-05",
         "name": "Google One 100 GB",
@@ -107,16 +101,22 @@
         "name": "Upgrade loan (Carnival)",
         "amount": 67.47,
         "account": "X Money"
+      },
+      {
+        "date": "2026-12-11",
+        "name": "Snapchat+",
+        "amount": 4.99,
+        "account": "X Money"
       }
     ],
     "monthEndByAccount": [
       {
         "account": "X Money",
-        "amount": 580.14
+        "amount": 582.35
       },
       {
         "account": "Addition Financial",
-        "amount": 519.06,
+        "amount": 497.18,
         "note": "includes $120 credit card minimums"
       }
     ],
