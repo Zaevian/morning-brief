@@ -53,21 +53,21 @@
     "weatherNote": "Tallahassee: warm and gray, about 68 to 73, with a small rain chance near 5 to 6 PM and sunset at 5:35 PM."
   },
   "surprise": {
-    "kind": "show",
-    "eyebrow": "Tonight · Friday, December 4 · 6 to 9 PM",
-    "title": "Camellia Christmas at Maclay Gardens, once a year",
-    "body": "Only one night a year is the historic Maclay House decorated with fresh Christmas greenery and crisp white camellias, and tonight is that night. Camellia Christmas runs 6 to 9 PM at Maclay Gardens State Park, 3540 Thomasville Road, right next door to your usual Wawa. It is free during the event, with donations welcome for the Friends of Maclay Gardens, who pour hot cider and hand out cookies. You can tour the decorated house, browse a silent auction, visit Santa, and hear live music. Today stays warm and gray, about 68F to 73F under full cloud, with rain chances peaking near 24% around 5 to 6 PM and easing to about 7% by 7 PM. Sunset is 5:35 PM, so the house will be lit against a dark garden. Nine days until the Legend sails from Tampa on December 13.",
+    "kind": "on-this-day",
+    "eyebrow": "On this day · December 5, 1901 · 125 years",
+    "title": "Walt Disney was born 125 years ago today",
+    "body": "Walter Elias Disney was born on December 5, 1901, in a small house at 1249 N Tripp Avenue in Chicago's Hermosa neighborhood. His early career was a string of setbacks: in Kansas City he and Ub Iwerks started their own art business, which failed, so both went to work at a film ad company making cutout-animation commercials. Later, when he went to New York in 1928 to ask for a bigger budget for Oswald the Lucky Rabbit, he learned that Universal owned the rights and that most of his artists had been hired away. He and Iwerks answered with a new mouse. Walt wanted to call him Mortimer, but his wife Lillian thought it sounded too pompous and suggested Mickey instead. Walt voiced Mickey himself until 1947. Hollywood called Snow White and the Seven Dwarfs \"Disney's Folly\" because people expected it to bankrupt the studio. It became the first animated feature made in full color and sound, and it earned him an honorary Oscar of one full-sized statuette and seven miniature ones. He still holds the record for the most Academy Awards won by one person, with 22 competitive wins from 59 nominations, plus 4 honorary awards. Tallahassee runs warm today, about 67F to 78F, with rain chances near 19%. Skies clear up toward evening, and sunset is at 5:36 PM. Eight days until the Legend sails from Tampa.",
     "link": {
-      "label": "Camellia Christmas event details",
-      "url": "https://www.floridastateparks.org/events/camellia-christmas-3"
+      "label": "Walt Disney on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Walt_Disney"
     },
     "source": {
-      "label": "Florida State Parks event page; image: State Library and Archives of Florida (public domain, Wikimedia Commons); Open-Meteo forecast",
-      "url": "https://www.floridastateparks.org/events/camellia-christmas-3"
+      "label": "Wikipedia; photo: Boy Scouts of America, 1946 (public domain, Wikimedia Commons); Open-Meteo forecast",
+      "url": "https://en.wikipedia.org/wiki/Walt_Disney"
     },
-    "accent": "#be123c",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Close-up_view_of_flowers_at_Maclay_Gardens_State_Park-_Tallahassee%2C_Florida_%283340539053%29.jpg",
-    "imageAlt": "Close-up of flowers at Maclay Gardens State Park in Tallahassee"
+    "accent": "#1d4ed8",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Walt_Disney_1946_%28cropped2%29.JPG/960px-Walt_Disney_1946_%28cropped2%29.JPG",
+    "imageAlt": "Portrait of Walt Disney in 1946"
   },
   "bills": {
     "asOf": "2026-12-05",
