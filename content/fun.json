@@ -1,133 +1,12 @@
 {
   "mode": "weekend",
   "range": {
-    "start": "2026-12-04",
+    "start": "2026-12-05",
     "end": "2026-12-06",
-    "label": "Fri–Sun, Dec 4–6, 2026"
+    "label": "Sat–Sun, Dec 5–6, 2026"
   },
-  "updatedNote": "Weekend from Chika: Fri Dec 4 – Sun Dec 6 Tallahassee. Image URLs for the Winter Festival, Pat Ramsey blues fest, and I See Everything; others use default card art. Downtown Market is closed for the season.",
+  "updatedNote": "Weekend from Chika, refreshed Saturday: Sat Dec 5 – Sun Dec 6 Tallahassee. Friday cards have passed and are removed. Downtown Market is closed for the season.",
   "events": [
-    {
-      "id": "fri-first-friday-at-railroad-square-2026-12-04",
-      "title": "First Friday at Railroad Square",
-      "day": "Fri",
-      "date": "2026-12-04",
-      "startTime": "6–9 PM",
-      "venue": "Railroad Square Art District, 620 Railroad Sq",
-      "hook": "Free art-district crawl: open galleries, shops, live music, food.",
-      "url": "https://tallahasseearts.org/event/first-fridays-railroad-square-25/",
-      "imageUrl": null,
-      "tags": [
-        "art",
-        "market",
-        "live music",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-camellia-christmas-2026-12-04",
-      "title": "Camellia Christmas",
-      "day": "Fri",
-      "date": "2026-12-04",
-      "startTime": "6–9 PM",
-      "venue": "Maclay Gardens State Park, 3540 Thomasville Rd",
-      "hook": "Once-a-year decorated Maclay House, live music, hot cider & cookies. Free.",
-      "url": "https://www.floridastateparks.org/events/camellia-christmas-3",
-      "imageUrl": null,
-      "tags": [
-        "holiday",
-        "outdoor",
-        "live music",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-get-the-led-out-led-zeppelin-tribute-2026-12-04",
-      "title": "Get The Led Out (Led Zeppelin tribute)",
-      "day": "Fri",
-      "date": "2026-12-04",
-      "startTime": "Doors 7 PM, show 8 PM",
-      "venue": "The Moon, 1105 E Lafayette St",
-      "hook": "Big-room Zeppelin tribute, 18+.",
-      "url": "https://www.moonevents.com/events/detail/get-the-led-out-1583411",
-      "imageUrl": null,
-      "tags": [
-        "live music",
-        "concert",
-        "rock"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-pineapple-tuesday-st-soleil-mira-lazuli-dandelio-2026-12-04",
-      "title": "Pineapple Tuesday, St. Soleil, Mira Lazuli, Dandelioness",
-      "day": "Fri",
-      "date": "2026-12-04",
-      "startTime": "Doors 8 PM, music 8:30 PM",
-      "venue": "The Bark, 507 All Saints St",
-      "hook": "Four-band local bill at the All Saints DIY spot.",
-      "url": "https://musiclocal.org/events/pineapple-tuesday-and-st-soleil-at-the-bark-2026-12-04-xmizyt",
-      "imageUrl": null,
-      "tags": [
-        "live music",
-        "DIY",
-        "local bands"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-mickee-s-holiday-faust-tacular-2026-12-04",
-      "title": "Mickee's Holiday Faust-tacular",
-      "day": "Fri",
-      "date": "2026-12-04",
-      "startTime": "Doors 7 PM, show 8 PM (select dates Dec 4–12)",
-      "venue": "Mickee Faust Club, 2011 S Monroe St",
-      "hook": "Offbeat holiday comedy skits, sing-alongs, food truck. $15–20.",
-      "url": "https://www.mickeefaust.com/tickets/",
-      "imageUrl": null,
-      "tags": [
-        "comedy",
-        "holiday",
-        "theater"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-tlhmssv-tlhdnb-drum-bass-2026-12-04",
-      "title": "TLHMSSV (TLHDNB drum & bass)",
-      "day": "Fri",
-      "date": "2026-12-04",
-      "startTime": "8 PM–midnight",
-      "venue": "NorthFlora Collective, 609 Railroad Sq",
-      "hook": "Rends, Ryan Lunar, Hawkstar, Seraphim. $5 before 9, $10 after (cash), 18+.",
-      "url": "https://www.tallahassee.com/story/entertainment/things-to-do/2026/12/03/from-winter-festival-to-market-days-top-5-things-to-do-tallahassee/93038396007/",
-      "imageUrl": null,
-      "tags": [
-        "electronic",
-        "DIY",
-        "nightlife"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-pat-ramsey-hospice-benefit-blues-festival-day-1-2026-12-04",
-      "title": "Pat Ramsey Hospice Benefit Blues Festival (Day 1)",
-      "day": "Fri",
-      "date": "2026-12-04",
-      "startTime": "7 PM",
-      "venue": "American Legion Hall, 229 Lake Ella Dr",
-      "hook": "20+ blues bands over 3 days for hospice. $15/day, $30 weekend.",
-      "url": "https://musiclocal.org/events/2026-pat-ramsey-hospice-benefit-blues-festival-at-legion-hall-2026-12-06-0joxcp",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/eEfzE7OUxxsGwOjukqGMI6lVUCXtG5AgxKxdba2WeGw/crop/ZXZlbnRzLzgwZWRkZTc2LWQ5YjktNGJmNi04Y2QxLTczNzRjNTE4MmI2NS5qcGVn?w=1200&h=1200&y=0",
-      "tags": [
-        "live music",
-        "blues",
-        "benefit"
-      ],
-      "sample": false
-    },
     {
       "id": "sat-40th-annual-winter-festival-2026-12-05",
       "title": "40th Annual Winter Festival",
@@ -209,7 +88,7 @@
       "venue": "The Getaway Grille and Bar, 2386 Allen Rd",
       "hook": "Throwback covers in Eddie's Beer Garden.",
       "url": "https://musiclocal.org/events/stranger-than-fiction-at-the-getaway-grille-and-bar-2026-12-05-5o4mxa",
-      "imageUrl": null,
+      "imageUrl": "https://media.prod.musiclocal.org/v1/8iTgBzkLU4l4kQKlD2SUiKZ_pXgasRXYc2KjpciPiBg/crop/ODg2MGU0OTAtNDI0Ni0xMWVmLTg3YTgtNDM1ZmMxN2QxZTRkLmpwZWc?w=1200&h=630&y=50",
       "tags": [
         "live music",
         "covers"
@@ -225,7 +104,7 @@
       "venue": "American Legion Hall, 229 Lake Ella Dr",
       "hook": "Day 2 of the blues benefit, catered food on site.",
       "url": "https://musiclocal.org/events/2026-pat-ramsey-hospice-benefit-blues-festival-at-legion-hall-2026-12-06-0joxcp",
-      "imageUrl": null,
+      "imageUrl": "https://media.prod.musiclocal.org/v1/eEfzE7OUxxsGwOjukqGMI6lVUCXtG5AgxKxdba2WeGw/crop/ZXZlbnRzLzgwZWRkZTc2LWQ5YjktNGJmNi04Y2QxLTczNzRjNTE4MmI2NS5qcGVn?w=1200&h=1200&y=0",
       "tags": [
         "live music",
         "blues",
@@ -276,7 +155,7 @@
       "venue": "226 E Palmer Ave",
       "hook": "Outdoor neighborhood block party with three local acts.",
       "url": "https://musiclocal.org/events/block-party-at-226-east-palmer-avenue-2026-12-06-8mozob",
-      "imageUrl": null,
+      "imageUrl": "https://media.prod.musiclocal.org/v1/DlE-Aq9eCXEn1nJF4mdCv6GQV6CPRYISi8x1KmpANc4/crop/ZXZlbnRzLzlkNmNmMmM1LTI2OWItNDkxNC05NDU3LTVmZjRhOTFmMTU3Yy5qcGVn?w=1200&h=1200&y=0",
       "tags": [
         "live music",
         "DIY",
@@ -294,7 +173,7 @@
       "venue": "The Bark, 507 All Saints St",
       "hook": "Experimentations in Irritation, I'm Dying, Zercher — loud Sunday night.",
       "url": "https://musiclocal.org/events/local-metal-and-noise-at-the-bark-2026-12-06-f601ip",
-      "imageUrl": null,
+      "imageUrl": "https://media.prod.musiclocal.org/v1/xwhQwEnkpyWrtWO4s-4qvjO3qcXmrxZZuF2qttTSQVk/crop/ZXZlbnQtaW1hZ2VzL2MzMDQ4NjZlLTY4N2EtNDQxYy1hOGQyLWMwNDBlZGQzNTJmMi5qcGVn?w=1200&h=1200&y=7",
       "tags": [
         "live music",
         "DIY",
