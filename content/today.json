@@ -70,20 +70,8 @@
     "imageAlt": "Portrait of Walt Disney in 1946"
   },
   "bills": {
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "next7Days": [
-      {
-        "date": "2026-12-05",
-        "name": "Google One 100 GB",
-        "amount": 1.99,
-        "account": "X Money"
-      },
-      {
-        "date": "2026-12-05",
-        "name": "Spotify (PayPal)",
-        "amount": 14.85,
-        "account": "X Money"
-      },
       {
         "date": "2026-12-06",
         "name": "Upgrade loan (Carnival)",
@@ -112,7 +100,7 @@
     "monthEndByAccount": [
       {
         "account": "X Money",
-        "amount": 582.35
+        "amount": 565.51
       },
       {
         "account": "Addition Financial",
