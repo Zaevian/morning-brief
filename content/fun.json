@@ -1,117 +1,12 @@
 {
   "mode": "weekend",
   "range": {
-    "start": "2026-12-05",
+    "start": "2026-12-06",
     "end": "2026-12-06",
-    "label": "Sat–Sun, Dec 5–6, 2026"
+    "label": "Sunday, Dec 6, 2026"
   },
-  "updatedNote": "Weekend from Chika, refreshed Saturday: Sat Dec 5 – Sun Dec 6 Tallahassee. Friday cards have passed and are removed. Downtown Market is closed for the season.",
+  "updatedNote": "Refreshed Sunday morning: today's Tallahassee picks only. Saturday cards have passed and are removed.",
   "events": [
-    {
-      "id": "sat-40th-annual-winter-festival-2026-12-05",
-      "title": "40th Annual Winter Festival",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "startTime": "3–10 PM (lighting 6, Jingle Bell Run 6:15, parade 7:15)",
-      "venue": "Downtown Tallahassee",
-      "hook": "The big one: 4 stages, food & craft vendors, Candy Cane Lane, night parade. Free; heavy road closures.",
-      "url": "https://city.talgov.com/parks/winter_festival",
-      "imageUrl": "https://www.tallahassee.com/gcdn/presto/2022/12/04/PTAL/86740e83-3ae8-466f-9359-066340853209-jingle4.jpg?crop=1279,720,x0,y77&width=1279&height=720&format=pjpg&auto=webp",
-      "tags": [
-        "festival",
-        "holiday",
-        "live music",
-        "food",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-market-days-2026-12-05",
-      "title": "Market Days",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "startTime": "10 AM–5 PM",
-      "venue": "North Florida Fairgrounds, 441 E Paul Russell Rd",
-      "hook": "300+ juried artists & craftspeople — prime gift shopping. Also Sunday.",
-      "url": "https://marketdays.org/",
-      "imageUrl": null,
-      "tags": [
-        "market",
-        "art",
-        "shopping"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-christmas-at-the-grove-2026-12-05",
-      "title": "Christmas at The Grove",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "startTime": "10 AM–2 PM (tree lighting 1:30)",
-      "venue": "The Grove Museum, 902 N Monroe St",
-      "hook": "Free: nature & curator tours, music, crafts, lawn games, treats.",
-      "url": "https://dos.fl.gov/communications/press-releases/2026/the-grove-museum-hosts-christmas-at-the-grove/",
-      "imageUrl": null,
-      "tags": [
-        "holiday",
-        "history",
-        "outdoor",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-i-see-everything-semester-sendoff-2026-12-05",
-      "title": "I See Everything: Semester Sendoff",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "startTime": "8 PM",
-      "venue": "The Yard TLH, 1901 Dahlia Dr",
-      "hook": "Scrapbook, Suffice (last TLH show for a while), Sleep John B, Blame.2, fightfightharm. $10.",
-      "url": "https://musiclocal.org/events/i-see-everything-semester-sendoff-at-the-yard-tlh-2026-12-05-phc1uf",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/z_cCbFTrLMXuOYoCyYJ7PtkRv_TvuKULJJDgBcN5vnE/crop/ZXZlbnRzLzA3NWU5ZDg2LTFiOGQtNDc2YS04YTZkLTQwOTZiMjc5OWRmNi5qcGVn?w=1200&h=1200&y=0",
-      "tags": [
-        "live music",
-        "DIY",
-        "house show",
-        "local bands"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-stranger-than-fiction-2026-12-05",
-      "title": "Stranger Than Fiction",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "startTime": "7–10 PM",
-      "venue": "The Getaway Grille and Bar, 2386 Allen Rd",
-      "hook": "Throwback covers in Eddie's Beer Garden.",
-      "url": "https://musiclocal.org/events/stranger-than-fiction-at-the-getaway-grille-and-bar-2026-12-05-5o4mxa",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/8iTgBzkLU4l4kQKlD2SUiKZ_pXgasRXYc2KjpciPiBg/crop/ODg2MGU0OTAtNDI0Ni0xMWVmLTg3YTgtNDM1ZmMxN2QxZTRkLmpwZWc?w=1200&h=630&y=50",
-      "tags": [
-        "live music",
-        "covers"
-      ],
-      "sample": false
-    },
-    {
-      "id": "sat-pat-ramsey-hospice-benefit-blues-festival-day-2-2026-12-05",
-      "title": "Pat Ramsey Hospice Benefit Blues Festival (Day 2)",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "startTime": "From 2 PM",
-      "venue": "American Legion Hall, 229 Lake Ella Dr",
-      "hook": "Day 2 of the blues benefit, catered food on site.",
-      "url": "https://musiclocal.org/events/2026-pat-ramsey-hospice-benefit-blues-festival-at-legion-hall-2026-12-06-0joxcp",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/eEfzE7OUxxsGwOjukqGMI6lVUCXtG5AgxKxdba2WeGw/crop/ZXZlbnRzLzgwZWRkZTc2LWQ5YjktNGJmNi04Y2QxLTczNzRjNTE4MmI2NS5qcGVn?w=1200&h=1200&y=0",
-      "tags": [
-        "live music",
-        "blues",
-        "benefit"
-      ],
-      "sample": false
-    },
     {
       "id": "sun-market-days-day-2-2026-12-06",
       "title": "Market Days (Day 2)",
