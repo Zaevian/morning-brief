@@ -54,20 +54,18 @@
   },
   "surprise": {
     "kind": "on-this-day",
-    "eyebrow": "On this day · December 5, 1901 · 125 years",
-    "title": "Walt Disney was born 125 years ago today",
-    "body": "Walter Elias Disney was born on December 5, 1901, in a small house at 1249 N Tripp Avenue in Chicago's Hermosa neighborhood. His early career was a string of setbacks: in Kansas City he and Ub Iwerks started their own art business, which failed, so both went to work at a film ad company making cutout-animation commercials. Later, when he went to New York in 1928 to ask for a bigger budget for Oswald the Lucky Rabbit, he learned that Universal owned the rights and that most of his artists had been hired away. He and Iwerks answered with a new mouse. Walt wanted to call him Mortimer, but his wife Lillian thought it sounded too pompous and suggested Mickey instead. Walt voiced Mickey himself until 1947. Hollywood called Snow White and the Seven Dwarfs \"Disney's Folly\" because people expected it to bankrupt the studio. It became the first animated feature made in full color and sound, and it earned him an honorary Oscar of one full-sized statuette and seven miniature ones. He still holds the record for the most Academy Awards won by one person, with 22 competitive wins from 59 nominations, plus 4 honorary awards. Tallahassee runs warm today, about 67F to 78F, with rain chances near 19%. Skies clear up toward evening, and sunset is at 5:36 PM. Eight days until the Legend sails from Tampa.",
+    "eyebrow": "On this day · December 6, 1999 · 27 years",
+    "title": "The record industry sued Napster 27 years ago today",
+    "body": "On December 6, 1999, the Recording Industry Association of America filed suit against Napster, the file-sharing app that had launched only six months earlier. Shawn Fanning and Sean Parker built it, and the name came from Fanning's high school nickname, \"Nappy.\" It did one thing beautifully: swapping MP3s, including rare tracks, unreleased studio cuts, and concert bootlegs you could not find anywhere else. College dorm networks buckled, with MP3 transfers reaching as much as 61% of outside traffic, so many schools blocked it outright. Then the fights got loud. Metallica sued after a demo of \"I Disappear\" leaked and reached radio, and Dr. Dre followed a month later. Meanwhile Radiohead's Kid A leaked three weeks early, and the band still scored its first U.S. chart entry. Verified use peaked at 26.4 million people in February 2001, and the network went dark that July. Here is the A+ angle: Napster was not fully peer to peer. The songs moved directly between users' computers, but a central Napster server held the index of every shared file, and that single point is exactly what a court could order shut. Gnutella, FastTrack, and BitTorrent spread the index out, which is why they were so much harder to stop. Tallahassee stays mild and gray today, about 66F to 74F under cloud with rain chances near 10%, and sunset is at 5:36 PM. Seven days until the Legend sails from Tampa.",
     "link": {
-      "label": "Walt Disney on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Walt_Disney"
+      "label": "Napster on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Napster"
     },
     "source": {
-      "label": "Wikipedia; photo: Boy Scouts of America, 1946 (public domain, Wikimedia Commons); Open-Meteo forecast",
-      "url": "https://en.wikipedia.org/wiki/Walt_Disney"
+      "label": "Wikipedia (Napster; On this day, December 6); Open-Meteo forecast",
+      "url": "https://en.wikipedia.org/wiki/Napster"
     },
-    "accent": "#1d4ed8",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Walt_Disney_1946_%28cropped2%29.JPG/960px-Walt_Disney_1946_%28cropped2%29.JPG",
-    "imageAlt": "Portrait of Walt Disney in 1946"
+    "accent": "#7c3aed"
   },
   "bills": {
     "asOf": "2026-12-06",
