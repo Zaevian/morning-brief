@@ -69,14 +69,8 @@
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/960px-The_Blue_Marble%2C_AS17-148-22727.jpg"
   },
   "bills": {
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "next7Days": [
-      {
-        "date": "2026-12-06",
-        "name": "Upgrade loan (Carnival)",
-        "amount": 78.04,
-        "account": "X Money"
-      },
       {
         "date": "2026-12-09",
         "name": "Klarna Greyhound",
@@ -99,7 +93,7 @@
     "monthEndByAccount": [
       {
         "account": "X Money",
-        "amount": 565.51
+        "amount": 487.47
       },
       {
         "account": "Addition Financial",
