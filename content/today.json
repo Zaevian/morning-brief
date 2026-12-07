@@ -54,18 +54,19 @@
   },
   "surprise": {
     "kind": "on-this-day",
-    "eyebrow": "On this day · December 6, 1999 · 27 years",
-    "title": "The record industry sued Napster 27 years ago today",
-    "body": "On December 6, 1999, the Recording Industry Association of America filed suit against Napster, the file-sharing app that had launched only six months earlier. Shawn Fanning and Sean Parker built it, and the name came from Fanning's high school nickname, \"Nappy.\" It did one thing beautifully: swapping MP3s, including rare tracks, unreleased studio cuts, and concert bootlegs you could not find anywhere else. College dorm networks buckled, with MP3 transfers reaching as much as 61% of outside traffic, so many schools blocked it outright. Then the fights got loud. Metallica sued after a demo of \"I Disappear\" leaked and reached radio, and Dr. Dre followed a month later. Meanwhile Radiohead's Kid A leaked three weeks early, and the band still scored its first U.S. chart entry. Verified use peaked at 26.4 million people in February 2001, and the network went dark that July. Here is the A+ angle: Napster was not fully peer to peer. The songs moved directly between users' computers, but a central Napster server held the index of every shared file, and that single point is exactly what a court could order shut. Gnutella, FastTrack, and BitTorrent spread the index out, which is why they were so much harder to stop. Tallahassee stays mild and gray today, about 66F to 74F under cloud with rain chances near 10%, and sunset is at 5:36 PM. Seven days until the Legend sails from Tampa.",
+    "eyebrow": "On this day · December 7, 1972 · 54 years",
+    "title": "The Blue Marble was shot 54 years ago this morning",
+    "body": "At about 5:39 AM Eastern on December 7, 1972, roughly five hours after Apollo 17 launched, someone aboard pointed a Hasselblad out the window at the whole sunlit Earth from about 29,400 km away. The settings will feel familiar to a photographer: a Hasselblad 500 EL with an 80 mm Zeiss Planar lens, Kodak Ektachrome SO-368 film, f/2.8 at 1/250 of a second. The frame, AS17-148-22727, runs from the Mediterranean down to Antarctica, and it was the first time an Apollo trajectory and the season lined up to catch the south polar ice cap. Africa's coastline, Arabia, Madagascar, and even a cyclone over the Indian Ocean are all visible. The original actually had the South Pole at the top; the famous version was cropped, rotated, and processed, and it became one of the most reproduced images in history. Nobody has settled who pressed the shutter: NASA credits the whole crew, and Gene Cernan, Ronald Evans, and Harrison Schmitt have each claimed it. Tallahassee runs about 58F to 75F today under heavy cloud with rain chances up to 39%, thinning near sunset at 5:36 PM. Six days until the Legend sails from Tampa.",
     "link": {
-      "label": "Napster on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Napster"
+      "label": "The Blue Marble on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Blue_Marble"
     },
     "source": {
-      "label": "Wikipedia (Napster; On this day, December 6); Open-Meteo forecast",
-      "url": "https://en.wikipedia.org/wiki/Napster"
+      "label": "Wikipedia (The Blue Marble); photo NASA / Apollo 17 crew, public domain via Wikimedia Commons; Open-Meteo forecast",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
     },
-    "accent": "#7c3aed"
+    "accent": "#2563eb",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/960px-The_Blue_Marble%2C_AS17-148-22727.jpg"
   },
   "bills": {
     "asOf": "2026-12-06",
