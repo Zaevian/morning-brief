@@ -1,97 +1,105 @@
 {
-  "mode": "weekend",
+  "mode": "week",
   "range": {
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "label": "Sunday, Dec 6, 2026"
+    "start": "2026-12-07",
+    "end": "2026-12-10",
+    "label": "Mon-Thu, Dec 7-10, 2026"
   },
-  "updatedNote": "Refreshed Sunday morning: today's Tallahassee picks only. Saturday cards have passed and are removed.",
+  "updatedNote": "Refreshed Monday morning: holiday concerts, trivia, and a Railroad Square jazz night for the week.",
   "events": [
     {
-      "id": "sun-market-days-day-2-2026-12-06",
-      "title": "Market Days (Day 2)",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "startTime": "10 AM–4 PM",
-      "venue": "North Florida Fairgrounds, 441 E Paul Russell Rd",
-      "hook": "Second shot at the 300+ artist market, usually calmer.",
-      "url": "https://marketdays.org/",
+      "id": "mon-edison-trivia-2026-12-07",
+      "title": "Live Trivia at The Edison",
+      "day": "Mon",
+      "date": "2026-12-07",
+      "venue": "The Edison, 470 Suwannee St",
+      "startTime": "7:00 PM",
+      "hook": "Free weekly trivia in Cascades Park with dinner and drinks on hand.",
+      "url": "https://allevents.in/tallahassee/weekly-live-trivia-at-the-edison-tallahassee/100002003770366105",
+      "imageUrl": "https://cdn-az.allevents.in/events3/banners/84e6b70f8fd6e5074601c2c155bc1e7ea8d02c9acf06e888d5721a30287231a8-rimg-w1200-h628-dc781818-gmir.jpg?v=1792679469",
+      "tags": [
+        "trivia",
+        "food"
+      ],
+      "sample": false
+    },
+    {
+      "id": "mon-capital-city-band-holiday-2026-12-07",
+      "title": "Capital City Band Holiday Concert",
+      "day": "Mon",
+      "date": "2026-12-07",
+      "venue": "Tallahassee Senior Center, 1400 N Monroe St",
+      "startTime": "7:15 PM",
+      "hook": "Holiday sing-along favorites for a $5 donation, with a reception after.",
+      "url": "https://tallahasseearts.org/event/capital-city-band-holiday-concert/",
       "imageUrl": null,
       "tags": [
-        "market",
-        "art",
-        "shopping"
+        "live music",
+        "holiday"
       ],
       "sample": false
     },
     {
-      "id": "sun-pat-ramsey-hospice-benefit-blues-festival-day-3-2026-12-06",
-      "title": "Pat Ramsey Hospice Benefit Blues Festival (Day 3)",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "startTime": "2–10 PM",
-      "venue": "American Legion Hall, 229 Lake Ella Dr",
-      "hook": "Roger \"Hurricane\" Wilson, Wild Ginger, Kettle Black, JC & the Backscratchers + more.",
-      "url": "https://musiclocal.org/events/2026-pat-ramsey-hospice-benefit-blues-festival-at-legion-hall-2026-12-06-0joxcp",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/eEfzE7OUxxsGwOjukqGMI6lVUCXtG5AgxKxdba2WeGw/crop/ZXZlbnRzLzgwZWRkZTc2LWQ5YjktNGJmNi04Y2QxLTczNzRjNTE4MmI2NS5qcGVn?w=1200&h=1200&y=0",
+      "id": "tue-civic-chorale-winter-day-2026-12-08",
+      "title": "Tallahassee Civic Chorale: A Winter Day",
+      "day": "Tue",
+      "date": "2026-12-08",
+      "venue": "Turner Auditorium, 444 Appleyard Dr",
+      "startTime": "7:30 PM",
+      "hook": "Chorus, piano, and cello take on Sarah Quartel's wintry five-movement piece.",
+      "url": "https://tallahasseearts.org/event/tallahassee-civic-chorale-presents-a-winter-day/",
+      "imageUrl": "https://tallahasseearts.org/wp-content/uploads/sites/tallahasseearts.org/images/2025/06/event-featured-hope-inspiration-the-tallahassee-civic-chorales-summer-2025-concert-1750629106.jpeg",
       "tags": [
         "live music",
-        "blues",
-        "benefit"
+        "holiday"
       ],
       "sample": false
     },
     {
-      "id": "sun-block-party-window-dreams-rachel-hillman-band-mi-2026-12-06",
-      "title": "Block Party: Window Dreams, Rachel Hillman Band, Miracle Roy",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "startTime": "4–9 PM",
-      "venue": "226 E Palmer Ave",
-      "hook": "Outdoor neighborhood block party with three local acts.",
-      "url": "https://musiclocal.org/events/block-party-at-226-east-palmer-avenue-2026-12-06-8mozob",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/DlE-Aq9eCXEn1nJF4mdCv6GQV6CPRYISi8x1KmpANc4/crop/ZXZlbnRzLzlkNmNmMmM1LTI2OWItNDkxNC05NDU3LTVmZjRhOTFmMTU3Yy5qcGVn?w=1200&h=1200&y=0",
+      "id": "wed-almost-christmas-concert-2026-12-09",
+      "title": "The Almost Christmas Concert",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "venue": "Theatre Tallahassee, 1861 Thomasville Rd",
+      "startTime": "7:30 PM",
+      "hook": "Pierce Pettis and Del Suggs's holiday tradition sold out last year in Midtown.",
+      "url": "https://visittallahassee.com/events/the-almost-christmas-concert-with-del-suggs-pierce-pettis/",
+      "imageUrl": "https://visittallahassee.com/wp-content/uploads/2026/11/event-featured-the-almost-christmas-concert-with-del-suggs-pierce-pettis-1795483959-1920x666-1.jpe",
       "tags": [
         "live music",
-        "DIY",
-        "outdoor",
-        "local bands"
+        "holiday"
       ],
       "sample": false
     },
     {
-      "id": "sun-local-metal-noise-2026-12-06",
-      "title": "Local Metal & Noise",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "startTime": "7–10 PM",
-      "venue": "The Bark, 507 All Saints St",
-      "hook": "Experimentations in Irritation, I'm Dying, Zercher — loud Sunday night.",
-      "url": "https://musiclocal.org/events/local-metal-and-noise-at-the-bark-2026-12-06-f601ip",
-      "imageUrl": "https://media.prod.musiclocal.org/v1/xwhQwEnkpyWrtWO4s-4qvjO3qcXmrxZZuF2qttTSQVk/crop/ZXZlbnQtaW1hZ2VzL2MzMDQ4NjZlLTY4N2EtNDQxYy1hOGQyLWMwNDBlZGQzNTJmMi5qcGVn?w=1200&h=1200&y=7",
+      "id": "thu-jimmy-lohman-northflora-2026-12-10",
+      "title": "Jimmy Lohman Live at NorthFlora",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "venue": "NorthFlora Collective, 609 Railroad Square",
+      "startTime": "7:00 PM",
+      "hook": "Jazz standards and 60s and 70s classics in Railroad Square, $10 at the door.",
+      "url": "https://allevents.in/tallahassee/jimmy-lohman-live-at-northflora-collectives-dark-side/200031182755617",
+      "imageUrl": "https://cdn-az.allevents.in/events1/banners/73ec84e52de54b02771c38c62bf6a17531416b45f851d9346fd437984bfde96a-rimg-w768-h960-dcf8b848-gmir?v=1796122217",
       "tags": [
         "live music",
-        "DIY",
-        "metal",
-        "noise"
+        "jazz"
       ],
       "sample": false
     },
     {
-      "id": "sun-candy-cane-lane-lights-2026-12-06",
-      "title": "Candy Cane Lane lights",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "startTime": "6–9 PM nightly through Dec 20",
-      "venue": "McCarty Park, 129 W Park Ave",
-      "hook": "Free light stroll under the oaks; opens Sat at Winter Festival.",
-      "url": "https://visittallahassee.com/events/candy-cane-lane-holiday-lights/",
+      "id": "thu-barron-ryan-most-wonderful-time-2026-12-10",
+      "title": "Barron Ryan: The Most Wonderful Time",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "venue": "Fred Turner Auditorium, 444 Appleyard Dr",
+      "startTime": "7:30 PM",
+      "hook": "Jazz pianist reworks holiday carols for Opening Nights; tickets are nearly gone.",
+      "url": "https://tallahasseearts.org/event/barron-ryan-the-most-wonderful-time/",
       "imageUrl": null,
       "tags": [
-        "holiday",
-        "lights",
-        "outdoor",
-        "free"
+        "live music",
+        "holiday"
       ],
       "sample": false
     }
