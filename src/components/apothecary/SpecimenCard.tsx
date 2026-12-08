@@ -93,9 +93,7 @@ export function SpecimenCard({
               </p>
             ) : null}
           </div>
-          {identification?.score_disclaimer ? (
-            <p className="apo-quiet mt-2 text-sm leading-relaxed">{identification.score_disclaimer}</p>
-          ) : null}
+          {identification ? <p className="apo-quiet mt-2 text-sm leading-relaxed">Scores are independent estimates.</p> : null}
           {cameraLabel ? <p className="apo-quiet mt-1 text-sm">{cameraLabel}</p> : null}
 
           {alternates.length > 0 ? (
@@ -152,7 +150,7 @@ export function SpecimenCard({
                   <details className="mt-1">
                     <summary>Request location</summary>
                     <p className="apo-quiet mt-1 text-sm leading-relaxed">
-                      No place name was recorded. Names and coordinates are never guessed. A curator can add a label later.
+                      No place name was recorded. A curator can add a label later.
                     </p>
                   </details>
                 ) : null}

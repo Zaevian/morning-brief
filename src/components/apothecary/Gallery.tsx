@@ -119,7 +119,7 @@ export function Gallery({
       </section>
 
       <p className="mt-8 max-w-2xl text-sm leading-relaxed text-[var(--muted)]">
-        Match scores are independent estimates. An edibility line is never a safety verification.
+        Match scores are independent estimates.
       </p>
 
       <search aria-label="Search the collection" className="apo-filters mt-6 grid gap-3">
