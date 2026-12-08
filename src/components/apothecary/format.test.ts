@@ -5,9 +5,11 @@ import {
   captureDateISO,
   formatCaptureDate,
   formatExifStamp,
+  httpUrl,
   observationPhoto,
   presentLocation,
 } from "./format";
+import { apiSearchParams, DEFAULT_FILTERS } from "./model";
 
 const TALLAHASSEE = {
   label: "Leon County Tax Collector office parking lot, Metropolitan Blvd, Tallahassee, FL",
@@ -99,6 +101,38 @@ test("observer and camera notes follow the source, and a coarse point is marked 
   });
   assert.equal(camera.sourceNote, "From the photograph");
   assert.equal(camera.approx, null);
+});
+
+test("source and portrait links stay on http or https", () => {
+  assert.equal(httpUrl("https://example.com/guide"), "https://example.com/guide");
+  assert.equal(httpUrl("http://example.com/guide"), "http://example.com/guide");
+  assert.equal(httpUrl("javascript:alert(1)"), null);
+  assert.equal(httpUrl("data:image/svg+xml,abc"), null);
+  assert.equal(httpUrl("/api/apothecary/media/MED-1"), null);
+  assert.equal(httpUrl(null), null);
+});
+
+test("gallery filters map onto the search API", () => {
+  const params = apiSearchParams({
+    ...DEFAULT_FILTERS,
+    q: "oak",
+    location: "Tallahassee",
+    from: "2026-12-01",
+    to: "2026-12-07",
+    nativeStatus: "native",
+    toxicity: "none known",
+    confidence: "High",
+    sort: "rarity",
+  });
+  assert.equal(params.get("q"), "oak");
+  assert.equal(params.get("place"), "Tallahassee");
+  assert.equal(params.get("taken_from"), "2026-12-01");
+  assert.equal(params.get("taken_to"), "2026-12-07");
+  assert.equal(params.get("native_status"), "native");
+  assert.equal(params.get("toxicity"), "none known");
+  assert.equal(params.get("confidence"), "High");
+  assert.equal(params.get("sort"), "rarity");
+  assert.equal(apiSearchParams(DEFAULT_FILTERS).get("sort"), null);
 });
 
 test("one specimen photo is the first observation image, not a portrait and not a second frame", () => {

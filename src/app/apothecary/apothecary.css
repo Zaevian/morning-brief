@@ -36,16 +36,51 @@
   position: relative;
   overflow: hidden;
   border-radius: 1.35rem;
-  padding: 11px;
-  background-image:
-    repeating-linear-gradient(115deg, transparent 0 2px, rgba(255, 255, 255, 0.16) 2px 3px),
-    linear-gradient(145deg, var(--metal-hi) 0%, var(--metal-mid) 24%, var(--metal-lo) 48%, var(--metal-mid) 68%, var(--metal-hi) 100%);
+  padding: 12px;
+  --metal-edge: #fff;
+  --metal-shadow: #3a3228;
+  background: var(--metal-lo);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.75),
-    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
-    0 18px 40px -24px rgba(0, 0, 0, 0.85),
-    0 0 0 1px rgba(0, 0, 0, 0.25);
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -3px 5px rgba(0, 0, 0, 0.45),
+    0 0 0 1px var(--metal-shadow),
+    0 16px 34px -20px rgba(0, 0, 0, 0.75);
   color: var(--filigree);
+}
+
+.apo-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  padding: 12px;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(100deg, transparent 0 3px, rgba(255, 255, 255, 0.16) 3px 4px),
+    conic-gradient(
+      from 210deg,
+      var(--metal-edge),
+      var(--metal-hi) 12%,
+      var(--metal-mid) 28%,
+      var(--metal-shadow) 42%,
+      var(--metal-lo) 55%,
+      var(--metal-mid) 70%,
+      var(--metal-hi) 86%,
+      var(--metal-edge)
+    );
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+.apo-frame-compact::before {
+  padding: 8px;
 }
 
 .apo-frame::after {
@@ -54,8 +89,8 @@
   inset: 0;
   border-radius: inherit;
   pointer-events: none;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.42), transparent 28%, transparent 62%, rgba(255, 255, 255, 0.14));
-  z-index: 2;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.28), transparent 30%, transparent 68%, rgba(255, 255, 255, 0.1));
+  z-index: 0;
 }
 
 .apo-frame-compact {
@@ -64,51 +99,63 @@
 }
 
 .apo-rarity-common {
-  --metal-hi: #fbfcfe;
+  --metal-edge: #ffffff;
+  --metal-hi: #f4f7fb;
   --metal-mid: #c5ced8;
-  --metal-lo: #6e7c8c;
-  --filigree: #3e4c5c;
-  --glow: rgba(210, 220, 232, 0.55);
+  --metal-lo: #7d8b9c;
+  --metal-shadow: #3d4856;
+  --filigree: #2a3544;
+  --glow: rgba(230, 236, 244, 0.75);
 }
 
 .apo-rarity-uncommon {
-  --metal-hi: #e9fff4;
-  --metal-mid: #1f9d62;
-  --metal-lo: #0c5a38;
-  --filigree: #083d26;
-  --glow: rgba(70, 210, 140, 0.45);
+  --metal-edge: #e7ffe8;
+  --metal-hi: #5dff9a;
+  --metal-mid: #00a35a;
+  --metal-lo: #046b32;
+  --metal-shadow: #012814;
+  --filigree: #013216;
+  --glow: rgba(0, 170, 80, 0.65);
 }
 
 .apo-rarity-rare {
-  --metal-hi: #e8f1ff;
-  --metal-mid: #2c66c9;
-  --metal-lo: #0c2f6e;
-  --filigree: #071c44;
-  --glow: rgba(90, 150, 255, 0.45);
+  --metal-edge: #f5f9ff;
+  --metal-hi: #c5dcff;
+  --metal-mid: #2a62c8;
+  --metal-lo: #0d3278;
+  --metal-shadow: #061833;
+  --filigree: #071833;
+  --glow: rgba(70, 130, 255, 0.55);
 }
 
 .apo-rarity-elusive {
-  --metal-hi: #f7e9ff;
-  --metal-mid: #8d4fbc;
-  --metal-lo: #4a2170;
-  --filigree: #2d1248;
-  --glow: rgba(190, 130, 255, 0.45);
+  --metal-edge: #fbf4ff;
+  --metal-hi: #e4c6ff;
+  --metal-mid: #8a45c4;
+  --metal-lo: #4c1878;
+  --metal-shadow: #2a0c44;
+  --filigree: #2a0e40;
+  --glow: rgba(180, 110, 255, 0.55);
 }
 
 .apo-rarity-legendary {
-  --metal-hi: #fff6d4;
-  --metal-mid: #e0b44a;
-  --metal-lo: #8a6418;
-  --filigree: #5c3e08;
-  --glow: rgba(255, 200, 80, 0.5);
+  --metal-edge: #fff8e4;
+  --metal-hi: #ffe7a3;
+  --metal-mid: #e0b03a;
+  --metal-lo: #8a5e10;
+  --metal-shadow: #4a3006;
+  --filigree: #4a3208;
+  --glow: rgba(255, 196, 70, 0.6);
 }
 
 .apo-rarity-unknown {
+  --metal-edge: #fff8ef;
   --metal-hi: #f3ece3;
   --metal-mid: #a89480;
   --metal-lo: #6a5646;
+  --metal-shadow: #3a2c22;
   --filigree: #3f2e22;
-  --glow: rgba(160, 130, 100, 0.35);
+  --glow: rgba(160, 130, 100, 0.4);
 }
 
 .apo-frame-sheen {

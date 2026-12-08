@@ -1,37 +1,13 @@
-import type { ConfidenceLabel } from "@/lib/apothecary/types";
+import type { ApproxTime, ConfidenceLabel, SearchRow, SearchSortKey, VisualGroup } from "@/lib/apothecary/types";
 import { captureDateISO, displayName } from "./format";
+
+export type { SearchRow };
 
 function named(parts: { commonName?: string | null; scientificName?: string | null; candidate?: string | null }): string {
   return displayName({ common_name: parts.commonName, scientific_name: parts.scientificName ?? parts.candidate });
 }
 
-/** One public search row. Not a card payload; the card route has the full record. */
-export interface SearchRow {
-  observation_id: string;
-  observed_date: string | null;
-  approx_time: string | null;
-  location_label: string | null;
-  created_at: string | null;
-  species_id: string | null;
-  scientific_name: string | null;
-  common_name: string | null;
-  visual_group: string | null;
-  rarity_tier: string | null;
-  rarity_color: string | null;
-  rarity_provisional: boolean;
-  edible: string | null;
-  iucn_status: string | null;
-  family: string | null;
-  id_status: string | null;
-  resolved_rank: string | null;
-  verified_by_human: boolean;
-  top_score: number | null;
-  top_candidate: string | null;
-  identification_confidence_label: ConfidenceLabel | null;
-  cover_url: string | null;
-}
-
-export type CatalogSort = "captured" | "rarity" | "alpha" | "discovered";
+export type CatalogSort = SearchSortKey;
 export type CatalogView = "grid" | "list" | "species";
 
 export interface CatalogFilters {
@@ -60,16 +36,20 @@ export const DEFAULT_FILTERS: CatalogFilters = {
   to: "",
   toxicity: "",
   nativeStatus: "",
-  sort: "captured",
+  sort: "newest",
   view: "grid",
 };
 
-export interface SpeciesFacets {
-  toxicity: string | null;
-  nativeStatus: string | null;
-}
-
-const SORTS: readonly CatalogSort[] = ["captured", "rarity", "alpha", "discovered"];
+const SORT_FROM_URL: Record<string, CatalogSort> = {
+  newest: "newest",
+  oldest: "oldest",
+  name: "name",
+  rarity: "rarity",
+  confidence: "confidence",
+  captured: "newest",
+  discovered: "newest",
+  alpha: "name",
+};
 const VIEWS: readonly CatalogView[] = ["grid", "list", "species"];
 const CONFIDENCE: readonly ConfidenceLabel[] = ["High", "Medium", "Low"];
 
@@ -108,7 +88,15 @@ export const TOXICITY_OPTIONS = [
 ] as const;
 export const NATIVE_OPTIONS = ["native", "introduced", "invasive", "unknown"] as const;
 
-const RARITY_RANK: Record<string, number> = { Legendary: 0, Elusive: 1, Rare: 2, Uncommon: 3, Common: 4 };
+const VISUAL_GROUPS = new Set<string>([
+  "tree", "flowering_plant", "vine", "general_plant", "mushroom", "lichen", "moss", "fern",
+  "butterfly_moth", "beetle", "other_insect", "spider", "other_arachnid", "bird", "mammal",
+  "fish", "reptile", "amphibian", "mollusc", "other",
+]);
+const APPROX_TIMES = new Set<string>(["dawn", "morning", "midday", "afternoon", "evening", "night", "unknown"]);
+const NATIVE = new Set<string>(["native", "introduced", "invasive", "unknown"]);
+const ID_STATUS = new Set<string>(["pending", "proposed", "user_reviewed", "verified", "revised"]);
+const RANKS = new Set<string>(["species", "genus", "family", "order", "higher"]);
 
 export function normalizeSearchRow(value: unknown): SearchRow | null {
   if (!value || typeof value !== "object") return null;
@@ -118,27 +106,35 @@ export function normalizeSearchRow(value: unknown): SearchRow | null {
   return {
     observation_id: row.observation_id,
     observed_date: asString(row.observed_date),
-    approx_time: asString(row.approx_time),
+    approx_time: (asMember(row.approx_time, APPROX_TIMES) ?? "unknown") as ApproxTime,
     location_label: asString(row.location_label),
-    created_at: asString(row.created_at),
+    created_at: asString(row.created_at) ?? "",
     species_id: asString(row.species_id),
     scientific_name: asString(row.scientific_name),
     common_name: asString(row.common_name),
-    visual_group: asString(row.visual_group),
+    visual_group: asMember(row.visual_group, VISUAL_GROUPS) as VisualGroup | null,
+    organism_type: asString(row.organism_type),
     rarity_tier: asString(row.rarity_tier),
     rarity_color: asString(row.rarity_color),
-    rarity_provisional: row.rarity_provisional === true,
+    rarity_provisional: row.rarity_provisional === true ? true : row.rarity_provisional === false ? false : null,
     edible: asString(row.edible),
     iucn_status: asString(row.iucn_status),
     family: asString(row.family),
-    id_status: asString(row.id_status),
-    resolved_rank: asString(row.resolved_rank),
-    verified_by_human: row.verified_by_human === true,
+    native_status: asMember(row.native_status, NATIVE) as SearchRow["native_status"],
+    native_region: asString(row.native_region),
+    toxicity_humans_level: asString(row.toxicity_humans_level),
+    id_status: asMember(row.id_status, ID_STATUS) as SearchRow["id_status"],
+    resolved_rank: asMember(row.resolved_rank, RANKS) as SearchRow["resolved_rank"],
+    verified_by_human: row.verified_by_human === true ? true : row.verified_by_human === false ? false : null,
     top_score: asNumber(row.top_score),
     top_candidate: asString(row.top_candidate),
     identification_confidence_label: CONFIDENCE.includes(confidence as ConfidenceLabel) ? (confidence as ConfidenceLabel) : null,
     cover_url: asString(row.cover_url),
   };
+}
+
+function asMember(value: unknown, allowed: Set<string>): string | null {
+  return typeof value === "string" && allowed.has(value) ? value : null;
 }
 
 function asString(value: unknown): string | null {
@@ -171,7 +167,7 @@ export function filtersFromSearchParams(params: URLSearchParams): CatalogFilters
     to: params.get("to") ?? "",
     toxicity: params.get("toxicity") ?? "",
     nativeStatus: params.get("native") ?? "",
-    sort: SORTS.includes(sort as CatalogSort) ? (sort as CatalogSort) : "captured",
+    sort: (sort && SORT_FROM_URL[sort]) || "newest",
     view: VIEWS.includes(view as CatalogView) ? (view as CatalogView) : "grid",
   };
 }
@@ -202,7 +198,7 @@ export function filtersToSearchParams(filters: CatalogFilters): URLSearchParams 
   for (const [key, value] of entries) {
     if (value) params.set(key, value);
   }
-  if (filters.sort !== "captured") params.set("sort", filters.sort);
+  if (filters.sort !== "newest") params.set("sort", filters.sort);
   if (filters.view !== "grid") params.set("view", filters.view);
   return params;
 }
@@ -219,57 +215,55 @@ export function filtersActive(filters: CatalogFilters): boolean {
       filters.to ||
       filters.toxicity ||
       filters.nativeStatus ||
-      filters.sort !== "captured",
+      filters.sort !== "newest",
   );
 }
 
-function same(value: string | null | undefined, expected: string): boolean {
-  return (value ?? "unknown").trim().toLowerCase() === expected.trim().toLowerCase();
+/** Query string for GET /api/apothecary/search. UI names are mapped onto the contract params. */
+export function apiSearchParams(filters: CatalogFilters, offset = 0): URLSearchParams {
+  const params = new URLSearchParams();
+  const text = filters.q.trim();
+  if (text) params.set("q", text);
+  if (filters.organism) params.set("visual_group", filters.organism);
+  if (filters.rarity) params.set("rarity", filters.rarity);
+  if (filters.edible) params.set("edible", filters.edible);
+  if (filters.confidence) params.set("confidence", filters.confidence);
+  const place = filters.location.trim().slice(0, 100);
+  if (place) params.set("place", place);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(filters.from)) params.set("taken_from", filters.from);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(filters.to)) params.set("taken_to", filters.to);
+  if (filters.toxicity) params.set("toxicity", filters.toxicity);
+  if (filters.nativeStatus) params.set("native_status", filters.nativeStatus);
+  if (filters.sort !== "newest") params.set("sort", filters.sort);
+  params.set("limit", "200");
+  params.set("offset", String(offset));
+  return params;
 }
 
-export function applyFilters(
-  rows: readonly SearchRow[],
-  filters: CatalogFilters,
-  facets: Readonly<Record<string, SpeciesFacets | "error">>,
-): SearchRow[] {
-  const query = filters.q.trim().toLowerCase();
-  const where = filters.location.trim().toLowerCase();
-  return rows.filter((row) => {
-    if (query) {
-      const haystack = `${row.common_name ?? ""} ${row.scientific_name ?? ""}`.toLowerCase();
-      if (!haystack.includes(query)) return false;
-    }
-    if (filters.organism && row.visual_group !== filters.organism) return false;
-    if (filters.rarity && row.rarity_tier !== filters.rarity) return false;
-    if (filters.edible && !same(row.edible, filters.edible)) return false;
-    if (filters.confidence && row.identification_confidence_label !== filters.confidence) return false;
-    if (where && !(row.location_label ?? "").toLowerCase().includes(where)) return false;
-    const day = captureDateISO(row.observed_date);
-    if (filters.from && (!day || day < filters.from)) return false;
-    if (filters.to && (!day || day > filters.to)) return false;
-    if (filters.toxicity || filters.nativeStatus) {
-      const facet = facets[row.observation_id];
-      if (!facet || facet === "error") return false;
-      if (filters.toxicity && !same(facet.toxicity, filters.toxicity)) return false;
-      if (filters.nativeStatus && !same(facet.nativeStatus, filters.nativeStatus)) return false;
-    }
-    return true;
-  });
-}
+export type CatalogLoad =
+  | { ok: true; total: number; results: SearchRow[]; truncated: boolean }
+  | { ok: false; status: number; message: string };
 
-export function sortRows(rows: readonly SearchRow[], sort: CatalogSort): SearchRow[] {
-  const next = [...rows];
-  next.sort((a, b) => {
-    if (sort === "alpha") return rowName(a).localeCompare(rowName(b), undefined, { sensitivity: "base" });
-    if (sort === "rarity") {
-      const delta = (RARITY_RANK[a.rarity_tier ?? ""] ?? 99) - (RARITY_RANK[b.rarity_tier ?? ""] ?? 99);
-      if (delta !== 0) return delta;
-      return rowName(a).localeCompare(rowName(b), undefined, { sensitivity: "base" });
+export async function fetchCatalog(filters: CatalogFilters, signal?: AbortSignal): Promise<CatalogLoad> {
+  try {
+    const results: SearchRow[] = [];
+    let total = 0;
+    for (let offset = 0; offset < 1000; offset += 200) {
+      const response = await fetch(`/api/apothecary/search?${apiSearchParams(filters, offset)}`, { cache: "no-store", signal });
+      const body = (await response.json().catch(() => null)) as { total?: number; results?: unknown[]; error?: string } | null;
+      if (!response.ok) {
+        return { ok: false, status: response.status, message: body?.error || "The catalog could not be loaded." };
+      }
+      total = Number(body?.total ?? 0);
+      const page = (body?.results ?? []).map(normalizeSearchRow).filter((row): row is SearchRow => row !== null);
+      results.push(...page);
+      if (page.length === 0 || results.length >= total) break;
     }
-    if (sort === "discovered") return compareCreated(b, a);
-    return compareCapturedDesc(a, b);
-  });
-  return next;
+    return { ok: true, total, results, truncated: results.length < total };
+  } catch {
+    if (signal?.aborted) return { ok: false, status: 0, message: "" };
+    return { ok: false, status: 0, message: "The catalog request did not complete." };
+  }
 }
 
 function compareCapturedDesc(a: SearchRow, b: SearchRow): number {
@@ -312,7 +306,7 @@ export function groupSpecies(rows: readonly SearchRow[]): SpeciesGroup[] {
         scientificName: row.scientific_name,
         visualGroup: row.visual_group,
         rarity: row.rarity_tier,
-        provisional: row.rarity_provisional,
+        provisional: row.rarity_provisional === true,
         rows: [],
       };
       map.set(key, group);

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import {
   formatApproxTime,
   formatCaptureDate,
@@ -13,10 +13,10 @@ import {
 import { Frame } from "./Frame";
 import { OrganismIcon } from "./icons";
 import {
-  applyFilters,
+  apiSearchParams,
   DEFAULT_FILTERS,
-  normalizeSearchRow,
   EDIBLE_OPTIONS,
+  fetchCatalog,
   filtersActive,
   filtersToSearchParams,
   groupSpecies,
@@ -24,35 +24,30 @@ import {
   ORGANISM_OPTIONS,
   RARITY_OPTIONS,
   rowName,
-  sortRows,
   TOXICITY_OPTIONS,
   type CatalogFilters,
   type SearchRow,
-  type SpeciesFacets,
 } from "./model";
 import { SpecimenPhoto } from "./Photo";
 
 export function Gallery({
   initialRows,
-  total,
   truncated,
   initialFilters,
   children,
 }: {
   initialRows: SearchRow[];
-  total: number;
   truncated: boolean;
   initialFilters: CatalogFilters;
   children?: ReactNode;
 }) {
   const [rows, setRows] = useState(initialRows);
-  const [loadedTotal, setLoadedTotal] = useState(total);
   const [more, setMore] = useState(truncated);
   const [filters, setFilters] = useState(initialFilters);
-  const [facets, setFacets] = useState<Record<string, SpeciesFacets | "error">>({});
-  const [enriching, setEnriching] = useState(false);
-  const [facetNote, setFacetNote] = useState<string | null>(null);
-  const needsFacets = Boolean(filters.toxicity || filters.nativeStatus);
+  const [pending, setPending] = useState(false);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [initialRequestKey] = useState(() => apiSearchParams(initialFilters).toString());
+  const requestKey = apiSearchParams(filters).toString();
 
   useEffect(() => {
     const params = filtersToSearchParams(filters);
@@ -64,76 +59,36 @@ export function Gallery({
   }, [filters]);
 
   useEffect(() => {
-    if (!needsFacets) {
-      setEnriching(false);
-      return;
-    }
-    const missing = rows.filter((row) => facets[row.observation_id] === undefined);
-    if (missing.length === 0) return;
+    if (requestKey === initialRequestKey) return;
     const controller = new AbortController();
-    let cancel = false;
-    setEnriching(true);
-    setFacetNote(null);
-    (async () => {
-      const updates: Record<string, SpeciesFacets | "error"> = {};
-      for (let index = 0; index < missing.length; index += 4) {
-        if (cancel) return;
-        const batch = missing.slice(index, index + 4);
-        await Promise.all(
-          batch.map(async (row) => {
-            try {
-              const response = await fetch(`/api/apothecary/cards/${encodeURIComponent(row.observation_id)}`, {
-                signal: controller.signal,
-                cache: "no-store",
-              });
-              if (!response.ok) {
-                updates[row.observation_id] = "error";
-                return;
-              }
-              const card = (await response.json()) as {
-                species?: { toxicity?: { humans?: { level?: string | null } }; native_status?: { status?: string | null } } | null;
-              };
-              updates[row.observation_id] = {
-                toxicity: card.species?.toxicity?.humans?.level ?? null,
-                nativeStatus: card.species?.native_status?.status ?? null,
-              };
-            } catch {
-              if (!controller.signal.aborted) updates[row.observation_id] = "error";
-            }
-          }),
-        );
-      }
-      if (cancel) return;
-      setFacets((current) => ({ ...current, ...updates }));
-      if (Object.values(updates).some((value) => value === "error")) {
-        setFacetNote("Some species profiles could not be read, so those specimens are left out of this filter.");
-      }
-      setEnriching(false);
-    })();
+    const timer = window.setTimeout(() => {
+      void (async () => {
+        setPending(true);
+        const loaded = await fetchCatalog(filters, controller.signal);
+        if (controller.signal.aborted) return;
+        setPending(false);
+        if (!loaded.ok) {
+          if (loaded.message) setLoadError(loaded.message);
+          return;
+        }
+        setLoadError(null);
+        setRows(loaded.results);
+        setMore(loaded.truncated);
+      })();
+    }, 200);
     return () => {
-      cancel = true;
+      window.clearTimeout(timer);
       controller.abort();
     };
-  }, [needsFacets, rows, facets]);
+  }, [filters, requestKey, initialRequestKey]);
 
-  const facetsReady = !needsFacets || rows.every((row) => facets[row.observation_id] !== undefined);
-  const visible = useMemo(() => {
-    const active = facetsReady ? filters : { ...filters, toxicity: "", nativeStatus: "" };
-    return sortRows(applyFilters(rows, active, facets), filters.sort);
-  }, [rows, filters, facets, facetsReady]);
+  const visible = rows;
 
   async function loadMore() {
-    const response = await fetch(`/api/apothecary/search?limit=200&offset=${rows.length}`, { cache: "no-store" });
-    if (!response.ok) return;
-    const body = (await response.json()) as { total?: number; results?: unknown[] };
-    const page = (body.results ?? []).map(normalizeSearchRow).filter((row): row is SearchRow => row !== null);
-    setRows((current) => {
-      const seen = new Set(current.map((row) => row.observation_id));
-      return [...current, ...page.filter((row) => !seen.has(row.observation_id))];
-    });
-    const nextTotal = Number(body.total ?? loadedTotal);
-    setLoadedTotal(nextTotal);
-    setMore(rows.length + page.length < nextTotal);
+    const loaded = await fetchCatalog(filters);
+    if (!loaded.ok) return;
+    setRows(loaded.results);
+    setMore(loaded.truncated);
   }
 
   function patch(partial: Partial<CatalogFilters>) {
@@ -182,10 +137,11 @@ export function Gallery({
           <label className="grid gap-1 text-[0.68rem] uppercase tracking-[0.14em] text-[var(--muted)]">
             Sort
             <select className="apo-control" value={filters.sort} onChange={(event) => patch({ sort: event.target.value as CatalogFilters["sort"] })}>
-              <option value="captured">Date captured</option>
+              <option value="newest">Newest captured</option>
+              <option value="oldest">Oldest captured</option>
+              <option value="name">Name</option>
               <option value="rarity">Rarity</option>
-              <option value="alpha">A–Z</option>
-              <option value="discovered">Recently discovered</option>
+              <option value="confidence">Confidence</option>
             </select>
           </label>
           <div role="group" aria-label="Layout" className="flex gap-1">
@@ -268,17 +224,16 @@ export function Gallery({
             ))}
           </Select>
         </div>
-        <p className="text-sm text-[var(--muted)]">Toxicity and native status are read from each specimen card.</p>
         <div className="flex flex-wrap items-center gap-3">
           <p aria-live="polite" className="text-sm text-[var(--muted)]">
-            {enriching ? "Checking species profiles…" : `${visible.length} ${visible.length === 1 ? "specimen" : "specimens"}`}
+            {pending ? "Updating the ledger…" : `${visible.length} ${visible.length === 1 ? "specimen" : "specimens"}`}
           </p>
           {filtersActive(filters) ? (
             <button type="button" className="text-sm text-[var(--accent)] underline-offset-2 hover:underline" onClick={() => setFilters({ ...DEFAULT_FILTERS, view: filters.view })}>
               Clear refinements
             </button>
           ) : null}
-          {facetNote ? <p className="text-sm text-[var(--warm)]">{facetNote}</p> : null}
+          {loadError ? <p className="text-sm text-[var(--warm)]">{loadError}</p> : null}
         </div>
       </search>
 

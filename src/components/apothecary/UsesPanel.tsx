@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { SpeciesProfile, UseCategory, UseItem } from "@/lib/apothecary/types";
-import { formatCaptureDate, labelize, phraseLabel } from "./format";
+import { formatCaptureDate, httpUrl, labelize, phraseLabel } from "./format";
 
 const LONG_LIST = 5;
 
@@ -105,10 +105,11 @@ export function UsesPanel({ species, initialOpen = false }: { species: SpeciesPr
                             {item.source_ids.map((sourceId) => {
                               const source = references.get(sourceId);
                               const title = source?.title ?? sourceId;
+                              const href = httpUrl(source?.url);
                               return (
                                 <li key={sourceId}>
-                                  {source?.url ? (
-                                    <a href={source.url} target="_blank" rel="noreferrer noopener">
+                                  {href ? (
+                                    <a href={href} target="_blank" rel="noreferrer noopener">
                                       {title}
                                       <span className="apo-sr"> (opens in a new tab)</span>
                                     </a>

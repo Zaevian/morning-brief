@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 export async function generateMetadata({ params }: { params: Promise<{ obsId: string }> }): Promise<Metadata> {
   const { obsId } = await params;
   const loaded = await loadCardById(obsId);
-  if (!loaded.ok) return { title: "Specimen | Apothecary Collection" };
+  if (!loaded.ok) return { title: "Specimen | Apothecary" };
   const card = loaded.card;
   const primary = card.identification?.candidates.find((candidate) => candidate.rank_order === 1) ?? card.identification?.candidates[0];
   const name = displayName({
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ obsId: st
     scientific_name: card.species?.scientific_name ?? primary?.scientific_name,
     fallback: obsId,
   });
-  return { title: `${name} | Apothecary Collection`, description: `${name} in the Apothecary Collection.` };
+  return { title: `${name} | Apothecary`, description: `${name} in the Apothecary.` };
 }
 
 export default async function SpecimenPage({ params }: { params: Promise<{ obsId: string }> }) {

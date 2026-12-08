@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import type { Candidate, CardPayload, SpeciesProfile } from "@/lib/apothecary/types";
 import { BiologyPanel } from "./BiologyPanel";
@@ -12,6 +13,7 @@ import {
   formatExifStamp,
   formatScore,
   formatTimestampUTC,
+  httpUrl,
   organismLabel,
   presentLocation,
   rankLabel,
@@ -57,6 +59,7 @@ export function SpecimenCard({
   const cameraLabel = [camera?.make, camera?.model].filter(Boolean).join(" ");
   const clock = formatExifStamp(photo?.datetime_original, photo?.offset_time);
   const description = species?.ecological_role?.trim() || species?.distinguishing_characteristics.find((item) => item.trim()) || null;
+  const notes = card.observation.user_notes?.trim() || null;
   const sources = collectSources(card);
 
   return (
@@ -199,10 +202,10 @@ export function SpecimenCard({
             {usedFor(species)}
           </p>
           <p className="mt-2 leading-relaxed">{description ?? "No description is recorded."}</p>
-          {card.observation.user_notes ? (
+          {notes ? (
             <div className="mt-4">
               <h2 className="text-base font-semibold">Field notes</h2>
-              <p className="mt-1 leading-relaxed">{card.observation.user_notes}</p>
+              <p className="mt-1 leading-relaxed">{notes}</p>
             </div>
           ) : null}
 
@@ -214,10 +217,12 @@ export function SpecimenCard({
             <details className="apo-fold mt-4">
               <summary>Sources ({sources.length})</summary>
               <ul className="mb-3 space-y-2">
-                {sources.map((source) => (
+                {sources.map((source) => {
+                  const href = httpUrl(source.url);
+                  return (
                   <li key={source.id}>
-                    {source.url ? (
-                      <a href={source.url} target="_blank" rel="noreferrer noopener">
+                    {href ? (
+                      <a href={href} target="_blank" rel="noreferrer noopener">
                         {source.title}
                         <span className="apo-sr"> (opens in a new tab)</span>
                       </a>
@@ -226,7 +231,8 @@ export function SpecimenCard({
                     )}
                     {source.accessed ? <span className="apo-quiet"> · {formatCaptureDate(source.accessed)}</span> : null}
                   </li>
-                ))}
+                  );
+                })}
               </ul>
             </details>
           ) : null}
@@ -246,7 +252,7 @@ export function SpecimenCard({
                   });
                   return (
                     <li key={sighting.id}>
-                      <a href={`/apothecary/${sighting.id}`}>{formatCaptureDate(sighting.observed_date)}</a>
+                      <Link href={`/apothecary/${sighting.id}`}>{formatCaptureDate(sighting.observed_date)}</Link>
                       {` · ${formatApproxTime(sighting.approx_time)} · ${place.place}`}
                     </li>
                   );

@@ -261,6 +261,18 @@ export function rarityClass(tier: string | null | undefined): string {
   }
 }
 
+/** Absolute http(s) URL. Rejects javascript:, data:, and protocol-relative values. */
+export function httpUrl(value: string | null | undefined): string | null {
+  if (!value || value.startsWith("//")) return null;
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "http:" && url.protocol !== "https:") return null;
+    return value;
+  } catch {
+    return null;
+  }
+}
+
 export function displayName(parts: { common_name?: string | null; scientific_name?: string | null; fallback?: string }): string {
   const common = parts.common_name?.trim();
   if (common) return common;

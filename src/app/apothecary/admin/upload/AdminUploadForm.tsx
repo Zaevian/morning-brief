@@ -46,7 +46,11 @@ export function AdminUploadForm() {
         {" "}<button type="button" onClick={() => { sessionStorage.removeItem(KEY); setToken(""); }}>Forget</button></p>
       <p><label>Photos <input type="file" name="files" accept="image/*" multiple required /></label></p>
       <p><label>Attach to existing observation (optional) <input name="observation_id" placeholder="OBS-…" /></label></p>
-      <p><label>Location label <input name="location_label" /></label></p>
+      <p><label>Location label <input name="location_label" />
+        <span className="apo-quiet" style={{ display: "block", marginTop: "0.35rem", fontSize: "0.85rem", lineHeight: 1.4 }}>
+          Use a street, park, or greenway name plus city and state (e.g. &quot;Metropolitan Blvd, Tallahassee, FL&quot;). Never a building, business, or home name.
+        </span>
+      </label></p>
       <p><label>Public precision km <input name="precision_km" type="number" min="0.1" step="0.1" defaultValue="10" /></label></p>
       <p><label><input type="checkbox" name="is_public" defaultChecked /> Show on public collection</label></p>
       <p><label>Notes <input name="user_notes" /></label></p>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { httpUrl } from "./format";
 
 export function SpecimenPhoto({ src, alt }: { src: string | null; alt: string }) {
   const [failed, setFailed] = useState(false);
@@ -15,7 +16,13 @@ export function SpecimenPhoto({ src, alt }: { src: string | null; alt: string })
     <div className="apo-photo">
       {/* Same-origin display copy from /api/apothecary/media. One specimen photo per card. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={src} alt={alt} className="apo-specimen-photo" onError={() => setFailed(true)} />
+      <img
+        src={src}
+        alt={alt}
+        className="apo-specimen-photo"
+        referrerPolicy={/^https?:/i.test(src) ? "no-referrer" : undefined}
+        onError={() => setFailed(true)}
+      />
     </div>
   );
 }
@@ -30,11 +37,12 @@ export function ReferencePlate({
   illustration: boolean;
 }) {
   const [failed, setFailed] = useState(false);
+  const safe = httpUrl(src);
   return (
     <div className="apo-reference">
-      {src && !failed ? (
+      {safe && !failed ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={src} alt={alt} className="apo-reference-photo" onError={() => setFailed(true)} />
+        <img src={safe} alt={alt} className="apo-reference-photo" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
       ) : (
         <span className="apo-reference-empty">No reference image</span>
       )}
