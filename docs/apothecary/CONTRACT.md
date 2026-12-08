@@ -42,6 +42,8 @@ Writes and private reads: header `Authorization: Bearer $APOTHECARY_ADMIN_TOKEN`
 | POST | `/observations` | admin | create observation without photo |
 | GET/PATCH/DELETE | `/observations/:id` | –/admin/admin | card payload / edit date, approx_time, location, privacy, notes / soft-hide |
 | GET/POST | `/observations/:id/identifications` | –/admin | history / append revision (see below) |
+| GET | `/observations/:id/media` | admin | list media attached to an observation (hidden ones too), ordered by `(sort_order, created_at)`; first = cover (`cover_media_id`, same rule as `/search` `cover_url`). Rows include `original_filename`, `sha256`, `is_cover` |
+| DELETE | `/observations/:id/media` | admin | detach media: body `{media_ids:["MED-…",…]}` (or `{media_id}`). Deletes those `apo_media` rows and their private blob objects (original + display copy), unless another media row still references the same pathname. Every id must be attached to that observation (else 404, nothing deleted); refuses to remove the last remaining photo (409). Observation row/visibility (`is_public`) is not changed; EXIF-derived capture values are re-derived from the remaining photos. Returns `detached`, `blob_deleted`, `cover_media_id`, `remaining` |
 | GET/POST | `/species` | –/admin | list / upsert full SpeciesProfile |
 | GET/PATCH/DELETE | `/species/:id` | –/admin/admin | profile / partial update (version++) / delete if unreferenced |
 | POST | `/species/:id/uses` | admin | add/upsert one use |
@@ -149,6 +151,8 @@ node scripts/apothecary.mjs use SP-quercus-virginiana use.json
 node scripts/apothecary.mjs signoff SP-quercus-virginiana signoff.json   # {by,decision:cosign|dissent,tier,sources,note}
 node scripts/apothecary.mjs reference ref.json         # {id?,title,url,type,links:[{target_type,target_id}]}
 node scripts/apothecary.mjs card OBS-…
+node scripts/apothecary.mjs media list OBS-…
+node scripts/apothecary.mjs media detach OBS-… MED-… [MED-…]
 ```
 Scores are stored exactly as sent; give each candidate its own estimate (82/55/20 is fine; they need not sum to 100). Use items should list every dish/application as its own item so dropdowns are complete.
 Order: upsert the species first (so `species_id` exists), then append the identification.

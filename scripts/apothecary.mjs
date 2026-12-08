@@ -14,6 +14,9 @@
 //   signoff <SP-id> <signoff.json>               rarity {by, decision: cosign|dissent, tier, sources[], note, at?}
 //   reference <ref.json>
 //   card <OBS-id> | search "<query string, e.g. q=oak&rarity=Rare>" | health
+//   media list <OBS-id>                          admin: list attached media (cover first) with ids, original filenames, sha256
+//   media detach <OBS-id> <MED-id> [<MED-id>…]   admin: detach media from the observation; deletes the apo_media rows and their
+//                                                private blob objects. Refuses to remove the last photo. Does not change is_public.
 import { readFileSync } from "node:fs";
 import { basename } from "node:path";
 const base = (process.env.APOTHECARY_BASE ?? "https://morning-brief-zaevians-projects.vercel.app").replace(/\/$/, "");
@@ -77,6 +80,12 @@ switch (cmd) {
   case "reference": await call("POST", "/api/apothecary/references", readJson(a)); break;
   case "card": await call("GET", `/api/apothecary/cards/${a}`); break;
   case "search": await call("GET", `/api/apothecary/search?${a ?? ""}`); break;
+  case "media": {
+    const ids = [b, ...rest].filter((x) => x && !String(x).startsWith("--"));
+    if (a === "list" && ids[0]) { await call("GET", `/api/apothecary/observations/${ids[0]}/media`); break; }
+    if (a === "detach" && ids.length >= 2) { await call("DELETE", `/api/apothecary/observations/${ids[0]}/media`, { media_ids: ids.slice(1) }); break; }
+    console.log("usage: media list <OBS-id> | media detach <OBS-id> <MED-id> [<MED-id>…]"); process.exit(1);
+  }
   case "health": await call("GET", "/api/apothecary/health"); break;
   default: console.log("see header of scripts/apothecary.mjs for usage"); process.exit(1);
 }

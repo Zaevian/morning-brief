@@ -18,3 +18,10 @@ export async function getPrivate(pathname: string) {
   if (!res) return null;
   return res;
 }
+
+/** Deletes private blob objects by pathname (used by admin media detach). */
+export async function deletePrivate(pathnames: string[]) {
+  if (!pathnames.length) return;
+  const { del } = await import("@vercel/blob");
+  await del(pathnames, { token: token() });
+}
