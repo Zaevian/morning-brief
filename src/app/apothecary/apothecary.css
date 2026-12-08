@@ -1,15 +1,14 @@
 .apo-root {
-  --font-apo-serif: var(--font-apo-display);
-  font-family: var(--font-apo-display), Georgia, "Times New Roman", serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .apo-display {
-  font-family: var(--font-apo-display), Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .apo-title,
 .apo-sci {
-  font-family: var(--font-apo-display), Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .apo-title {
@@ -265,7 +264,7 @@
   background: rgba(22, 14, 8, 0.88);
   color: #f6edd8;
   border: 1px solid rgba(246, 237, 216, 0.45);
-  font-family: var(--font-apo-display), Georgia, serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 0.78rem;
   letter-spacing: 0.08em;
   font-variant-numeric: tabular-nums;
