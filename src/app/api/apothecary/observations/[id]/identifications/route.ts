@@ -1,4 +1,5 @@
 import { q, newId, Row } from "@/lib/apothecary/db";
+import { assertHttpUrl } from "@/lib/apothecary/urls";
 import { handle, json, requireAdmin, body, HttpError } from "@/lib/apothecary/http";
 import { identificationHistory, loadCard } from "@/lib/apothecary/card";
 import { upsertReference } from "@/lib/apothecary/species";
@@ -17,6 +18,9 @@ export const POST = handle(async (req: Request, ctx: { params: Promise<{ id: str
   if (cands.length > 3) throw new HttpError(400, "At most 3 candidates");
   // Scores are independent 0-100 estimates; they are stored exactly as given and never normalized to sum to 100.
   for (const c of cands) if (typeof c.match_score !== "number" || c.match_score < 0 || c.match_score > 100) throw new HttpError(400, "match_score must be a number 0-100");
+  // Validate every link before writing, so a rejected URL never leaves a half-written revision.
+  for (const c of cands) assertHttpUrl(c.portrait_url, "candidates[].portrait_url");
+  for (const s of (Array.isArray(b.sources) ? b.sources : []) as Row[]) assertHttpUrl(s?.url, "sources[].url");
   const [{ max }] = await q("SELECT coalesce(max(revision),0) AS max FROM apo_identifications WHERE observation_id=$1", [obsId]);
   const id = newId("IDR");
   const resolved = (b.resolved_species_id as string) ?? (cands[0]?.species_id as string) ?? null;

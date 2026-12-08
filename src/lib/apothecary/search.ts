@@ -40,7 +40,7 @@ export function buildSearch(sp: URLSearchParams, admin: boolean): { sql: string;
   if (!admin) where.push("o.is_public");
 
   const text = sp.get("q")?.trim();
-  if (text) add("(s.search @@ plainto_tsquery('simple', ?) OR s.scientific_name ILIKE '%'||?||'%' OR s.common_name ILIKE '%'||?||'%' OR o.location_label ILIKE '%'||?||'%' OR o.user_notes ILIKE '%'||?||'%')", text);
+  if (text) add(`(s.search @@ plainto_tsquery('simple', ?) OR s.scientific_name ILIKE '%'||?||'%' OR s.common_name ILIKE '%'||?||'%' OR o.location_label ILIKE '%'||?||'%'${admin ? " OR o.user_notes ILIKE '%'||?||'%'" : ""})`, text);
   for (const [p, c] of [["kingdom","s.kingdom"],["phylum","s.phylum"],["class","s.class"],["order",'s."order"'],["family","s.family"],["genus","s.genus"],
       ["organism_type","s.organism_type"],["visual_group","s.visual_group"],["rarity","s.rarity_tier"],["edible","s.edible"],["iucn","s.iucn_status"],["status","i.status"]] as const) {
     const v = sp.get(p); if (v) add(`${c} = ANY(string_to_array(?, ','))`, v);
