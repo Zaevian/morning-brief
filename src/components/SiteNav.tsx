@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/fun", label: "Fun" },
   { href: "/aether-sanctum", label: "Aether Sanctum" },
   { href: "/academy", label: "Academy" },
+  { href: "/apothecary", label: "Apothecary" },
 ] as const;
 
 function isActive(pathname: string, href: string): boolean {
@@ -22,7 +23,7 @@ export function SiteNav() {
     <header className="sticky top-0 z-30 px-4 pt-4 sm:pt-5">
       <nav
         aria-label="Site"
-        className="card mx-auto flex w-full max-w-lg p-1 sm:w-auto"
+        className="card mx-auto flex w-full max-w-3xl flex-wrap p-1 sm:w-auto"
       >
         {LINKS.map((link) => {
           const active = isActive(pathname, link.href);

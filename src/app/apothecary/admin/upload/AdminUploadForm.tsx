@@ -41,7 +41,7 @@ export function AdminUploadForm() {
   }
 
   return (
-    <form onSubmit={onSubmit}>
+    <form onSubmit={onSubmit} className="apo-admin">
       <p><label>Admin token <input type="password" value={token} onChange={(e) => setToken(e.target.value)} autoComplete="off" /></label>
         {" "}<button type="button" onClick={() => { sessionStorage.removeItem(KEY); setToken(""); }}>Forget</button></p>
       <p><label>Photos <input type="file" name="files" accept="image/*" multiple required /></label></p>
