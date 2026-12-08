@@ -24,7 +24,7 @@ export function TrackingPanel({ rows, total, truncated }: { rows: SearchRow[]; t
   const progress = next ? Math.round((total / next) * 100) : 100;
 
   return (
-    <section className="card mb-6 p-5 sm:p-6" aria-labelledby="ledger-heading">
+    <section className="card p-5 sm:p-6" aria-labelledby="ledger-heading">
       <h2 id="ledger-heading" className="apo-display text-2xl">
         Ledger
       </h2>

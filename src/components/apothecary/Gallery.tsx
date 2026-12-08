@@ -37,11 +37,13 @@ export function Gallery({
   total,
   truncated,
   initialFilters,
+  children,
 }: {
   initialRows: SearchRow[];
   total: number;
   truncated: boolean;
   initialFilters: CatalogFilters;
+  children?: ReactNode;
 }) {
   const [rows, setRows] = useState(initialRows);
   const [loadedTotal, setLoadedTotal] = useState(total);
@@ -140,7 +142,32 @@ export function Gallery({
 
   return (
     <div>
-      <search aria-label="Search the collection" className="apo-filters mb-5 grid gap-3">
+      <section aria-label="Specimens">
+        {visible.length === 0 ? (
+          <p className="text-[var(--muted)]">No specimens match these filters.</p>
+        ) : filters.view === "species" ? (
+          <SpeciesLedger rows={visible} />
+        ) : (
+          <ul className={filters.view === "grid" ? "grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3" : "grid gap-4"}>
+            {visible.map((row) => (
+              <li key={row.observation_id}>
+                <CatalogCard row={row} layout={filters.view} />
+              </li>
+            ))}
+          </ul>
+        )}
+        {more ? (
+          <button type="button" className="mt-6 rounded-full border border-white/20 px-4 py-2" onClick={() => void loadMore()}>
+            Load older observations
+          </button>
+        ) : null}
+      </section>
+
+      <p className="mt-8 max-w-2xl text-sm leading-relaxed text-[var(--muted)]">
+        Match scores are independent estimates. An edibility line is never a safety verification.
+      </p>
+
+      <search aria-label="Search the collection" className="apo-filters mt-6 grid gap-3">
         <div className="grid gap-3 lg:grid-cols-[1fr_auto_auto] lg:items-end">
           <label className="grid gap-1 text-[0.68rem] uppercase tracking-[0.14em] text-[var(--muted)]">
             Search names
@@ -255,25 +282,7 @@ export function Gallery({
         </div>
       </search>
 
-      {visible.length === 0 ? (
-        <p className="text-[var(--muted)]">No specimens match these filters.</p>
-      ) : filters.view === "species" ? (
-        <SpeciesLedger rows={visible} />
-      ) : (
-        <ul className={filters.view === "grid" ? "grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3" : "grid gap-4"}>
-          {visible.map((row) => (
-            <li key={row.observation_id}>
-              <CatalogCard row={row} layout={filters.view} />
-            </li>
-          ))}
-        </ul>
-      )}
-
-      {more ? (
-        <button type="button" className="mt-6 rounded-full border border-white/20 px-4 py-2" onClick={() => void loadMore()}>
-          Load older observations
-        </button>
-      ) : null}
+      {children ? <div className="mt-8">{children}</div> : null}
     </div>
   );
 }

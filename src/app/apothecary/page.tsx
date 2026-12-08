@@ -21,24 +21,16 @@ export default async function ApothecaryPage({
   const catalog = await loadCatalog();
   return (
     <main className="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:pt-8">
-      <header className="mb-8 max-w-3xl">
-        <p className="mb-3 text-xs uppercase tracking-[0.22em] text-[var(--muted)]">Field ledger</p>
-        <h1 className="apo-display text-4xl font-semibold tracking-tight sm:text-5xl">Apothecary Collection</h1>
-        <p className="mt-3 max-w-2xl leading-relaxed text-[var(--muted)]">
-          Specimens photographed in the field, with the names, cautions, and uses filed for each one. Match scores are
-          independent estimates. An edibility line is never a safety verification.
-        </p>
-      </header>
+      <h1 className="apo-display mb-5 text-4xl font-semibold tracking-tight sm:mb-6 sm:text-5xl">Apothecary Collection</h1>
       {catalog.ok ? (
-        <>
+        <Gallery
+          initialRows={catalog.results}
+          total={catalog.total}
+          truncated={catalog.truncated}
+          initialFilters={filtersFromRecord(params)}
+        >
           <TrackingPanel rows={catalog.results} total={catalog.total} truncated={catalog.truncated} />
-          <Gallery
-            initialRows={catalog.results}
-            total={catalog.total}
-            truncated={catalog.truncated}
-            initialFilters={filtersFromRecord(params)}
-          />
-        </>
+        </Gallery>
       ) : (
         <section className="card p-5 sm:p-6" role="alert">
           <h2 className="apo-display text-2xl">The ledger could not be opened</h2>
