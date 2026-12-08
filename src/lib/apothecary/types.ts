@@ -55,3 +55,16 @@ export interface CardPayload {
   species: SpeciesProfile | null;
   sightings_of_species: { count: number; others: { id: string; observed_date: string | null; approx_time: ApproxTime; location_label: string | null }[] };
 }
+
+/** One row of GET /api/apothecary/search (public shape). Species-level fields are null when the observation has no species profile. */
+export interface SearchRow {
+  observation_id: string; observed_date: string | null; approx_time: ApproxTime; location_label: string | null; created_at: string;
+  species_id: string | null; scientific_name: string | null; common_name: string | null; visual_group: VisualGroup | null; organism_type: string | null;
+  rarity_tier: string | null; rarity_color: string | null; rarity_provisional: boolean | null; edible: string | null; iucn_status: string | null; family: string | null;
+  native_status: "native" | "introduced" | "invasive" | "unknown" | null; native_region: string | null;
+  /** apo_species.toxicity_humans_level. Free text; v0.2 vocabulary: none known | mild | moderate | severe | lethal | unknown. */
+  toxicity_humans_level: string | null;
+  id_status: Identification["status"] | null; resolved_rank: Identification["resolved_rank"]; verified_by_human: boolean | null;
+  top_score: number | null; top_candidate: string | null; identification_confidence_label: ConfidenceLabel | null; cover_url: string | null;
+}
+export type SearchSortKey = "newest" | "oldest" | "name" | "rarity" | "confidence";

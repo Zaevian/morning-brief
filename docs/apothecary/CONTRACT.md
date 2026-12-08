@@ -50,7 +50,7 @@ Writes and private reads: header `Authorization: Bearer $APOTHECARY_ADMIN_TOKEN`
 | GET/POST | `/species/:id/signoffs` | –/admin | rarity sign-off log + derived provisional / append `{by, decision, tier, sources, note, at?}` |
 | PATCH/DELETE | `/uses/:id` | admin | edit/remove a use |
 | GET/POST | `/references` | –/admin | list / upsert a citation with `links[]` |
-| GET | `/search` | – | `q, kingdom, phylum, class, order, family, genus, organism_type, visual_group, rarity, edible, iucn, status, verified, species_id, limit(≤200), offset`; comma lists allowed (`rarity=Rare,Elusive`). Newest first. |
+| GET | `/search` | – | Newest first by default. Filters (all optional, ANDed; comma lists allowed where noted): `q` (names, family, location label, notes), `kingdom, phylum, class, order, family, genus, organism_type, visual_group, rarity, edible, iucn, status, verified, species_id` (exact, comma lists), `native_status` (`native|introduced|invasive|unknown`, comma list), `toxicity` (human toxicity level, case-insensitive, comma list, e.g. `none known,mild`), `taken_from` / `taken_to` (`YYYY-MM-DD`, inclusive, on the effective capture date; observations with no date never match), `place` (case-insensitive substring of the observation `location_label`; never matches coordinates; ≤100 chars), `confidence` (label list `High,Medium,Low`, from the same rule as `identification_confidence_label`), `confidence_min` (`High|Medium|Low` = that label or better, or a number 0–100 = top-candidate score ≥ n), `sort` (`newest` default, `oldest`, `name` A–Z by common then scientific name, `rarity` Legendary first, `confidence` highest first; ties fall back to newest), `limit` (1–200, default 50), `offset` (≥0). Bad `sort`, dates, `native_status`, `confidence*` → 400 with a message. Public callers only ever see `is_public` observations. |
 | GET | `/cards/:id` | – | full expandable-card payload |
 
 ### Search result row
@@ -58,10 +58,11 @@ Writes and private reads: header `Authorization: Bearer $APOTHECARY_ADMIN_TOKEN`
 {"observation_id":"OBS-20261014-A1B2C3","observed_date":"2026-10-14","approx_time":"morning","location_label":"Tallahassee, FL","created_at":"…",
  "species_id":"SP-quercus-virginiana","scientific_name":"Quercus virginiana","common_name":"Southern live oak","visual_group":"tree",
  "rarity_tier":"Common","rarity_color":"metallic-silver","rarity_provisional":true,"edible":"Conditional","iucn_status":"LC","family":"Fagaceae",
+ "organism_type":"plant","native_status":"native","native_region":"Southeastern USA","toxicity_humans_level":"none known",
  "id_status":"proposed","resolved_rank":"species","verified_by_human":false,"top_score":82,"top_candidate":"Quercus virginiana","identification_confidence_label":"High",
  "cover_url":"/api/apothecary/media/MED-…"}
 ```
-Response: `{ "total": n, "results": [row…] }`.
+Response: `{ "total": n, "results": [row…] }`. `organism_type`, `native_status`, `native_region` and `toxicity_humans_level` are species-level (null when the observation has no species profile); `toxicity_humans_level` is free text in the schema, v0.2 vocabulary `none known|mild|moderate|severe|lethal|unknown`. Search rows carry no coordinates. There is no region column on observations, so `place` only matches the label text.
 
 ### Card payload (`GET /cards/:id`)
 ```json
