@@ -1,3 +1,4 @@
+import { assertHttpUrl, assertSpeciesUrls } from "./urls";
 import { q, Row } from "./db";
 import { HttpError } from "./http";
 
@@ -35,6 +36,7 @@ export function slugId(name: string) {
 }
 
 export async function upsertSpecies(p: Row, idFromPath?: string): Promise<{ id: string; created: boolean }> {
+  assertSpeciesUrls(p);
   const cols = speciesToColumns(p);
   const id = idFromPath ?? p.species_profile_id ?? (p.scientific_name ? slugId(p.scientific_name) : null);
   if (!id || !/^SP-[a-z0-9-]+$/.test(id)) throw new HttpError(400, "species_profile_id must look like SP-<slug> (or give scientific_name).");
@@ -55,6 +57,7 @@ export async function upsertSpecies(p: Row, idFromPath?: string): Promise<{ id: 
 
 /** Optional nested uses/references inside a species payload are upserted too. */
 export async function upsertSpeciesChildren(speciesId: string, p: Row) {
+  assertSpeciesUrls(p); // before any write, so a bad nested reference rejects the whole request
   for (const so of (p.collectible_rarity?.signoffs ?? []) as Row[]) await addSignoff(speciesId, so);
   const refIds: Record<string, string> = {};
   for (const ref of (p.references ?? []) as Row[]) refIds[ref.id] = await upsertReference(ref, { type: "species", id: speciesId });
@@ -79,6 +82,7 @@ export async function upsertUse(u: Row, speciesId: string): Promise<string> {
 }
 
 export async function upsertReference(r: Row, link?: { type: string; id: string }): Promise<string> {
+  assertHttpUrl(r.url, "reference url");
   const id = r.id && /^[A-Za-z0-9_.:-]{1,80}$/.test(r.id) ? (r.id.startsWith("REF-") ? r.id : `REF-${r.id}`) : `REF-${crypto.randomUUID()}`;
   await q(`INSERT INTO apo_references (id, title, url, type, authors, year, accessed) VALUES ($1,$2,$3,$4,$5,$6,$7)
     ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title, url=EXCLUDED.url, type=EXCLUDED.type, authors=EXCLUDED.authors, year=EXCLUDED.year, accessed=EXCLUDED.accessed`,

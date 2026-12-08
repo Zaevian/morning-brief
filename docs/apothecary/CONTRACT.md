@@ -28,7 +28,7 @@ Migrations: `db/migrations/*.sql`, applied by `DATABASE_URL=... node scripts/apo
 - **apo_reference_links**: (reference_id, target_type `species|use|identification`, target_id, note). One citation can back many things.
 
 ## Auth
-Writes and private reads: header `Authorization: Bearer $APOTHECARY_ADMIN_TOKEN`. Public reads (no token) never include originals, raw EXIF, precise GPS (unless `location_public`), or non-public observations.
+Writes and private reads: header `Authorization: Bearer $APOTHECARY_ADMIN_TOKEN`. Public reads (no token) never include originals, raw EXIF, precise GPS (unless `location_public`), or non-public observations. Public (non-admin) responses **omit `user_notes`**: the key is still present but always `null` (cards via `GET /cards/:id` and `GET /observations/:id`). Admin callers with a valid token get the full notes. Notes can reveal places such as workplaces.
 
 ## Endpoints (base `/api/apothecary`)
 | Method | Path | Auth | Purpose |
@@ -50,7 +50,7 @@ Writes and private reads: header `Authorization: Bearer $APOTHECARY_ADMIN_TOKEN`
 | GET/POST | `/species/:id/signoffs` | –/admin | rarity sign-off log + derived provisional / append `{by, decision, tier, sources, note, at?}` |
 | PATCH/DELETE | `/uses/:id` | admin | edit/remove a use |
 | GET/POST | `/references` | –/admin | list / upsert a citation with `links[]` |
-| GET | `/search` | – | Newest first by default. Filters (all optional, ANDed; comma lists allowed where noted): `q` (names, family, location label, notes), `kingdom, phylum, class, order, family, genus, organism_type, visual_group, rarity, edible, iucn, status, verified, species_id` (exact, comma lists), `native_status` (`native|introduced|invasive|unknown`, comma list), `toxicity` (human toxicity level, case-insensitive, comma list, e.g. `none known,mild`), `taken_from` / `taken_to` (`YYYY-MM-DD`, inclusive, on the effective capture date; observations with no date never match), `place` (case-insensitive substring of the observation `location_label`; never matches coordinates; ≤100 chars), `confidence` (label list `High,Medium,Low`, from the same rule as `identification_confidence_label`), `confidence_min` (`High|Medium|Low` = that label or better, or a number 0–100 = top-candidate score ≥ n), `sort` (`newest` default, `oldest`, `name` A–Z by common then scientific name, `rarity` Legendary first, `confidence` highest first; ties fall back to newest), `limit` (1–200, default 50), `offset` (≥0). Bad `sort`, dates, `native_status`, `confidence*` → 400 with a message. Public callers only ever see `is_public` observations. |
+| GET | `/search` | – | Newest first by default. Filters (all optional, ANDed; comma lists allowed where noted): `q` (names, family, location label; admin token additionally searches `user_notes`, public callers never match notes), `kingdom, phylum, class, order, family, genus, organism_type, visual_group, rarity, edible, iucn, status, verified, species_id` (exact, comma lists), `native_status` (`native|introduced|invasive|unknown`, comma list), `toxicity` (human toxicity level, case-insensitive, comma list, e.g. `none known,mild`), `taken_from` / `taken_to` (`YYYY-MM-DD`, inclusive, on the effective capture date; observations with no date never match), `place` (case-insensitive substring of the observation `location_label`; never matches coordinates; ≤100 chars), `confidence` (label list `High,Medium,Low`, from the same rule as `identification_confidence_label`), `confidence_min` (`High|Medium|Low` = that label or better, or a number 0–100 = top-candidate score ≥ n), `sort` (`newest` default, `oldest`, `name` A–Z by common then scientific name, `rarity` Legendary first, `confidence` highest first; ties fall back to newest), `limit` (1–200, default 50), `offset` (≥0). Bad `sort`, dates, `native_status`, `confidence*` → 400 with a message. Public callers only ever see `is_public` observations. |
 | GET | `/cards/:id` | – | full expandable-card payload |
 
 ### Search result row
@@ -124,7 +124,10 @@ Chat apps often strip EXIF, so Zae may give date, time of day and rough location
 "capture_sources": {"observed_date": "observer", "approx_time": "exif", "location": "none"},
 "observer_entered": {"observed_date": "2026-10-12", "approx_time": "evening", "lat": 30.45, "lon": -84.32}
 ```
-`location.source` matches `capture_sources.location`. `observer_entered` coords are coarsened like GPS unless `location_public` or admin. UI: label any value whose source is `observer` as "reported by observer" (or similar); never present it as camera data. `location_label` is always free text from the observer.
+`location.source` matches `capture_sources.location`. `observer_entered` coords are coarsened like GPS unless `location_public` or admin. UI: label any value whose source is `observer` as "reported by observer" (or similar); never present it as camera data. `location_label` is always free text from the observer. **`location_label` = street, park or greenway name + city, state** (e.g. `Metropolitan Blvd, Tallahassee, FL`); never building, business or home names.
+
+## Link validation (writes)
+`POST /references`, species `POST`/`PATCH` (incl. nested `references[].url` and `portrait.url`), and identification `POST` (`candidates[].portrait_url`, `sources[].url`): every non-empty link must be an absolute `http://` or `https://` URL. Other schemes (`javascript:`, `data:`, `file:`, …), protocol-relative or relative URLs → 400 before anything is written.
 
 ## Photo intake (no commit/redeploy per photo)
 1. **Admin page** `/apothecary/admin/upload` (unstyled, noindex; Treyni may restyle). Asks for the admin token at runtime and keeps it in `sessionStorage` only. Browser → `/upload/token` → file PUT straight to private Blob (bypasses the 4.5 MB function limit, multipart for >8 MB) → `/upload/complete`. Multiple files OK; optional existing observation_id.

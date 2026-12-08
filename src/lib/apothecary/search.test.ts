@@ -51,3 +51,14 @@ test("place is a substring match on location_label only", () => {
   assert.match(sql, /position\(lower\(\$1\) in lower\(coalesce\(o\.location_label/);
   assert.doesNotMatch(sql.split("WHERE")[1] ?? "", /\blat\b|\blon\b/);
 });
+
+test("q searches user_notes only for admin callers", () => {
+  assert.doesNotMatch(buildSearch(qs("q=metropolitan"), false).sql, /user_notes/);
+  assert.match(buildSearch(qs("q=metropolitan"), true).sql, /o\.user_notes ILIKE/);
+  // placeholder count stays consistent: public has 4 bound q params, admin 5, all the same value
+  assert.deepEqual(buildSearch(qs("q=x"), false).params, ["x"]);
+  assert.deepEqual(buildSearch(qs("q=x"), true).params, ["x"]);
+  const pub = buildSearch(qs("q=x"), false).sql, adm = buildSearch(qs("q=x"), true).sql;
+  assert.equal((pub.match(/\$1\b/g) ?? []).length, 4);
+  assert.equal((adm.match(/\$1\b/g) ?? []).length, 5);
+});

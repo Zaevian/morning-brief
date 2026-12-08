@@ -105,7 +105,9 @@ export function observationOut(o: Row, media: Row[], admin: boolean) {
       lat: precise ? o.observer_lat : coarsen(o.observer_lat, Number(o.precision_km) || 10), lon: precise ? o.observer_lon : coarsen(o.observer_lon, Number(o.precision_km) || 10) },
     location: { label: o.location_label, lat: precise ? o.lat : o.coarse_lat, lon: precise ? o.lon : o.coarse_lon,
       precision_km: precise ? null : o.precision_km, source: o.location_source, is_precise: !!precise },
-    is_public: o.is_public, location_public: o.location_public, user_notes: o.user_notes, created_at: o.created_at, updated_at: o.updated_at,
+    is_public: o.is_public, location_public: o.location_public,
+    /** Admin-only: public callers get null (notes can reveal places such as workplaces). */
+    user_notes: admin ? o.user_notes : null, created_at: o.created_at, updated_at: o.updated_at,
     media: media.filter((m) => m.observation_id === o.id).map((m) => mediaOut(m, admin)),
   };
 }
