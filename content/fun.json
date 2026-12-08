@@ -1,41 +1,25 @@
 {
   "mode": "week",
   "range": {
-    "start": "2026-12-07",
+    "start": "2026-12-08",
     "end": "2026-12-10",
-    "label": "Mon-Thu, Dec 7-10, 2026"
+    "label": "Tue-Thu, Dec 8-10, 2026"
   },
-  "updatedNote": "Refreshed Monday morning: holiday concerts, trivia, and a Railroad Square jazz night for the week.",
+  "updatedNote": "Refreshed Tuesday morning: holiday concerts, two trivia nights, and a Railroad Square jazz set before cruise week.",
   "events": [
     {
-      "id": "mon-edison-trivia-2026-12-07",
-      "title": "Live Trivia at The Edison",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "venue": "The Edison, 470 Suwannee St",
-      "startTime": "7:00 PM",
-      "hook": "Free weekly trivia in Cascades Park with dinner and drinks on hand.",
-      "url": "https://allevents.in/tallahassee/weekly-live-trivia-at-the-edison-tallahassee/100002003770366105",
-      "imageUrl": "https://cdn-az.allevents.in/events3/banners/84e6b70f8fd6e5074601c2c155bc1e7ea8d02c9acf06e888d5721a30287231a8-rimg-w1200-h628-dc781818-gmir.jpg?v=1792679469",
+      "id": "tue-growler-country-swift-sitcom-trivia-2026-12-08",
+      "title": "Taylor Swift / Sitcom Trivia at Growler Country",
+      "day": "Tue",
+      "date": "2026-12-08",
+      "venue": "Growler Country, 8110 Killearn Plaza Ln",
+      "startTime": "6:30 PM",
+      "hook": "Themed trivia rounds on Swift and classic sitcoms over craft pours in Killearn.",
+      "url": "https://allevents.in/tallahassee/taylor-swift-sitcom-trivia/200031124906301",
+      "imageUrl": "https://cdn-az.allevents.in/events7/banners/63273c9dc8c7c2ed7d745b3a55698af4ed3552a35eea9a1a040f21ea09870289-rimg-w770-h960-dc38d8f8-gmir?v=1795592880",
       "tags": [
         "trivia",
         "food"
-      ],
-      "sample": false
-    },
-    {
-      "id": "mon-capital-city-band-holiday-2026-12-07",
-      "title": "Capital City Band Holiday Concert",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "venue": "Tallahassee Senior Center, 1400 N Monroe St",
-      "startTime": "7:15 PM",
-      "hook": "Holiday sing-along favorites for a $5 donation, with a reception after.",
-      "url": "https://tallahasseearts.org/event/capital-city-band-holiday-concert/",
-      "imageUrl": null,
-      "tags": [
-        "live music",
-        "holiday"
       ],
       "sample": false
     },
@@ -88,6 +72,22 @@
       "sample": false
     },
     {
+      "id": "thu-amicus-trivia-2026-12-10",
+      "title": "Trivia Night at Amicus Brewing Ventures",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "venue": "Amicus Brewing Ventures, Cascades Park",
+      "startTime": "7:00 PM",
+      "hook": "Brewery trivia beside Cascades Park, running from 7 to about 9:30 PM.",
+      "url": "https://allevents.in/tallahassee/trivia-night-amicus-brewing-ventures/200031207994923",
+      "imageUrl": "https://cdn-az.allevents.in/events8/banners/62398fb20b92f36220f050de15d888073115be4e35342ff32de0ebaf6d9b4c4c-rimg-w1200-h1855-dc484848-gmir?v=1796395102",
+      "tags": [
+        "trivia",
+        "food"
+      ],
+      "sample": false
+    },
+    {
       "id": "thu-barron-ryan-most-wonderful-time-2026-12-10",
       "title": "Barron Ryan: The Most Wonderful Time",
       "day": "Thu",
@@ -96,7 +96,7 @@
       "startTime": "7:30 PM",
       "hook": "Jazz pianist reworks holiday carols for Opening Nights; tickets are nearly gone.",
       "url": "https://tallahasseearts.org/event/barron-ryan-the-most-wonderful-time/",
-      "imageUrl": null,
+      "imageUrl": "https://tallahasseearts.org/wp-content/uploads/sites/tallahasseearts.org/images/2026/08/event-featured-barron-ryan-the-most-wonderful-time-1788188036.jpeg",
       "tags": [
         "live music",
         "holiday"
