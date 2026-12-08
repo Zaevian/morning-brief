@@ -1,7 +1,7 @@
 {
-  "greeting": "Good morning, Zae. It is Monday, December 7, and the Carnival Legend sails from Tampa in six days.",
-  "date": "2026-12-07",
-  "dateDisplay": "Monday, December 7, 2026",
+  "greeting": "Good morning, Zae. It is Tuesday, December 8, and the Carnival Legend sails from Tampa in five days.",
+  "date": "2026-12-08",
+  "dateDisplay": "Tuesday, December 8, 2026",
   "calendar": {
     "note": "No fixed appointments today beyond your supplement windows.",
     "events": [
@@ -20,12 +20,12 @@
     ]
   },
   "projectMove": {
-    "title": "Cruise week preparation",
-    "body": "Today is a good day to start a short packing and paperwork list for the Carnival Legend, including your passport card, so nothing is left for the last night. The held Grad Arena fixes still wait for your yes, and A+ Academy fixes are ready and still waiting on your go in Miyuki's chat. The answer-key rebalance also waits for your yes."
+    "title": "Set up the shoots before you sail",
+    "body": "Photo shoots run Thursday through Saturday, and the Carnival Legend sails from Tampa on Sunday. Today is quiet enough to charge batteries and pack memory cards, and to settle the Friday and Saturday times that are not yet confirmed."
   },
   "tip": {
-    "title": "Pack in layers now",
-    "body": "Lay out your cruise clothes and chargers a few days early and note anything you need to buy, so you have time to order it before December 13."
+    "title": "Take a dry afternoon walk",
+    "body": "Tallahassee runs from about 50 degrees this morning to near 67 this afternoon, with only a 1 percent chance of rain. A short trail walk today is an easy way to enjoy the mild air before the busier shoot days."
   },
   "cruise": {
     "name": "Carnival Legend",
@@ -40,17 +40,37 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-07T06:55:00-05:00",
+    "asOf": "2026-12-08T06:55:00-05:00",
     "views": {
-      "last24h": null,
-      "last7d": null
+      "last24h": 3,
+      "last7d": 35
     },
-    "topPages": [],
-    "note": "Tracking is not ready yet: counts are left blank rather than guessed."
+    "topPages": [
+      {
+        "path": "/",
+        "views": 29,
+        "label": "Homepage"
+      },
+      {
+        "path": "/booking",
+        "views": 4,
+        "label": "Booking"
+      },
+      {
+        "path": "/sitemap-1.xml",
+        "views": 1,
+        "label": "Sitemap"
+      },
+      {
+        "path": "/sitemap/index.xml",
+        "views": 1,
+        "label": "Sitemap index"
+      }
+    ]
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, six days out. April 12, 2027 Paradise is also booked.",
-    "gradArena": "Held Grad Arena fixes still wait for Zae's yes."
+    "cruiseNote": "Carnival Legend sails from Tampa December 13, five days out. April 12, 2027 Paradise is also booked.",
+    "weatherNote": "Tallahassee: about 50 early, high near 67, rain chance 1 percent, sunset 5:36 PM."
   },
   "surprise": {
     "kind": "sky",
