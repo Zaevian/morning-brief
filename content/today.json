@@ -53,20 +53,19 @@
     "gradArena": "Held Grad Arena fixes still wait for Zae's yes."
   },
   "surprise": {
-    "kind": "on-this-day",
-    "eyebrow": "On this day · December 7, 1972 · 54 years",
-    "title": "The Blue Marble was shot 54 years ago this morning",
-    "body": "At about 5:39 AM Eastern on December 7, 1972, roughly five hours after Apollo 17 launched, someone aboard pointed a Hasselblad out the window at the whole sunlit Earth from about 29,400 km away. The settings will feel familiar to a photographer: a Hasselblad 500 EL with an 80 mm Zeiss Planar lens, Kodak Ektachrome SO-368 film, f/2.8 at 1/250 of a second. The frame, AS17-148-22727, runs from the Mediterranean down to Antarctica, and it was the first time an Apollo trajectory and the season lined up to catch the south polar ice cap. Africa's coastline, Arabia, Madagascar, and even a cyclone over the Indian Ocean are all visible. The original actually had the South Pole at the top; the famous version was cropped, rotated, and processed, and it became one of the most reproduced images in history. Nobody has settled who pressed the shutter: NASA credits the whole crew, and Gene Cernan, Ronald Evans, and Harrison Schmitt have each claimed it. Tallahassee runs about 58F to 75F today under heavy cloud with rain chances up to 39%, thinning near sunset at 5:36 PM. Six days until the Legend sails from Tampa.",
+    "kind": "sky",
+    "eyebrow": "Sea-day sky · Geminids · night of Dec 13 to 14",
+    "title": "Your first night on the Legend lands on the Geminid peak",
+    "body": "The Geminids, one of the year's richest meteor showers, reach their strongest on the morning of December 14, which is the night you sail out of Tampa. Under good dark skies the shower can produce up to 120 to 160 meteors an hour, and it usually peaks around 2 or 3 AM. The timing this year is generous: the Moon is new on December 9 and only reaches first quarter on December 17, so on sailing night it is a thin crescent that sets in the evening and leaves the small hours dark. Out on the Gulf, away from city lights, an open deck is about as good a seat as you can get. Look up and east toward Gemini, near the bright star Castor, though meteors will streak across the whole sky. Geminids are slow and often bright, which makes them friendlier to photograph than most showers: a wide lens, a long exposure, and patience. They are also unusual because they come from 3200 Phaethon, a rocky asteroid, rather than a comet. Tallahassee runs about 50F to 67F today with almost no rain chance (1%) and sunset at 5:36 PM. Five days until the Legend sails.",
     "link": {
-      "label": "The Blue Marble on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Blue_Marble"
+      "label": "Geminids on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Geminids"
     },
     "source": {
-      "label": "Wikipedia (The Blue Marble); photo NASA / Apollo 17 crew, public domain via Wikimedia Commons; Open-Meteo forecast",
-      "url": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+      "label": "Wikipedia (Geminids), USNO moon phases, Open-Meteo; photo: Geminids.jpg via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Geminids.jpg"
     },
-    "accent": "#2563eb",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/960px-The_Blue_Marble%2C_AS17-148-22727.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Geminids.jpg/960px-Geminids.jpg"
   },
   "bills": {
     "asOf": "2026-12-08",
