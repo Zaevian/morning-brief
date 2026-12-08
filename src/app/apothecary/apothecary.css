@@ -1,5 +1,6 @@
 .apo-root {
-  font-family: var(--font-apo-serif), Georgia, "Times New Roman", serif;
+  --font-apo-serif: var(--font-apo-display);
+  font-family: var(--font-apo-display), Georgia, "Times New Roman", serif;
 }
 
 .apo-display {
