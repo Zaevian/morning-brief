@@ -29,7 +29,7 @@ export default async function FixturePage({ params }: { params: Promise<{ fixtur
   return (
     <main className="mx-auto max-w-3xl px-4 pb-16 pt-6">
       <p className="mb-4 inline-block rounded-full border border-white/15 px-3 py-1 text-xs uppercase tracking-[0.16em] text-[var(--warm)]">
-        Layout sample. Not a field observation.
+        Layout sample.
       </p>
       <SpecimenCard card={card} initialUsesOpen={initialUsesOpen} initialCompareRank={initialCompareRank} />
     </main>

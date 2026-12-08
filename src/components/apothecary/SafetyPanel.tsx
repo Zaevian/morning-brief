@@ -33,7 +33,11 @@ export function SafetyPanel({ card }: { card: CardPayload }) {
         ) : null}
         <p className="apo-warning">
           <strong>Not verified safe to eat.</strong>{" "}
-          {edible?.warning || "This specimen has no edibility assessment, and none is inferred."}
+          {edible?.warning && !/is not a safety verification/i.test(edible.warning)
+            ? edible.warning
+            : edible
+              ? "Edibility here is a species-level note."
+              : "This specimen has no edibility assessment."}
         </p>
       </div>
 
@@ -89,7 +93,7 @@ export function SafetyPanel({ card }: { card: CardPayload }) {
         ) : (
           <p className="mt-2">No dangerous lookalikes are recorded on this species profile.</p>
         )}
-        <p className="apo-quiet mt-2">Alternate candidates on this card are comparisons, not a safety clearance.</p>
+        <p className="apo-quiet mt-2">Alternate candidates on this card are comparisons.</p>
       </div>
 
       {uncertainties.length > 0 ? (

@@ -78,8 +78,8 @@ export function ComparisonDialog({
               ) : (
                 <p className="mt-1">No distinguishing features are recorded against the primary candidate.</p>
               )}
-              {card.identification?.score_disclaimer ? (
-                <p className="apo-quiet mt-4 text-sm leading-relaxed">{card.identification.score_disclaimer}</p>
+              {card.identification ? (
+                <p className="apo-quiet mt-4 text-sm leading-relaxed">Scores are independent estimates.</p>
               ) : null}
             </div>
           </div>
