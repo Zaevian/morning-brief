@@ -1,9 +1,9 @@
 {
-  "greeting": "Good morning, Zae. It is Tuesday, December 8, and the Carnival Legend sails from Tampa in five days.",
-  "date": "2026-12-08",
-  "dateDisplay": "Tuesday, December 8, 2026",
+  "greeting": "Good morning, Zae. It is Wednesday, December 9, and the Carnival Legend sails from Tampa in four days.",
+  "date": "2026-12-09",
+  "dateDisplay": "Wednesday, December 9, 2026",
   "calendar": {
-    "note": "No fixed appointments today beyond your supplement windows.",
+    "note": "Today is built around your three supplement windows.",
     "events": [
       {
         "time": "8:00 AM",
@@ -20,12 +20,12 @@
     ]
   },
   "projectMove": {
-    "title": "Set up the shoots before you sail",
-    "body": "Photo shoots run Thursday through Saturday, and the Carnival Legend sails from Tampa on Sunday. Today is quiet enough to charge batteries and pack memory cards, and to settle the Friday and Saturday times that are not yet confirmed."
+    "title": "Pack rain cover before tomorrow's shoot",
+    "body": "Connie's shoot is tomorrow, Thursday, at 5:15 PM at Fred George Greenway. Saturday brings Vic at 2:00 PM in the parking garage near Cascades Park, then Diksha at 3:30 PM back at Fred George Greenway. With a 90 percent rain chance today and 72 percent tomorrow, today is the quiet window to pack rain covers for the camera before those shoots and Sunday's sailing."
   },
   "tip": {
-    "title": "Take a dry afternoon walk",
-    "body": "Tallahassee runs from about 50 degrees this morning to near 67 this afternoon, with only a 1 percent chance of rain. A short trail walk today is an easy way to enjoy the mild air before the busier shoot days."
+    "title": "Keep an umbrella close",
+    "body": "Tallahassee has a 90 percent chance of rain today, from about 53 degrees early to near 65 this afternoon, with sunset at 5:36 PM. An umbrella, and a dry bag if camera gear comes along, will keep the day comfortable."
   },
   "cruise": {
     "name": "Carnival Legend",
@@ -40,26 +40,31 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-08T06:55:00-05:00",
+    "asOf": "2026-12-09T06:52:00-05:00",
     "views": {
-      "last24h": 3,
-      "last7d": 35
+      "last24h": 8,
+      "last7d": 41
     },
     "topPages": [
       {
         "path": "/",
-        "views": 29,
+        "views": 32,
         "label": "Homepage"
       },
       {
         "path": "/booking",
-        "views": 4,
+        "views": 6,
         "label": "Booking"
       },
       {
         "path": "/sitemap-1.xml",
         "views": 1,
         "label": "Sitemap"
+      },
+      {
+        "path": "/sitemap.rss",
+        "views": 1,
+        "label": "Sitemap RSS"
       },
       {
         "path": "/sitemap/index.xml",
@@ -69,8 +74,8 @@
     ]
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, five days out. April 12, 2027 Paradise is also booked.",
-    "weatherNote": "Tallahassee: about 50 early, high near 67, rain chance 1 percent, sunset 5:36 PM."
+    "cruiseNote": "Carnival Legend sails from Tampa December 13, four days out. April 12, 2027 Paradise is also booked.",
+    "weatherNote": "Tallahassee: about 53 early, high near 65, rain chance 90 percent, sunset 5:36 PM."
   },
   "surprise": {
     "kind": "on-this-day",
