@@ -1,44 +1,12 @@
 {
   "mode": "week",
   "range": {
-    "start": "2026-12-08",
+    "start": "2026-12-09",
     "end": "2026-12-10",
-    "label": "Tue-Thu, Dec 8-10, 2026"
+    "label": "Wed-Thu, Dec 9-10, 2026"
   },
-  "updatedNote": "Refreshed Tuesday morning: holiday concerts, two trivia nights, and a Railroad Square jazz set before cruise week.",
+  "updatedNote": "Refreshed Wednesday morning: a sold-out-style holiday concert tonight, then a Thursday packed with a menorah parade, jazz, trivia, and carols before cruise week.",
   "events": [
-    {
-      "id": "tue-growler-country-swift-sitcom-trivia-2026-12-08",
-      "title": "Taylor Swift / Sitcom Trivia at Growler Country",
-      "day": "Tue",
-      "date": "2026-12-08",
-      "venue": "Growler Country, 8110 Killearn Plaza Ln",
-      "startTime": "6:30 PM",
-      "hook": "Themed trivia rounds on Swift and classic sitcoms over craft pours in Killearn.",
-      "url": "https://allevents.in/tallahassee/taylor-swift-sitcom-trivia/200031124906301",
-      "imageUrl": "https://cdn-az.allevents.in/events7/banners/63273c9dc8c7c2ed7d745b3a55698af4ed3552a35eea9a1a040f21ea09870289-rimg-w770-h960-dc38d8f8-gmir?v=1795592880",
-      "tags": [
-        "trivia",
-        "food"
-      ],
-      "sample": false
-    },
-    {
-      "id": "tue-civic-chorale-winter-day-2026-12-08",
-      "title": "Tallahassee Civic Chorale: A Winter Day",
-      "day": "Tue",
-      "date": "2026-12-08",
-      "venue": "Turner Auditorium, 444 Appleyard Dr",
-      "startTime": "7:30 PM",
-      "hook": "Chorus, piano, and cello take on Sarah Quartel's wintry five-movement piece.",
-      "url": "https://tallahasseearts.org/event/tallahassee-civic-chorale-presents-a-winter-day/",
-      "imageUrl": "https://tallahasseearts.org/wp-content/uploads/sites/tallahasseearts.org/images/2025/06/event-featured-hope-inspiration-the-tallahassee-civic-chorales-summer-2025-concert-1750629106.jpeg",
-      "tags": [
-        "live music",
-        "holiday"
-      ],
-      "sample": false
-    },
     {
       "id": "wed-almost-christmas-concert-2026-12-09",
       "title": "The Almost Christmas Concert",
@@ -52,6 +20,22 @@
       "tags": [
         "live music",
         "holiday"
+      ],
+      "sample": false
+    },
+    {
+      "id": "thu-menorah-parade-2026-12-10",
+      "title": "Tallahassee Menorah Parade",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "venue": "Chabad of Tallahassee, 224 Chapel Dr",
+      "startTime": "5:00 PM",
+      "hook": "Menorah-topped cars roll through downtown and FSU, then doughnuts and candle lighting back at Chabad.",
+      "url": "https://tallahasseearts.org/event/tallahassee-menorah-parade/",
+      "imageUrl": "https://tallahasseearts.org/wp-content/uploads/sites/tallahasseearts.org/images/2026/12/event-featured-Screenshot-2026-12-02-134747.png",
+      "tags": [
+        "holiday",
+        "outdoors"
       ],
       "sample": false
     },
