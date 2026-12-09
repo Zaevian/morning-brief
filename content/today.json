@@ -73,19 +73,19 @@
     "weatherNote": "Tallahassee: about 50 early, high near 67, rain chance 1 percent, sunset 5:36 PM."
   },
   "surprise": {
-    "kind": "sky",
-    "eyebrow": "Sea-day sky · Geminids · night of Dec 13 to 14",
-    "title": "Your first night on the Legend lands on the Geminid peak",
-    "body": "The Geminids, one of the year's richest meteor showers, reach their strongest on the morning of December 14, which is the night you sail out of Tampa. Under good dark skies the shower can produce up to 120 to 160 meteors an hour, and it usually peaks around 2 or 3 AM. The timing this year is generous: the Moon is new on December 9 and only reaches first quarter on December 17, so on sailing night it is a thin crescent that sets in the evening and leaves the small hours dark. Out on the Gulf, away from city lights, an open deck is about as good a seat as you can get. Look up and east toward Gemini, near the bright star Castor, though meteors will streak across the whole sky. Geminids are slow and often bright, which makes them friendlier to photograph than most showers: a wide lens, a long exposure, and patience. They are also unusual because they come from 3200 Phaethon, a rocky asteroid, rather than a comet. Tallahassee runs about 50F to 67F today with almost no rain chance (1%) and sunset at 5:36 PM. Five days until the Legend sails.",
+    "kind": "on-this-day",
+    "eyebrow": "On this day · December 9, 1968 · 58 years ago",
+    "title": "The 90 minutes that showed the world the mouse",
+    "body": "On this day in 1968, Douglas Engelbart of Stanford Research Institute walked onstage at the Fall Joint Computer Conference in San Francisco and gave a live 90-minute demonstration later nicknamed \"The Mother of All Demos.\" In one system, called NLS, he showed for the first time the computer mouse, windows, hypertext, word processing, revision control, video conferencing, and a collaborative real-time editor. About 1,000 computer professionals watched it on a 22-foot screen. The computer itself was not in the room: it sat in Menlo Park, about 30 miles away, linked by two homemade 1200-baud modems over a leased line, with two microwave links carrying live video of his teammates. The camera operator back at the lab was Stewart Brand of the Whole Earth Catalog. The ideas went on to shape Xerox PARC, the Macintosh, and Windows. A+ tie-in: every mouse, modem, and remote session on your exam traces back to that afternoon. Tallahassee runs about 53F to 65F today with a high rain chance (up to 90%), so pack an umbrella; sunset is at 5:36 PM. Four days until the Legend sails.",
     "link": {
-      "label": "Geminids on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Geminids"
+      "label": "The Mother of All Demos on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos"
     },
     "source": {
-      "label": "Wikipedia (Geminids), USNO moon phases, Open-Meteo; photo: Geminids.jpg via Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Geminids.jpg"
+      "label": "Wikipedia (The Mother of All Demos), Open-Meteo; photo: SRI Douglas Engelbart 1968 via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968.jpg"
     },
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Geminids.jpg/960px-Geminids.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/SRI_Douglas_Engelbart_1968.jpg/960px-SRI_Douglas_Engelbart_1968.jpg"
   },
   "bills": {
     "asOf": "2026-12-09",
