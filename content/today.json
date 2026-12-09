@@ -88,7 +88,7 @@
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Geminids.jpg/960px-Geminids.jpg"
   },
   "bills": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "next7Days": [
       {
         "date": "2026-12-09",
@@ -106,6 +106,12 @@
         "date": "2026-12-11",
         "name": "Snapchat+",
         "amount": 4.99,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-15",
+        "name": "GEICO",
+        "amount": 177.76,
         "account": "X Money"
       }
     ],
