@@ -93,20 +93,8 @@
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/SRI_Douglas_Engelbart_1968.jpg/960px-SRI_Douglas_Engelbart_1968.jpg"
   },
   "bills": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "next7Days": [
-      {
-        "date": "2026-12-09",
-        "name": "Klarna Greyhound",
-        "amount": 18.12,
-        "account": "X Money"
-      },
-      {
-        "date": "2026-12-09",
-        "name": "Upgrade loan (Carnival)",
-        "amount": 67.47,
-        "account": "X Money"
-      },
       {
         "date": "2026-12-11",
         "name": "Snapchat+",
@@ -118,12 +106,18 @@
         "name": "GEICO",
         "amount": 177.76,
         "account": "X Money"
+      },
+      {
+        "date": "2026-12-16",
+        "name": "Adobe (PayPal)",
+        "amount": 9.99,
+        "account": "X Money"
       }
     ],
     "monthEndByAccount": [
       {
         "account": "X Money",
-        "amount": 487.47
+        "amount": 401.88
       },
       {
         "account": "Addition Financial",
