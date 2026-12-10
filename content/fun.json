@@ -1,28 +1,12 @@
 {
   "mode": "week",
   "range": {
-    "start": "2026-12-09",
+    "start": "2026-12-10",
     "end": "2026-12-10",
-    "label": "Wed-Thu, Dec 9-10, 2026"
+    "label": "Thu, Dec 10, 2026"
   },
-  "updatedNote": "Refreshed Wednesday morning: a sold-out-style holiday concert tonight, then a Thursday packed with a menorah parade, jazz, trivia, and carols before cruise week.",
+  "updatedNote": "Refreshed Thursday morning: one last full Tallahassee night before cruise week, with a menorah parade, jazz, trivia, and holiday piano. All four event pages rechecked this morning.",
   "events": [
-    {
-      "id": "wed-almost-christmas-concert-2026-12-09",
-      "title": "The Almost Christmas Concert",
-      "day": "Wed",
-      "date": "2026-12-09",
-      "venue": "Theatre Tallahassee, 1861 Thomasville Rd",
-      "startTime": "7:30 PM",
-      "hook": "Pierce Pettis and Del Suggs's holiday tradition sold out last year in Midtown.",
-      "url": "https://visittallahassee.com/events/the-almost-christmas-concert-with-del-suggs-pierce-pettis/",
-      "imageUrl": "https://visittallahassee.com/wp-content/uploads/2026/11/event-featured-the-almost-christmas-concert-with-del-suggs-pierce-pettis-1795483959-1920x666-1.jpe",
-      "tags": [
-        "live music",
-        "holiday"
-      ],
-      "sample": false
-    },
     {
       "id": "thu-menorah-parade-2026-12-10",
       "title": "Tallahassee Menorah Parade",
