@@ -79,18 +79,18 @@
   },
   "surprise": {
     "kind": "on-this-day",
-    "eyebrow": "On this day · December 9, 1968 · 58 years ago",
-    "title": "The 90 minutes that showed the world the mouse",
-    "body": "On this day in 1968, Douglas Engelbart of Stanford Research Institute walked onstage at the Fall Joint Computer Conference in San Francisco and gave a live 90-minute demonstration later nicknamed \"The Mother of All Demos.\" In one system, called NLS, he showed for the first time the computer mouse, windows, hypertext, word processing, revision control, video conferencing, and a collaborative real-time editor. About 1,000 computer professionals watched it on a 22-foot screen. The computer itself was not in the room: it sat in Menlo Park, about 30 miles away, linked by two homemade 1200-baud modems over a leased line, with two microwave links carrying live video of his teammates. The camera operator back at the lab was Stewart Brand of the Whole Earth Catalog. The ideas went on to shape Xerox PARC, the Macintosh, and Windows. A+ tie-in: every mouse, modem, and remote session on your exam traces back to that afternoon. Tallahassee runs about 53F to 65F today with a high rain chance (up to 90%), so pack an umbrella; sunset is at 5:36 PM. Four days until the Legend sails.",
+    "eyebrow": "On this day · December 10, 1815 · 211 years ago",
+    "title": "The first programmer imagined a computer making music",
+    "body": "Ada Lovelace was born on this day in 1815, the only legitimate child of the poet Lord Byron. At twelve she set out to fly, methodically building wings and studying materials; Charles Babbage later called her his \"Lady Fairy.\" From age 18 she worked with Babbage on his Analytical Engine, and when she translated Luigi Menabrea's article about it, she added seven long notes of her own. Note G laid out, in complete detail, how the machine could calculate Bernoulli numbers, often called the first published computer program. The part that should hit home for an FL Studio producer: she wrote that if the relations of pitched sounds and harmony could be expressed in the engine's notation, it \"might compose elaborate and scientific pieces of music of any degree of complexity or extent,\" about a hundred years before computers existed to do it. She called her approach \"poetical science.\" In 1980 the U.S. Defense Department's Ada programming language was named for her, its reference manual approved on her birthday, with the standard numbered MIL-STD-1815 after her birth year. Tallahassee runs about 48F to 60F today: overnight rain clears by dawn, then dry and overcast all day, with sunset at 5:36 PM. Three days until the Legend sails.",
     "link": {
-      "label": "The Mother of All Demos on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Mother_of_All_Demos"
+      "label": "Ada Lovelace on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ada_Lovelace"
     },
     "source": {
-      "label": "Wikipedia (The Mother of All Demos), Open-Meteo; photo: SRI Douglas Engelbart 1968 via Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968.jpg"
+      "label": "Wikipedia (Ada Lovelace), Open-Meteo; photo: Antoine Claudet daguerreotype, 1843, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png"
     },
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/SRI_Douglas_Engelbart_1968.jpg/960px-SRI_Douglas_Engelbart_1968.jpg"
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png/960px-Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png"
   },
   "bills": {
     "asOf": "2026-12-10",
