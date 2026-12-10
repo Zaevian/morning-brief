@@ -1,9 +1,9 @@
 {
-  "greeting": "Good morning, Zae. It is Wednesday, December 9, and the Carnival Legend sails from Tampa in four days.",
-  "date": "2026-12-09",
-  "dateDisplay": "Wednesday, December 9, 2026",
+  "greeting": "Good morning, Zae. Today brings your Connie shoot at Fred George Greenway this evening, and the Carnival Legend sails from Tampa in three days.",
+  "date": "2026-12-10",
+  "dateDisplay": "Thursday, December 10, 2026",
   "calendar": {
-    "note": "Today is built around your three supplement windows.",
+    "note": "Your supplement schedule holds, and the evening is given to the Connie shoot.",
     "events": [
       {
         "time": "8:00 AM",
@@ -14,18 +14,22 @@
         "title": "Afternoon Supplements (10/10 Plan): L-Tyrosine and one or two Omega soft gels."
       },
       {
+        "time": "5:15 PM",
+        "title": "Photo shoot: Connie at Fred George Greenway, in an elegant flowy red dress."
+      },
+      {
         "time": "10:00 PM",
-        "title": "Night Supplements (10/10 Plan): L-Theanine and three Neuro-Mag capsules. Creatine 5g any time today."
+        "title": "Night Supplements (10/10 Plan): L-Theanine and three Neuro-Mag capsules."
       }
     ]
   },
   "projectMove": {
-    "title": "Pack rain cover before tomorrow's shoot",
-    "body": "Connie's shoot is tomorrow, Thursday, at 5:15 PM at Fred George Greenway. Saturday brings Vic at 2:00 PM in the parking garage near Cascades Park, then Diksha at 3:30 PM back at Fred George Greenway. With a 90 percent rain chance today and 72 percent tomorrow, today is the quiet window to pack rain covers for the camera before those shoots and Sunday's sailing."
+    "title": "Pack for the Legend and charge the camera kit",
+    "body": "With sailing three days away, today is a good moment to stage documents and chargers after the Connie shoot. Grad Arena fixes and A+ Academy fixes are ready and still waiting on Zae's go, and the A+ answer-key rebalance also waits for his yes."
   },
   "tip": {
-    "title": "Keep an umbrella close",
-    "body": "Tallahassee has a 90 percent chance of rain today, from about 53 degrees early to near 65 this afternoon, with sunset at 5:36 PM. An umbrella, and a dry bag if camera gear comes along, will keep the day comfortable."
+    "title": "Golden hour at the greenway",
+    "body": "Sunset is near 5:30 PM, so begin Connie's portraits right at 5:15 and save the open-shade shots for the last light."
   },
   "cruise": {
     "name": "Carnival Legend",
@@ -40,42 +44,16 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-09T06:52:00-05:00",
+    "asOf": "2026-12-10T06:57:00-05:00",
     "views": {
-      "last24h": 8,
-      "last7d": 41
+      "last24h": null,
+      "last7d": null
     },
-    "topPages": [
-      {
-        "path": "/",
-        "views": 32,
-        "label": "Homepage"
-      },
-      {
-        "path": "/booking",
-        "views": 6,
-        "label": "Booking"
-      },
-      {
-        "path": "/sitemap-1.xml",
-        "views": 1,
-        "label": "Sitemap"
-      },
-      {
-        "path": "/sitemap.rss",
-        "views": 1,
-        "label": "Sitemap RSS"
-      },
-      {
-        "path": "/sitemap/index.xml",
-        "views": 1,
-        "label": "Sitemap index"
-      }
-    ]
+    "topPages": [],
+    "note": "Tracking is not ready yet: counts are left blank rather than guessed."
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, four days out. April 12, 2027 Paradise is also booked.",
-    "weatherNote": "Tallahassee: about 53 early, high near 65, rain chance 90 percent, sunset 5:36 PM."
+    "cruiseNote": "Carnival Legend sails from Tampa December 13, 3 days out. April 12, 2027 Paradise is also booked."
   },
   "surprise": {
     "kind": "on-this-day",
