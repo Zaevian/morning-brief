@@ -1,73 +1,189 @@
 {
-  "mode": "week",
+  "mode": "weekend",
   "range": {
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "label": "Thu, Dec 10, 2026"
+    "start": "2026-12-11",
+    "end": "2026-12-13",
+    "label": "Fri-Sun, Dec 11-13, 2026"
   },
-  "updatedNote": "Refreshed Thursday morning: one last full Tallahassee night before cruise week, with a menorah parade, jazz, trivia, and holiday piano. All four event pages rechecked this morning.",
+  "updatedNote": "Refreshed Friday morning: a last Tallahassee weekend before the cruise, with holiday lights, a symphony night, local bands, and a free Cascades stroll. Every event page rechecked this morning.",
   "events": [
     {
-      "id": "thu-menorah-parade-2026-12-10",
-      "title": "Tallahassee Menorah Parade",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "venue": "Chabad of Tallahassee, 224 Chapel Dr",
-      "startTime": "5:00 PM",
-      "hook": "Menorah-topped cars roll through downtown and FSU, then doughnuts and candle lighting back at Chabad.",
-      "url": "https://tallahasseearts.org/event/tallahassee-menorah-parade/",
-      "imageUrl": "https://morning-brief-zaevians-projects.vercel.app/fun/2026-12-10/tallahassee-menorah-parade.png",
+      "id": "fri-daves-after-dark-laguna-hill-2026-12-11",
+      "title": "Dave's After Dark ft. Laguna Hill",
+      "day": "Fri",
+      "date": "2026-12-11",
+      "venue": "Dave's Pizza Garage, 2887 Kerry Forest Pkwy",
+      "startTime": "7:00 PM",
+      "hook": "Parking-lot holiday concert and a homecoming for ex-More Than Me frontman Ryan Doyle. $15 presale, $20 door.",
+      "url": "https://visittallahassee.com/events/daves-after-dark-featuring-laguna-hill-december-11th/",
+      "imageUrl": null,
       "tags": [
+        "live music",
         "holiday",
         "outdoors"
       ],
       "sample": false
     },
     {
-      "id": "thu-jimmy-lohman-northflora-2026-12-10",
-      "title": "Jimmy Lohman Live at NorthFlora",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "venue": "NorthFlora Collective, 609 Railroad Square",
-      "startTime": "7:00 PM",
-      "hook": "Jazz standards and 60s and 70s classics in Railroad Square, $10 at the door.",
-      "url": "https://allevents.in/tallahassee/jimmy-lohman-live-at-northflora-collectives-dark-side/200031182755617",
-      "imageUrl": "https://cdn-az.allevents.in/events1/banners/73ec84e52de54b02771c38c62bf6a17531416b45f851d9346fd437984bfde96a-rimg-w768-h960-dcf8b848-gmir?v=1796122217",
+      "id": "fri-contra-dance-2026-12-11",
+      "title": "Contra Dance with Yazoo Kickstarts",
+      "day": "Fri",
+      "date": "2026-12-11",
+      "venue": "Tallahassee Senior Center",
+      "startTime": "7:15 PM",
+      "hook": "Live-band contra dance with a beginner lesson to start. $10, no partner needed.",
+      "url": "https://visittallahassee.com/events/contra-dance-feat-vicki-morrison-yazoo-kickstarts/",
+      "imageUrl": null,
       "tags": [
-        "live music",
-        "jazz"
+        "dance",
+        "live music"
       ],
       "sample": false
     },
     {
-      "id": "thu-amicus-trivia-2026-12-10",
-      "title": "Trivia Night at Amicus Brewing Ventures",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "venue": "Amicus Brewing Ventures, Cascades Park",
-      "startTime": "7:00 PM",
-      "hook": "Brewery trivia beside Cascades Park, running from 7 to about 9:30 PM.",
-      "url": "https://allevents.in/tallahassee/trivia-night-amicus-brewing-ventures/200031207994923",
-      "imageUrl": "https://cdn-az.allevents.in/events8/banners/62398fb20b92f36220f050de15d888073115be4e35342ff32de0ebaf6d9b4c4c-rimg-w1200-h1855-dc484848-gmir?v=1796395102",
-      "tags": [
-        "trivia",
-        "food"
-      ],
-      "sample": false
-    },
-    {
-      "id": "thu-barron-ryan-most-wonderful-time-2026-12-10",
-      "title": "Barron Ryan: The Most Wonderful Time",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "venue": "Fred Turner Auditorium, 444 Appleyard Dr",
+      "id": "fri-handels-messiah-2026-12-11",
+      "title": "Tallahassee Symphony: Handel's Messiah",
+      "day": "Fri",
+      "date": "2026-12-11",
+      "venue": "Trinity United Methodist Church",
       "startTime": "7:30 PM",
-      "hook": "Jazz pianist reworks holiday carols for Opening Nights; tickets are nearly gone.",
-      "url": "https://tallahasseearts.org/event/barron-ryan-the-most-wonderful-time/",
-      "imageUrl": "https://morning-brief-zaevians-projects.vercel.app/fun/2026-12-10/barron-ryan-most-wonderful-time.jpeg",
+      "hook": "The full holiday Messiah with soloists; a Sunday 3 PM matinee follows.",
+      "url": "https://www.tallahasseesymphony.org/event/handels-messiah-3/",
+      "imageUrl": "https://www.tallahasseesymphony.org/wp-content/uploads/2025/07/Handels-Messiah-1.png",
+      "tags": [
+        "holiday",
+        "classical"
+      ],
+      "sample": false
+    },
+    {
+      "id": "fri-mickees-faust-tacular-2026-12-11",
+      "title": "Mickee's Holiday Faust-Tacular",
+      "day": "Fri",
+      "date": "2026-12-11",
+      "venue": "Mickee Faust Club, S Monroe St",
+      "startTime": "8:00 PM",
+      "hook": "Gleefully weird holiday comedy cabaret with food trucks; bar opens at 7. Saturday is closing night.",
+      "url": "https://tallahasseearts.org/event/mickees-holiday-faust-tacular/",
+      "imageUrl": "https://morning-brief-zaevians-projects.vercel.app/fun/2026-12-11/mickees-holiday-faust-tacular.jpg",
+      "tags": [
+        "comedy",
+        "holiday"
+      ],
+      "sample": false
+    },
+    {
+      "id": "fri-band-of-names-the-bark-2026-12-11",
+      "title": "Band of Names + Phlox + Snüs",
+      "day": "Fri",
+      "date": "2026-12-11",
+      "venue": "The Bark, 507 All Saints St",
+      "startTime": "8:30 PM",
+      "hook": "Local band showcase in All Saints; doors at 8. $10, all ages.",
+      "url": "https://www.eventbrite.com/e/band-of-names-w-phlox-snus-at-the-bark-tickets-2004652071309",
+      "imageUrl": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197677825%252F287125414556%252F1%252Foriginal.20261110-132156%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3D1bcff2759aa2209a4b7dfdf8eaad3c55&w=940&q=75",
       "tags": [
         "live music",
-        "holiday"
+        "local bands"
+      ],
+      "sample": false
+    },
+    {
+      "id": "fri-candy-cane-lane-2026-12-11",
+      "title": "Candy Cane Lane Holiday Lights",
+      "day": "Fri",
+      "date": "2026-12-11",
+      "venue": "McCarty Park, 129 W Park Ave",
+      "startTime": "6:00 PM",
+      "hook": "Free downtown light walk, open late until 11 PM tonight and Saturday.",
+      "url": "https://visittallahassee.com/events/candy-cane-lane-holiday-lights/",
+      "imageUrl": null,
+      "tags": [
+        "holiday",
+        "outdoors",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-850-card-show-2026-12-12",
+      "title": "The 850 Card Show",
+      "day": "Sat",
+      "date": "2026-12-12",
+      "venue": "North Florida Fairgrounds",
+      "startTime": "9:00 AM",
+      "hook": "Over 200 tables of sports cards, Pokémon, One Piece, and Hot Wheels until 4 PM.",
+      "url": "https://happeningnext.com/event/the-850-card-show-eid3a0dvs65l4",
+      "imageUrl": "https://cdn.happeningnext.com/events6/banners/06629ac109fd0d23b76d1216325ed60a0c9142be35583a2cbc8bcf27d83ef9fa-rimg-w960-h644-dc080808-gmir?v=1796122216",
+      "tags": [
+        "market",
+        "collectibles"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-tso-holiday-magic-2026-12-12",
+      "title": "Tallahassee Symphony: Holiday Magic!",
+      "day": "Sat",
+      "date": "2026-12-12",
+      "venue": "Ruby Diamond Concert Hall, 222 S Copeland St",
+      "startTime": "3:00 PM",
+      "hook": "Seasonal favorites with the FSU Capital Children's Choir and Pas de Vie Ballet; a second show runs at 7:30 PM.",
+      "url": "https://www.tallahasseesymphony.org/event/holiday-magic/",
+      "imageUrl": "https://www.tallahasseesymphony.org/wp-content/uploads/2026/07/5.png",
+      "tags": [
+        "holiday",
+        "classical"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-holiday-stroll-cascades-2026-12-12",
+      "title": "Holiday Stroll through Cascades Park",
+      "day": "Sat",
+      "date": "2026-12-12",
+      "venue": "Cascades Park, 1001 S Gadsden St",
+      "startTime": "6:00 PM",
+      "hook": "About a dozen acts along the trails, free cocoa, and a fountain show every 15 minutes; Hot Tamale plays 7 to 8. Free.",
+      "url": "https://tallahasseearts.org/event/hot-tamale-at-the-holiday-stroll-through-cascades-park/",
+      "imageUrl": "https://morning-brief-zaevians-projects.vercel.app/fun/2026-12-11/holiday-stroll-cascades-park.jpeg",
+      "tags": [
+        "holiday",
+        "outdoors",
+        "live music",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-cajun-dance-gumbo-limbo-2026-12-12",
+      "title": "Cajun Dance with Gumbo Limbo",
+      "day": "Sat",
+      "date": "2026-12-12",
+      "venue": "Tallahassee Senior Center",
+      "startTime": "7:30 PM",
+      "hook": "Zydeco and swamp pop dance night with a beginner lesson. $10.",
+      "url": "https://visittallahassee.com/events/cajun-dance-with-gumbo-limbo/",
+      "imageUrl": null,
+      "tags": [
+        "dance",
+        "live music"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-the-dullards-northflora-2026-12-12",
+      "title": "The Dullards at NorthFlora's Dark Side",
+      "day": "Sat",
+      "date": "2026-12-12",
+      "venue": "NorthFlora Collective, Railroad Square",
+      "startTime": "8:00 PM",
+      "hook": "Honky-tonk originals with a 60s and 70s feel; doors at 7. $10.",
+      "url": "https://allevents.in/tallahassee/the-dullards-live-at-dark-side-northflora-collective/200031087172240",
+      "imageUrl": "https://cdn-az.allevents.in/events5/banners/e6c99d585e742064240a4d222d9ca2d4fe5eb30f546b4f12ab05044997975301-rimg-w768-h960-dcf8f8f8-gmir?v=1795177540",
+      "tags": [
+        "live music",
+        "local bands"
       ],
       "sample": false
     }
