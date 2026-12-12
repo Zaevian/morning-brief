@@ -70,14 +70,8 @@
     }
   },
   "bills": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-12",
     "next7Days": [
-      {
-        "date": "2026-12-11",
-        "name": "Snapchat+",
-        "amount": 4.99,
-        "account": "X Money"
-      },
       {
         "date": "2026-12-15",
         "name": "GEICO",
@@ -95,12 +89,24 @@
         "name": "Planet Fitness dues",
         "amount": 21.88,
         "account": "X Money"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "ChatGPT Plus",
+        "amount": 20.0,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "Klarna Amazon (last)",
+        "amount": 19.65,
+        "account": "X Money"
       }
     ],
     "monthEndByAccount": [
       {
         "account": "X Money",
-        "amount": 401.88
+        "amount": 396.89
       },
       {
         "account": "Addition Financial",
