@@ -1,40 +1,44 @@
 {
-  "greeting": "Good morning, Zae. Today brings your Connie shoot at Fred George Greenway this evening, and the Carnival Legend sails from Tampa in three days.",
-  "date": "2026-12-10",
-  "dateDisplay": "Thursday, December 10, 2026",
+  "greeting": "Good morning, Zae, and welcome back to Tampa. The Carnival Legend is due in at 8 AM, and your Greyhound home to Tallahassee leaves at 11:10 AM.",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, December 19, 2026",
   "calendar": {
-    "note": "Your supplement schedule holds, and the evening is given to the Connie shoot.",
+    "note": "Today is debarkation day. The Legend reaches Tampa at 8 AM, and the Greyhound to Tallahassee leaves at 11:10 AM, arriving at CK Steele Bus Plaza at 5:20 PM. Your supplement schedule holds.",
     "events": [
       {
         "time": "8:00 AM",
         "title": "Morning Supplements (10/10 Plan): L-Tyrosine, L-Theanine, two Omega soft gels, Vitamin D3 + K2, and B-Complex."
       },
       {
+        "time": "8:00 AM",
+        "title": "Carnival Legend arrives in Tampa. Self-assist walk-off, so carry your own bags off the ship."
+      },
+      {
+        "time": "11:10 AM",
+        "title": "Greyhound from Tampa Bus Station to Tallahassee, arriving at CK Steele Bus Plaza at 5:20 PM. Plan to be at the station by 10:40 AM."
+      },
+      {
         "time": "2:00 PM",
         "title": "Afternoon Supplements (10/10 Plan): L-Tyrosine and one or two Omega soft gels."
       },
       {
-        "time": "5:15 PM",
-        "title": "Photo shoot: Connie at Fred George Greenway, in an elegant flowy red dress."
-      },
-      {
         "time": "10:00 PM",
-        "title": "Night Supplements (10/10 Plan): L-Theanine and three Neuro-Mag capsules."
+        "title": "Night Supplements (10/10 Plan): L-Theanine and three Neuro-Mag capsules. Creatine 5g any time today."
       }
     ]
   },
   "projectMove": {
-    "title": "Pack for the Legend and charge the camera kit",
-    "body": "With sailing three days away, today is a good moment to stage documents and chargers after the Connie shoot. Grad Arena fixes and A+ Academy fixes are ready and still waiting on Zae's go, and the A+ answer-key rebalance also waits for his yes."
+    "title": "Grad Arena is ready for your review once you are home",
+    "body": "Grad Arena work stayed on hold while you sailed, and the held Grad Arena fixes can wait for your review now that you are back. Grad Arena 850 recorded 3 pageviews in the last 24 hours and 26 in the last 7 days, not counting two automated sitemap probes. A+ Academy development remains stopped until you say otherwise."
   },
   "tip": {
-    "title": "Golden hour at the greenway",
-    "body": "Sunset is near 5:30 PM, so begin Connie's portraits right at 5:15 and save the open-shade shots for the last light."
+    "title": "Keep your passport card handy for the walk-off",
+    "body": "Carry your own bags off in the self-assist walk-off, and keep your passport card where you can reach it for the terminal. Aim to be at Tampa Bus Station by 10:40 AM for the 11:10 AM Greyhound. Tampa starts near 46 and reaches about 64, while Tallahassee stays cooler, near 45 this morning with a high around 53, so a light layer will help on arrival."
   },
   "cruise": {
-    "name": "Carnival Legend",
-    "targetDate": "2026-12-13",
-    "label": "Tampa, 6-night Bahamas"
+    "name": "Carnival Paradise",
+    "targetDate": "2027-04-12",
+    "label": "Tampa, April 12 to 17, 2027"
   },
   "weather": {
     "lat": 30.44,
@@ -44,69 +48,70 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-10T06:57:00-05:00",
+    "asOf": "2026-12-19T06:56:00-05:00",
     "views": {
-      "last24h": null,
-      "last7d": null
+      "last24h": 3,
+      "last7d": 26
     },
-    "topPages": [],
-    "note": "Tracking is not ready yet: counts are left blank rather than guessed."
+    "topPages": [
+      {
+        "path": "/",
+        "views": 19,
+        "label": "Home"
+      },
+      {
+        "path": "/booking",
+        "views": 4,
+        "label": "Booking"
+      },
+      {
+        "path": "/famu-graduation-photographer",
+        "views": 1,
+        "label": "FAMU graduation photographer"
+      },
+      {
+        "path": "/fsu-graduation-photographer",
+        "views": 1,
+        "label": "FSU graduation photographer"
+      },
+      {
+        "path": "/photographer",
+        "views": 1,
+        "label": "Photographer"
+      }
+    ],
+    "note": "Top pages cover the last 7 days. Two automated sitemap probes are left out of these counts."
   },
   "extras": {
-    "cruiseNote": "Carnival Legend sails from Tampa December 13, 3 days out. April 12, 2027 Paradise is also booked."
-  },
-  "surprise": {
-    "kind": "show",
-    "eyebrow": "Tonight's show · Friday, December 11 · 7 PM",
-    "title": "A parking lot becomes a concert hall for one night",
-    "body": "Dave's Pizza Garage on Kerry Forest Parkway is turning its parking lot into an outdoor concert venue tonight, one night only, for an event it calls Dave's After Dark. The act is Laguna Hill, the husband-and-wife duo of Ryan Doyle and violinist and vocalist Lena Doyle. Ryan used to front More Than Me, a Buffalo rock band that built its following playing bars around FSU before it went on to open for Paul McCartney. The homecoming is personal: on those early trips, owner Dave Shearer, an old high school friend, opened his home to the band. Expect violin, guitar, and close harmonies across originals, familiar favorites, and holiday songs, with Dave's pizza, wings, Beef on Weck, and Pizza Logs on hand. Gates open at 6:30 PM, music runs 7 to 9:30 PM, and capacity is capped at 250. Tickets are $15 in advance or $20 at the door if any remain. The weather cooperates: the National Weather Service has clear skies and 0% rain, about 51F at 6 PM falling to 45F by 8, so bring a jacket. Sunset is 5:37 PM. Two days until the Legend sails.",
-    "link": {
-      "label": "Event details and tickets",
-      "url": "https://visittallahassee.com/events/daves-after-dark-featuring-laguna-hill-december-11th/"
-    },
-    "source": {
-      "label": "Visit Tallahassee (Dave's After Dark listing), National Weather Service, sunrise-sunset.org",
-      "url": "https://visittallahassee.com/events/daves-after-dark-featuring-laguna-hill-december-11th/"
-    }
+    "cruiseNote": "Welcome home from the Carnival Legend. Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027.",
+    "weatherNote": "Tallahassee: about 45 early, high near 53, dry, sunset 5:39 PM. Tampa: low near 46, high near 64."
   },
   "bills": {
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-19",
     "next7Days": [
       {
-        "date": "2026-12-15",
-        "name": "GEICO",
-        "amount": 177.76,
-        "account": "X Money"
+        "date": "2026-12-19",
+        "name": "Prime Video Channels",
+        "amount": 12.52,
+        "account": "Addition Financial"
       },
       {
-        "date": "2026-12-16",
-        "name": "Adobe (PayPal)",
-        "amount": 9.99,
-        "account": "X Money"
+        "date": "2026-12-20",
+        "name": "Student loan (Edfinancial)",
+        "amount": 52.87,
+        "account": "Addition Financial"
       },
       {
-        "date": "2026-12-17",
-        "name": "Planet Fitness dues",
-        "amount": 21.88,
-        "account": "X Money"
-      },
-      {
-        "date": "2026-12-18",
-        "name": "ChatGPT Plus",
-        "amount": 20.0,
-        "account": "X Money"
-      },
-      {
-        "date": "2026-12-18",
-        "name": "Klarna Amazon (last)",
-        "amount": 19.65,
-        "account": "X Money"
+        "date": "2026-12-23",
+        "name": "Car loan (Addition)",
+        "amount": 289.31,
+        "account": "Addition Financial"
       }
     ],
     "monthEndByAccount": [
       {
         "account": "X Money",
-        "amount": 396.89
+        "amount": 147.61
       },
       {
         "account": "Addition Financial",
