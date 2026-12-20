@@ -1,25 +1,25 @@
 {
-  "greeting": "Good morning, Zae, and welcome back to Tampa. The Carnival Legend is due in at 8 AM, and your Greyhound home to Tallahassee leaves at 11:10 AM.",
-  "date": "2026-12-19",
-  "dateDisplay": "Saturday, December 19, 2026",
+  "greeting": "Good morning, Zae. It is a frosty Sunday in Tallahassee, your first full day home after the Carnival Legend, and your next sailing is the Carnival Paradise on April 12.",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, December 20, 2026",
   "calendar": {
-    "note": "Today is debarkation day. The Legend reaches Tampa at 8 AM, and the Greyhound to Tallahassee leaves at 11:10 AM, arriving at CK Steele Bus Plaza at 5:20 PM. Your supplement schedule holds.",
+    "note": "Your 1 Touch Barbershop appointment with Tyler is set for 12:55 PM ET, with Spanish study at 6:00 PM and your regular supplement schedule.",
     "events": [
       {
         "time": "8:00 AM",
         "title": "Morning Supplements (10/10 Plan): L-Tyrosine, L-Theanine, two Omega soft gels, Vitamin D3 + K2, and B-Complex."
       },
       {
-        "time": "8:00 AM",
-        "title": "Carnival Legend arrives in Tampa. Self-assist walk-off, so carry your own bags off the ship."
-      },
-      {
-        "time": "11:10 AM",
-        "title": "Greyhound from Tampa Bus Station to Tallahassee, arriving at CK Steele Bus Plaza at 5:20 PM. Plan to be at the station by 10:40 AM."
+        "time": "12:55 PM",
+        "title": "1 Touch Barbershop (439 W Gaines St, Suite A): Edge/Shape Up or Line up with Tyler (moved from 1:00 PM; confirm on Booksy)."
       },
       {
         "time": "2:00 PM",
         "title": "Afternoon Supplements (10/10 Plan): L-Tyrosine and one or two Omega soft gels."
+      },
+      {
+        "time": "6:00 PM",
+        "title": "Spanish study (2 hours, 6:00 PM to 8:00 PM)."
       },
       {
         "time": "10:00 PM",
@@ -28,12 +28,12 @@
     ]
   },
   "projectMove": {
-    "title": "Grad Arena is ready for your review once you are home",
-    "body": "Grad Arena work stayed on hold while you sailed, and the held Grad Arena fixes can wait for your review now that you are back. Grad Arena 850 recorded 3 pageviews in the last 24 hours and 26 in the last 7 days, not counting two automated sitemap probes. A+ Academy development remains stopped until you say otherwise."
+    "title": "Grad Arena fixes are ready for your review",
+    "body": "Now that you are home, the held Grad Arena fixes are ready whenever you want to review them, and nothing goes live without your yes. Grad Arena 850 recorded 2 pageviews in the last 24 hours and 26 in the last 7 days, not counting two automated sitemap probes. A+ Academy development remains stopped until you say otherwise."
   },
   "tip": {
-    "title": "Keep your passport card handy for the walk-off",
-    "body": "Carry your own bags off in the self-assist walk-off, and keep your passport card where you can reach it for the terminal. Aim to be at Tampa Bus Station by 10:40 AM for the 11:10 AM Greyhound. Tampa starts near 46 and reaches about 64, while Tallahassee stays cooler, near 45 this morning with a high around 53, so a light layer will help on arrival."
+    "title": "Ease back into the week tonight",
+    "body": "Unpack and start a load of laundry today, then set out what you need for Monday morning so the first workday back feels easy. Tallahassee has widespread frost before 9 AM and a high near 58 under mostly cloudy skies, so dress warmly if you head out early."
   },
   "cruise": {
     "name": "Carnival Paradise",
@@ -48,9 +48,9 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-19T06:56:00-05:00",
+    "asOf": "2026-12-20T06:55:00-05:00",
     "views": {
-      "last24h": 3,
+      "last24h": 2,
       "last7d": 26
     },
     "topPages": [
@@ -83,8 +83,8 @@
     "note": "Top pages cover the last 7 days. Two automated sitemap probes are left out of these counts."
   },
   "extras": {
-    "cruiseNote": "Welcome home from the Carnival Legend. Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027.",
-    "weatherNote": "Tallahassee: about 45 early, high near 53, dry, sunset 5:39 PM. Tampa: low near 46, high near 64."
+    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 113 days away.",
+    "weatherNote": "Tallahassee: near 31 early with widespread frost before 9 AM, high near 58, mostly cloudy, low around 38 tonight."
   },
   "bills": {
     "asOf": "2026-12-20",
