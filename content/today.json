@@ -87,14 +87,8 @@
     "weatherNote": "Tallahassee: about 45 early, high near 53, dry, sunset 5:39 PM. Tampa: low near 46, high near 64."
   },
   "bills": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "next7Days": [
-      {
-        "date": "2026-12-19",
-        "name": "Prime Video Channels",
-        "amount": 12.52,
-        "account": "Addition Financial"
-      },
       {
         "date": "2026-12-20",
         "name": "Student loan (Edfinancial)",
@@ -106,6 +100,18 @@
         "name": "Car loan (Addition)",
         "amount": 289.31,
         "account": "Addition Financial"
+      },
+      {
+        "date": "2026-12-26",
+        "name": "Upgrade loan (Carnival)",
+        "amount": 83.84,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-26",
+        "name": "Google One AI Plus 2 TB",
+        "amount": 9.99,
+        "account": "X Money"
       }
     ],
     "monthEndByAccount": [
@@ -115,7 +121,7 @@
       },
       {
         "account": "Addition Financial",
-        "amount": 509.7,
+        "amount": 497.18,
         "note": "includes $120 credit card minimums"
       }
     ],
