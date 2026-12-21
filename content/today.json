@@ -1,17 +1,13 @@
 {
-  "greeting": "Good morning, Zae. It is a frosty Sunday in Tallahassee, your first full day home after the Carnival Legend, and your next sailing is the Carnival Paradise on April 12.",
-  "date": "2026-12-20",
-  "dateDisplay": "Sunday, December 20, 2026",
+  "greeting": "Good morning, Zae. It is a partly sunny Monday in Tallahassee, your first workday back after the Carnival Legend, and your next sailing is the Carnival Paradise on April 12.",
+  "date": "2026-12-21",
+  "dateDisplay": "Monday, December 21, 2026",
   "calendar": {
-    "note": "Your 1 Touch Barbershop appointment with Tyler is set for 12:55 PM ET, with Spanish study at 6:00 PM and your regular supplement schedule.",
+    "note": "No fixed meetings on your calendar today. Your 10/10 supplement schedule holds, with Russian study from 6:00 PM to 8:00 PM ET.",
     "events": [
       {
         "time": "8:00 AM",
         "title": "Morning Supplements (10/10 Plan): L-Tyrosine, L-Theanine, two Omega soft gels, Vitamin D3 + K2, and B-Complex."
-      },
-      {
-        "time": "12:55 PM",
-        "title": "1 Touch Barbershop (439 W Gaines St, Suite A): Edge/Shape Up or Line up with Tyler (moved from 1:00 PM; confirm on Booksy)."
       },
       {
         "time": "2:00 PM",
@@ -19,7 +15,7 @@
       },
       {
         "time": "6:00 PM",
-        "title": "Spanish study (2 hours, 6:00 PM to 8:00 PM)."
+        "title": "Russian study (2 hours, 6:00 PM to 8:00 PM)."
       },
       {
         "time": "10:00 PM",
@@ -28,12 +24,12 @@
     ]
   },
   "projectMove": {
-    "title": "Grad Arena fixes are ready for your review",
-    "body": "Now that you are home, the held Grad Arena fixes are ready whenever you want to review them, and nothing goes live without your yes. Grad Arena 850 recorded 2 pageviews in the last 24 hours and 26 in the last 7 days, not counting two automated sitemap probes. A+ Academy development remains stopped until you say otherwise."
+    "title": "Grad Arena held fixes remain ready for your review",
+    "body": "The held Grad Arena fixes (#53/#54 booking email guards, #56 Next.js patch, campus FAQPage JSON-LD, and hero H1 opacity) are still staged and waiting on your yes before anything ships. A+ Academy development remains stopped until you say otherwise."
   },
   "tip": {
-    "title": "Ease back into the week tonight",
-    "body": "Unpack and start a load of laundry today, then set out what you need for Monday morning so the first workday back feels easy. Tallahassee has widespread frost before 9 AM and a high near 58 under mostly cloudy skies, so dress warmly if you head out early."
+    "title": "Keep Wednesday's car loan payment in view",
+    "body": "Your $289.31 Addition Financial car loan payment comes up Wednesday, Dec 23, followed by the $83.84 Upgrade loan and $9.99 Google One charge on X Money this Saturday, Dec 26. Tallahassee is partly sunny near 66 today before cooling to 44 tonight."
   },
   "cruise": {
     "name": "Carnival Paradise",
@@ -48,43 +44,17 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-20T06:55:00-05:00",
+    "asOf": "2026-12-21T11:45:00-05:00",
     "views": {
-      "last24h": 2,
-      "last7d": 26
+      "last24h": null,
+      "last7d": null
     },
-    "topPages": [
-      {
-        "path": "/",
-        "views": 19,
-        "label": "Home"
-      },
-      {
-        "path": "/booking",
-        "views": 4,
-        "label": "Booking"
-      },
-      {
-        "path": "/famu-graduation-photographer",
-        "views": 1,
-        "label": "FAMU graduation photographer"
-      },
-      {
-        "path": "/fsu-graduation-photographer",
-        "views": 1,
-        "label": "FSU graduation photographer"
-      },
-      {
-        "path": "/photographer",
-        "views": 1,
-        "label": "Photographer"
-      }
-    ],
-    "note": "Top pages cover the last 7 days. Two automated sitemap probes are left out of these counts."
+    "topPages": [],
+    "note": "Live Vercel Analytics could not be pulled for Monday's refresh; last checked Sunday morning (2 views in 24h, 26 in 7d)."
   },
   "extras": {
-    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 113 days away.",
-    "weatherNote": "Tallahassee: near 31 early with widespread frost before 9 AM, high near 58, mostly cloudy, low around 38 tonight."
+    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 112 days away.",
+    "weatherNote": "Tallahassee: partly sunny with a high near 66 (cooling toward 61 in the afternoon), partly cloudy tonight with a low around 44."
   },
   "bills": {
     "asOf": "2026-12-20",
