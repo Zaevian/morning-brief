@@ -1,9 +1,9 @@
 {
-  "greeting": "Good morning, Zae. It is a partly sunny Monday in Tallahassee, your first workday back after the Carnival Legend, and your next sailing is the Carnival Paradise on April 12.",
-  "date": "2026-12-21",
-  "dateDisplay": "Monday, December 21, 2026",
+  "greeting": "Good morning, Zae. It is a cloudy Tuesday in Tallahassee with a high near 63, and your next sailing is the Carnival Paradise on April 12.",
+  "date": "2026-12-22",
+  "dateDisplay": "Tuesday, December 22, 2026",
   "calendar": {
-    "note": "No fixed meetings on your calendar today. Your 10/10 supplement schedule holds, with Russian study from 6:00 PM to 8:00 PM ET.",
+    "note": "No fixed meetings on your calendar today, so your 10/10 supplement schedule is the only timing to keep.",
     "events": [
       {
         "time": "8:00 AM",
@@ -14,22 +14,18 @@
         "title": "Afternoon Supplements (10/10 Plan): L-Tyrosine and one or two Omega soft gels."
       },
       {
-        "time": "6:00 PM",
-        "title": "Russian study (2 hours, 6:00 PM to 8:00 PM)."
-      },
-      {
         "time": "10:00 PM",
         "title": "Night Supplements (10/10 Plan): L-Theanine and three Neuro-Mag capsules. Creatine 5g any time today."
       }
     ]
   },
   "projectMove": {
-    "title": "Grad Arena held fixes remain ready for your review",
-    "body": "The held Grad Arena fixes (#53/#54 booking email guards, #56 Next.js patch, campus FAQPage JSON-LD, and hero H1 opacity) are still staged and waiting on your yes before anything ships. A+ Academy development remains stopped until you say otherwise."
+    "title": "Grad Arena drafts still wait for your yes",
+    "body": "Three Grad Arena drafts remain open and unmerged: #54, which hardens the booking confirmation emails against abuse, #55, which stops serving the unused full-resolution slideshow originals publicly, and #56, the Next.js security patch. Nothing ships until you say yes. A+ Academy development remains stopped until you say otherwise."
   },
   "tip": {
-    "title": "Keep Wednesday's car loan payment in view",
-    "body": "Your $289.31 Addition Financial car loan payment comes up Wednesday, Dec 23, followed by the $83.84 Upgrade loan and $9.99 Google One charge on X Money this Saturday, Dec 26. Tallahassee is partly sunny near 66 today before cooling to 44 tonight."
+    "title": "Car loan payment lands tomorrow",
+    "body": "Your $289.31 Addition Financial car loan payment is due tomorrow, Wednesday, Dec 23, and the $83.84 Upgrade loan and $9.99 Google One charge follow on X Money this Saturday, Dec 26. Rain is likely in Tallahassee tomorrow, so plan any errands with an umbrella."
   },
   "cruise": {
     "name": "Carnival Paradise",
@@ -44,27 +40,42 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-21T11:45:00-05:00",
+    "asOf": "2026-12-22T06:52:00-05:00",
     "views": {
-      "last24h": null,
-      "last7d": null
+      "last24h": 2,
+      "last7d": 21
     },
-    "topPages": [],
-    "note": "Live Vercel Analytics could not be pulled for Monday's refresh; last checked Sunday morning (2 views in 24h, 26 in 7d)."
+    "topPages": [
+      {
+        "path": "/",
+        "views": 16,
+        "label": "Home"
+      },
+      {
+        "path": "/booking",
+        "views": 3,
+        "label": "Booking"
+      },
+      {
+        "path": "/famu-graduation-photographer",
+        "views": 1,
+        "label": "FAMU graduation photographer"
+      },
+      {
+        "path": "/fsu-graduation-photographer",
+        "views": 1,
+        "label": "FSU graduation photographer"
+      }
+    ],
+    "note": "Top pages cover the last 7 days. Automated sitemap probes are left out of these counts."
   },
   "extras": {
-    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 112 days away.",
-    "weatherNote": "Tallahassee: partly sunny with a high near 66 (cooling toward 61 in the afternoon), partly cloudy tonight with a low around 44."
+    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 111 days away.",
+    "weatherNote": "Tallahassee: cloudy, near 44 early, high near 63, with a 34 percent chance of rain; tomorrow looks showery."
   },
   "bills": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-22",
     "next7Days": [
-      {
-        "date": "2026-12-20",
-        "name": "Student loan (Edfinancial)",
-        "amount": 52.87,
-        "account": "Addition Financial"
-      },
       {
         "date": "2026-12-23",
         "name": "Car loan (Addition)",
@@ -82,6 +93,18 @@
         "name": "Google One AI Plus 2 TB",
         "amount": 9.99,
         "account": "X Money"
+      },
+      {
+        "date": "2026-12-27",
+        "name": "DashPass",
+        "amount": 4.99,
+        "account": "X Money"
+      },
+      {
+        "date": "2026-12-28",
+        "name": "Straight Talk",
+        "amount": 48.79,
+        "account": "X Money"
       }
     ],
     "monthEndByAccount": [
@@ -91,7 +114,7 @@
       },
       {
         "account": "Addition Financial",
-        "amount": 497.18,
+        "amount": 444.31,
         "note": "includes $120 credit card minimums"
       }
     ],
