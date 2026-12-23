@@ -1,7 +1,7 @@
 {
-  "greeting": "Good morning, Zae. It is a cloudy Tuesday in Tallahassee with a high near 63, and your next sailing is the Carnival Paradise on April 12.",
-  "date": "2026-12-22",
-  "dateDisplay": "Tuesday, December 22, 2026",
+  "greeting": "Good morning, Zae. Showers and thunderstorms are likely in Tallahassee today, with a high near 72, and your next sailing is the Carnival Paradise on April 12.",
+  "date": "2026-12-23",
+  "dateDisplay": "Wednesday, December 23, 2026",
   "calendar": {
     "note": "No fixed meetings on your calendar today, so your 10/10 supplement schedule is the only timing to keep.",
     "events": [
@@ -24,8 +24,8 @@
     "body": "Three Grad Arena drafts remain open and unmerged: #54, which hardens the booking confirmation emails against abuse, #55, which stops serving the unused full-resolution slideshow originals publicly, and #56, the Next.js security patch. Nothing ships until you say yes. A+ Academy development remains stopped until you say otherwise."
   },
   "tip": {
-    "title": "Car loan payment lands tomorrow",
-    "body": "Your $289.31 Addition Financial car loan payment is due tomorrow, Wednesday, Dec 23, and the $83.84 Upgrade loan and $9.99 Google One charge follow on X Money this Saturday, Dec 26. Rain is likely in Tallahassee tomorrow, so plan any errands with an umbrella."
+    "title": "Car loan payment is due today",
+    "body": "Your $289.31 Addition Financial car loan payment is due today, Wednesday, Dec 23. The $83.84 Upgrade loan and $9.99 Google One charge follow on X Money this Saturday, Dec 26. Showers and thunderstorms are likely in Tallahassee today and tonight, and some storms could be severe, so keep an umbrella close and watch the sky if you head out."
   },
   "cruise": {
     "name": "Carnival Paradise",
@@ -40,7 +40,7 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-22T06:52:00-05:00",
+    "asOf": "2026-12-23T06:55:00-05:00",
     "views": {
       "last24h": 2,
       "last7d": 21
@@ -70,8 +70,23 @@
     "note": "Top pages cover the last 7 days. Automated sitemap probes are left out of these counts."
   },
   "extras": {
-    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 111 days away.",
-    "weatherNote": "Tallahassee: cloudy, near 44 early, high near 63, with a 34 percent chance of rain; tomorrow looks showery."
+    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 110 days away.",
+    "weatherNote": "Tallahassee: showers and thunderstorms, high near 72, 90 percent chance of rain, and some storms could be severe. Tonight stays stormy with a low around 55."
+  },
+  "surprise": {
+    "kind": "on-this-day",
+    "eyebrow": "On this day \u00b7 December 23, 1958 \u00b7 68 years ago",
+    "title": "Tokyo Tower opened, built partly from salvaged tank steel",
+    "body": "Sixty-eight years ago today, Tokyo Tower opened in Minato, Tokyo, instantly becoming one of the most recognizable silhouettes in anime and Japanese cinema. Architect Tachu Naito modeled its lattice frame on the Eiffel Tower, and Takenaka Corporation crews broke ground in June 1957 with at least 400 workers on site each day. A third of its steel came from scrap metal salvaged from U.S. tanks damaged in the Korean War. At 332.9 meters (1,092 feet), it stood taller than the Eiffel Tower when topped out in October 1958, yet weighed about 4,000 tons, roughly 3,300 tons less, thanks to a slimmer, simpler design. Its signature white and international orange coat is there for aviation safety, and repainting the tower happens every five years and takes a full year to finish. Closer to home, Tallahassee is in for showers and thunderstorms today (high near 73F, 90% rain chance today and 100% tonight, with some storms possibly severe), which will hide tonight's 100% Full Moon at 8:28 PM ET. Sunset is at 5:41 PM ET.",
+    "link": {
+      "label": "Tokyo Tower on Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Tower"
+    },
+    "source": {
+      "label": "Wikipedia (Tokyo Tower), NWS Tallahassee, USNO; photo: Akonnchiroll, CC BY-SA 4.0, via Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg"
+    },
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg"
   },
   "bills": {
     "asOf": "2026-12-23",
@@ -119,20 +134,5 @@
       }
     ],
     "newThisWeek": []
-  },
-  "surprise": {
-    "kind": "on-this-day",
-    "eyebrow": "On this day \u00b7 December 23, 1958 \u00b7 68 years ago",
-    "title": "Tokyo Tower opened, built partly from salvaged tank steel",
-    "body": "Sixty-eight years ago today, Tokyo Tower opened in Minato, Tokyo, instantly becoming one of the most recognizable silhouettes in anime and Japanese cinema. Architect Tachu Naito modeled its lattice frame on the Eiffel Tower, and Takenaka Corporation crews broke ground in June 1957 with at least 400 workers on site each day. A third of its steel came from scrap metal salvaged from U.S. tanks damaged in the Korean War. At 332.9 meters (1,092 feet), it stood taller than the Eiffel Tower when topped out in October 1958, yet weighed about 4,000 tons, roughly 3,300 tons less, thanks to a slimmer, simpler design. Its signature white and international orange coat is there for aviation safety, and repainting the tower happens every five years and takes a full year to finish. Closer to home, Tallahassee is in for showers and thunderstorms today (high near 73F, 90% rain chance today and 100% tonight, with some storms possibly severe), which will hide tonight's 100% Full Moon at 8:28 PM ET. Sunset is at 5:41 PM ET.",
-    "link": {
-      "label": "Tokyo Tower on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Tokyo_Tower"
-    },
-    "source": {
-      "label": "Wikipedia (Tokyo Tower), NWS Tallahassee, USNO; photo: Akonnchiroll, CC BY-SA 4.0, via Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_2023.jpg"
-    },
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg"
   }
 }
