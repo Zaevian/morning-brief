@@ -1,66 +1,12 @@
 {
   "mode": "week",
   "range": {
-    "start": "2026-12-23",
+    "start": "2026-12-24",
     "end": "2026-12-24",
-    "label": "Wed-Thu, Dec 23-24, 2026"
+    "label": "Thu, Dec 24, 2026"
   },
-  "updatedNote": "Refreshed Wednesday morning for Christmas Eve week: live holiday music at JoEllen's, the final two days of LeMoyne Arts' Holiday Show, and free nightly lights at Dorothy B. Oven Park.",
+  "updatedNote": "Refreshed Thursday morning for Christmas Eve: closing hours at LeMoyne Arts, free holiday lights at Oven Park and Havana, and late-night cover-free karaoke at 926.",
   "events": [
-    {
-      "id": "wed-lemoyne-holiday-show-2026-12-23",
-      "title": "LeMoyne Arts: 63rd Annual Holiday Show - Gingerbread Dreams",
-      "day": "Wed",
-      "date": "2026-12-23",
-      "venue": "LeMoyne Arts, 125 N Gadsden St",
-      "neighborhood": "Downtown",
-      "startTime": "11:00 AM",
-      "hook": "Festive regional artist marketplace and inaugural gingerbread exhibit, open 11 AM to 6 PM today. $5 non-members, free for members.",
-      "url": "https://visittallahassee.com/events/lemoyne-arts-63rd-annual-holiday-show-gingerbread-dreams/",
-      "imageUrl": "https://visittallahassee.com/wp-content/uploads/2026/10/event-featured-lemoyne-arts-63rd-annual-holiday-show-gingerbread-dreams-1791836312-1244x700-1.jpe",
-      "tags": [
-        "art",
-        "holiday",
-        "market"
-      ],
-      "sample": false
-    },
-    {
-      "id": "wed-aaron-and-friends-christmas-2026-12-23",
-      "title": "Christmas With Aaron & Friends Tallahassee",
-      "day": "Wed",
-      "date": "2026-12-23",
-      "venue": "JoEllen's, 300 S Duval St",
-      "neighborhood": "Downtown",
-      "startTime": "6:00 PM",
-      "hook": "Two live holiday dinner-and-music sets downtown with a full band reimagining seasonal classics. Tickets around $31.",
-      "url": "https://www.eventbrite.com/e/christmas-with-aaron-friends-tallahassee-2-shows-see-tickets-tickets-2005497648453",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198810649%2F183837920000%2F1%2Foriginal.20261128-001758?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=1%2C87%2C1545%2C772&s=d3fa0efeccb0c425ae14a3c4df7e574b",
-      "tags": [
-        "live music",
-        "holiday",
-        "food"
-      ],
-      "sample": false
-    },
-    {
-      "id": "wed-dorothy-b-oven-park-lights-2026-12-23",
-      "title": "Holiday Light Display at Dorothy B. Oven Park",
-      "day": "Wed",
-      "date": "2026-12-23",
-      "venue": "Dorothy B. Oven Park, 3205 Thomasville Rd",
-      "neighborhood": "Northeast Tallahassee",
-      "startTime": "6:00 PM",
-      "hook": "Free nightly walk or drive through 150,000 twinkling park lights, open 6 to 10 PM weather permitting.",
-      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
-      "imageUrl": "https://www.talgov.com/uploads/public/images/parks/centers/oven-6.jpg",
-      "tags": [
-        "holiday",
-        "outdoors",
-        "free"
-      ],
-      "sample": false
-    },
     {
       "id": "thu-lemoyne-holiday-show-closing-2026-12-24",
       "title": "LeMoyne Arts Holiday Show: Closing Day",
@@ -69,7 +15,7 @@
       "venue": "LeMoyne Arts, 125 N Gadsden St",
       "neighborhood": "Downtown",
       "startTime": "11:00 AM",
-      "hook": "Final Christmas Eve hours (11 AM to 2 PM) for the Gingerbread Dreams show and last-minute local art gifts. $5 non-members.",
+      "hook": "Final Christmas Eve hours (11 AM to 2 PM) for the Gingerbread Dreams show and last-minute local art gifts. $5 non-members, free for members.",
       "url": "https://www.lemoyne.org/holidayshow",
       "imageUrl": "https://visittallahassee.com/wp-content/uploads/2026/10/event-featured-lemoyne-arts-63rd-annual-holiday-show-gingerbread-dreams-1791836312-1244x700-1.jpe",
       "tags": [
@@ -87,12 +33,48 @@
       "venue": "Dorothy B. Oven Park, 3205 Thomasville Rd",
       "neighborhood": "Northeast Tallahassee",
       "startTime": "6:00 PM",
-      "hook": "Free holiday light display stays glowing on Christmas Eve from 6 to 10 PM, weather permitting.",
+      "hook": "Free holiday light display stays glowing on Christmas Eve from 6 to 10 PM, weather permitting. Walk the gardens or drive through.",
       "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
       "imageUrl": "https://www.talgov.com/uploads/public/images/parks/centers/oven-6.jpg",
       "tags": [
         "holiday",
         "outdoors",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "thu-allison-christmas-spectacular-2026-12-24",
+      "title": "The Allison Christmas Spectacular",
+      "day": "Thu",
+      "date": "2026-12-24",
+      "venue": "Havana Christmas Tree Farm, 2867 Florida Georgia Hwy",
+      "neighborhood": "Havana (north of Tallahassee)",
+      "startTime": "6:00 PM",
+      "hook": "Drive through 1.3 million lights synced to 102.1 FM from 6 to 10 PM on Christmas Eve, just up US-27.",
+      "url": "https://www.allisonchristmasspectacular.com/",
+      "imageUrl": "https://www.allisonchristmasspectacular.com/uploads/1/0/7/0/107060927/website-2026-3_orig.png",
+      "tags": [
+        "holiday",
+        "lights",
+        "drive-through"
+      ],
+      "sample": false
+    },
+    {
+      "id": "thu-926-christmas-eve-karaoke-2026-12-24",
+      "title": "Christmas Eve Karaoke at 926 Bar & Grill",
+      "day": "Thu",
+      "date": "2026-12-24",
+      "venue": "926 Bar & Grill, 926 W Tharpe St",
+      "neighborhood": "Midtown / West Tharpe",
+      "startTime": "9:00 PM",
+      "hook": "Cover-free open karaoke from 9 PM to 1 AM for anyone looking for cold drinks and a lively Christmas Eve crowd.",
+      "url": "https://www.926bar.com/events",
+      "imageUrl": "https://www.926bar.com/images/weblogo-lite.png",
+      "tags": [
+        "karaoke",
+        "nightlife",
         "free"
       ],
       "sample": false

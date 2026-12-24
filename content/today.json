@@ -1,9 +1,9 @@
 {
-  "greeting": "Good morning, Zae. Showers and thunderstorms are likely in Tallahassee today, with a high near 72, and your next sailing is the Carnival Paradise on April 12.",
-  "date": "2026-12-23",
-  "dateDisplay": "Wednesday, December 23, 2026",
+  "greeting": "Good morning, Zae. It is Christmas Eve, rain is likely in Tallahassee today with a high near 58 that falls into the 40s this afternoon, and your next sailing is the Carnival Paradise on April 12.",
+  "date": "2026-12-24",
+  "dateDisplay": "Thursday, December 24, 2026",
   "calendar": {
-    "note": "No fixed meetings on your calendar today, so your 10/10 supplement schedule is the only timing to keep.",
+    "note": "No fixed meetings on your calendar today, so your 10/10 supplement schedule is the only timing to keep on Christmas Eve.",
     "events": [
       {
         "time": "8:00 AM",
@@ -24,8 +24,8 @@
     "body": "Three Grad Arena drafts remain open and unmerged: #54, which hardens the booking confirmation emails against abuse, #55, which stops serving the unused full-resolution slideshow originals publicly, and #56, the Next.js security patch. Nothing ships until you say yes. A+ Academy development remains stopped until you say otherwise."
   },
   "tip": {
-    "title": "Car loan payment is due today",
-    "body": "Your $289.31 Addition Financial car loan payment is due today, Wednesday, Dec 23. The $83.84 Upgrade loan and $9.99 Google One charge follow on X Money this Saturday, Dec 26. Showers and thunderstorms are likely in Tallahassee today and tonight, and some storms could be severe, so keep an umbrella close and watch the sky if you head out."
+    "title": "Dress for a wet, cooling Christmas Eve",
+    "body": "Rain is likely in Tallahassee today, with a high near 58 falling to around 42 in the afternoon and a low around 29 tonight, so a jacket and something waterproof will help if you head out. Christmas Day turns sunny, with a high near 49. On Saturday, Dec 26, the $83.84 Upgrade loan and the $9.99 Google One charge are due on X Money."
   },
   "cruise": {
     "name": "Carnival Paradise",
@@ -40,38 +40,28 @@
   "siteStats": {
     "label": "Grad Arena 850",
     "source": "Vercel Analytics",
-    "asOf": "2026-12-23T06:55:00-05:00",
+    "asOf": "2026-12-24T06:56:00-05:00",
     "views": {
       "last24h": 2,
-      "last7d": 21
+      "last7d": 18
     },
     "topPages": [
       {
         "path": "/",
-        "views": 16,
+        "views": 17,
         "label": "Home"
       },
       {
         "path": "/booking",
-        "views": 3,
+        "views": 1,
         "label": "Booking"
-      },
-      {
-        "path": "/famu-graduation-photographer",
-        "views": 1,
-        "label": "FAMU graduation photographer"
-      },
-      {
-        "path": "/fsu-graduation-photographer",
-        "views": 1,
-        "label": "FSU graduation photographer"
       }
     ],
     "note": "Top pages cover the last 7 days. Automated sitemap probes are left out of these counts."
   },
   "extras": {
-    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 110 days away.",
-    "weatherNote": "Tallahassee: showers and thunderstorms, high near 72, 90 percent chance of rain, and some storms could be severe. Tonight stays stormy with a low around 55."
+    "cruiseNote": "Your next sailing is the Carnival Paradise from Tampa, April 12 to 17, 2027, 109 days away.",
+    "weatherNote": "Tallahassee: rain likely today, high near 58 falling to around 42 in the afternoon. Tonight a low around 29. Christmas Day is sunny, with a high near 49."
   },
   "surprise": {
     "kind": "on-this-day",
