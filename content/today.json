@@ -64,19 +64,18 @@
     "weatherNote": "Tallahassee: rain likely today, high near 58 falling to around 42 in the afternoon. Tonight a low around 29. Christmas Day is sunny, with a high near 49."
   },
   "surprise": {
-    "kind": "on-this-day",
-    "eyebrow": "On this day · December 24, 1968 · 58 years ago",
-    "title": "Apollo 8 captured Earthrise on an unscheduled roll of color film",
-    "body": "Fifty-eight years ago today, at 11:39 AM EST on Christmas Eve 1968, astronaut William Anders looked out the Apollo 8 window during the first crewed orbit of the Moon and shouted for color film. Mission commander Frank Borman joked not to take it because the shot was not on the schedule, yet Anders loaded a 70 mm magazine of custom Kodak Ektachrome into his modified Hasselblad 500 EL with a 250 mm lens and sighting ring, firing at 1/250 s and f/11. Nature photographer Galen Rowell later called Earthrise the most influential environmental photograph ever taken, proof that the best frame of a shoot is often the one you never planned. Back in Tallahassee, Christmas Eve brings rain (100% chance) with a high near 58F falling to around 42F this afternoon, sunset at 5:42 PM ET, and clearing skies tonight down to 29F.",
+    "kind": "golden-hour",
+    "eyebrow": "Golden hour · Christmas Day · Tallahassee",
+    "title": "Crisp post-front winter light from 5:07 to 5:43 PM ET",
+    "body": "After yesterday's Christmas Eve rain, dry north air clears Tallahassee completely today with 0% rain chance, a sunny afternoon high near 48F, and a gentle 5 mph north breeze. Golden hour runs from 5:07 to 5:43 PM ET as the sun drops along its low winter track at 243 degrees WSW, followed by blue hour from 5:59 to 6:09 PM ET when civil twilight ends. Temperatures sit near 46F at 5 PM and 43F at 6 PM, so it is a quick, jacket-weather window for sharp Grad Arena test frames or reflections at Lake Ella or Cascades Park. After dark, a 96% waning gibbous moon rises at 7:46 PM ET into a calm, clear 36 to 40F sky.",
     "link": {
-      "label": "Earthrise on Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Earthrise"
+      "label": "Tallahassee NWS Hourly Forecast",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=30.4383&lon=-84.2807"
     },
     "source": {
-      "label": "Wikipedia (Earthrise), NWS Tallahassee, sunrise-sunset.org; photo: Bill Anders / NASA, Public Domain, via Wikimedia Commons",
-      "url": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg"
-    },
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg"
+      "label": "NWS Tallahassee, USNO, and sunrise-sunset.org",
+      "url": "https://sunrise-sunset.org/us/tallahassee-fl"
+    }
   },
   "bills": {
     "asOf": "2026-12-25",
