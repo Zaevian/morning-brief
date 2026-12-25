@@ -79,7 +79,7 @@
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg"
   },
   "bills": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-25",
     "next7Days": [
       {
         "date": "2026-12-26",
@@ -104,6 +104,12 @@
         "name": "Straight Talk",
         "amount": 48.79,
         "account": "X Money"
+      },
+      {
+        "date": "2026-12-31",
+        "name": "Line of credit (Addition)",
+        "amount": 35.00,
+        "account": "Addition Financial"
       }
     ],
     "monthEndByAccount": [
