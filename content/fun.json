@@ -1,39 +1,40 @@
 {
-  "mode": "week",
+  "mode": "weekend",
   "range": {
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "label": "Thu, Dec 24, 2026"
+    "start": "2026-12-25",
+    "end": "2026-12-27",
+    "label": "Fri-Sun, Dec 25-27, 2026"
   },
-  "updatedNote": "Refreshed Thursday morning for Christmas Eve: closing hours at LeMoyne Arts, free holiday lights at Oven Park and Havana, and late-night cover-free karaoke at 926.",
+  "updatedNote": "Refreshed Friday morning for Christmas weekend (combining Diablo's scout and Chika's picks): a Fort Braden trail hike, free holiday lights (102.1 FM verified for Allison), and DJ DEMP tonight; Soul Veg, a Nic Cage marathon, live music, Kwanzaa, an outdoor movie, and R&B nightlife Saturday; plus live music, drag brunch, and the Tallahassee Museum wildlife trail Sunday.",
   "events": [
     {
-      "id": "thu-lemoyne-holiday-show-closing-2026-12-24",
-      "title": "LeMoyne Arts Holiday Show: Closing Day",
-      "day": "Thu",
-      "date": "2026-12-24",
-      "venue": "LeMoyne Arts, 125 N Gadsden St",
-      "neighborhood": "Downtown",
-      "startTime": "11:00 AM",
-      "hook": "Final Christmas Eve hours (11 AM to 2 PM) for the Gingerbread Dreams show and last-minute local art gifts. $5 non-members, free for members.",
-      "url": "https://www.lemoyne.org/holidayshow",
-      "imageUrl": "https://visittallahassee.com/wp-content/uploads/2026/10/event-featured-lemoyne-arts-63rd-annual-holiday-show-gingerbread-dreams-1791836312-1244x700-1.jpe",
+      "id": "fri-fort-braden-christmas-hike-2026-12-25",
+      "title": "Christmas Day Hike (Apalachee Chapter, Florida Trail Association)",
+      "day": "Fri",
+      "date": "2026-12-25",
+      "venue": "Fort Braden Trails, Blountstown Hwy (SR 20)",
+      "neighborhood": "West Tallahassee",
+      "startTime": "10:15 AM",
+      "hook": "Leisurely ~6-mile Christmas morning trail hike through the woods to Lake Talquin ($2 day pass; RSVP online, no dogs). Runs 10:15 AM to 1:15 PM.",
+      "url": "https://www.meetup.com/apalachee-florida-trail-hiking/events/317690836/",
+      "imageUrl": "https://secure.meetupstatic.com/photos/event/c/8/e/9/600_537411433.jpeg",
       "tags": [
-        "art",
-        "holiday",
-        "last chance"
+        "outdoors",
+        "hiking",
+        "trails",
+        "holiday"
       ],
       "sample": false
     },
     {
-      "id": "thu-dorothy-b-oven-park-lights-2026-12-24",
-      "title": "Christmas Eve Lights at Dorothy B. Oven Park",
-      "day": "Thu",
-      "date": "2026-12-24",
+      "id": "fri-dorothy-b-oven-park-lights-2026-12-25",
+      "title": "Holiday Light Display at Dorothy B. Oven Park",
+      "day": "Fri",
+      "date": "2026-12-25",
       "venue": "Dorothy B. Oven Park, 3205 Thomasville Rd",
       "neighborhood": "Northeast Tallahassee",
       "startTime": "6:00 PM",
-      "hook": "Free holiday light display stays glowing on Christmas Eve from 6 to 10 PM, weather permitting. Walk the gardens or drive through.",
+      "hook": "Free walk-through or drive-through holiday lights nightly through Jan 1, weather permitting (6 to 10 PM weekdays, 5:30 to 11 PM weekends).",
       "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
       "imageUrl": "https://www.talgov.com/uploads/public/images/parks/centers/oven-6.jpg",
       "tags": [
@@ -44,38 +45,240 @@
       "sample": false
     },
     {
-      "id": "thu-allison-christmas-spectacular-2026-12-24",
+      "id": "fri-allison-christmas-spectacular-2026-12-25",
       "title": "The Allison Christmas Spectacular",
-      "day": "Thu",
-      "date": "2026-12-24",
+      "day": "Fri",
+      "date": "2026-12-25",
       "venue": "Havana Christmas Tree Farm, 2867 Florida Georgia Hwy",
       "neighborhood": "Havana (north of Tallahassee)",
       "startTime": "6:00 PM",
-      "hook": "Drive through 1.3 million lights synced to 102.1 FM from 6 to 10 PM on Christmas Eve, just up US-27.",
-      "url": "https://www.allisonchristmasspectacular.com/",
+      "hook": "Free drive-through show with 1.3 million lights synced to 102.1 FM, running nightly from 6 to 10 PM rain or shine through Jan 1.",
+      "url": "https://www.allisonchristmasspectacular.com/schedule.html",
       "imageUrl": "https://www.allisonchristmasspectacular.com/uploads/1/0/7/0/107060927/website-2026-3_orig.png",
       "tags": [
         "holiday",
         "lights",
-        "drive-through"
+        "free"
       ],
       "sample": false
     },
     {
-      "id": "thu-926-christmas-eve-karaoke-2026-12-24",
-      "title": "Christmas Eve Karaoke at 926 Bar & Grill",
-      "day": "Thu",
-      "date": "2026-12-24",
+      "id": "fri-dj-demp-moon-christmas-2026-12-25",
+      "title": "How The Moon Stole Christmas (Hosted by DJ DEMP)",
+      "day": "Fri",
+      "date": "2026-12-25",
+      "venue": "The Moon, 1105 E Lafayette St",
+      "neighborhood": "East Tallahassee",
+      "startTime": "10:00 PM",
+      "hook": "Christmas night party at The Moon hosted by DJ DEMP (general admission starts at $10).",
+      "url": "https://www.moonevents.com/events/detail/how-the-moon-stole-christmas-1727313",
+      "imageUrl": "https://www.moonevents.com/assets/img/HTMSC-564x564-1e369af146.png",
+      "tags": [
+        "nightlife",
+        "DJ",
+        "party",
+        "holiday"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-soul-veg-fuzzy-pineapple-2026-12-26",
+      "title": "Soul Veg Pop-Up & Shop at The Fuzzy Pineapple (+ FREE Dessert!)",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "The Fuzzy Pineapple, 1205 S Adams St",
+      "neighborhood": "Southside / Railroad Square",
+      "startTime": "12:00 PM",
+      "hook": "Soul Veg food pop-up and local shopping in the Fuzzy Pineapple parking lot from 12 to 5 PM, plus a free dessert.",
+      "url": "https://happeningnext.com/event/soul-veg-pop-up-andamp-shop-at-the-fuzzy-pineapple-free-dessert-eid3a0ehx88bi",
+      "imageUrl": "https://cdn.happeningnext.com/events7/banners/d51432f0da5f5619b08960004985f011d890c234a67b3543ffa52d3836b7ebb0-rimg-w960-h355-dcf8e8d8-gmir?v=1798026104",
+      "tags": [
+        "food",
+        "pop-up",
+        "local",
+        "shopping"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-nic-cage-marathon-cap-city-2026-12-26",
+      "title": "Ol' Saint Nic Cage Mystery Movie Marathon",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "Cap City Video Lounge, 2122 W Pensacola St",
+      "neighborhood": "West Pensacola / FSU Area",
+      "startTime": "2:30 PM",
+      "hook": "All-day mystery Nicolas Cage marathon at Tallahassee's indie video lounge since Nic-Vember took 2026 off.",
+      "url": "https://allevents.in/tallahassee/ol-saint-nic-cage-mystery-movie-marathon/200031198543311",
+      "imageUrl": "https://cdn-az.allevents.in/events7/banners/6845873944a610b824b5361b731a3aef9d464ea7d2e8d72cd629965c93bb8139-rimg-w630-h630-dc282838-gmir?v=1796289251",
+      "tags": [
+        "movies",
+        "indie",
+        "DIY"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-amicus-brewing-tallytrad-2026-12-26",
+      "title": "TallyTrad Live at Amicus Brewing Ventures",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "Amicus Brewing Ventures, 717 S Gadsden St",
+      "neighborhood": "Downtown / Gaines Street",
+      "startTime": "3:00 PM",
+      "hook": "Afternoon live music from TallyTrad on the outdoor stage from 3 to 5 PM with local craft beer on tap.",
+      "url": "https://musiclocal.org/events/tallytrad-at-amicus-brewing-ventures-2026-12-26-im57gk",
+      "imageUrl": "https://media.prod.musiclocal.org/v1/QN3A6miSQIZj5db-cBh5TNlr710j1A3saTyjNPH6sXI/crop/dmVudWVzLzAzMmRlMjI2LWQxYTQtNGY5ZS04MjY4LTU2ZDZhYzAxZTRiOC5qcGVn?w=1200&h=630&y=0",
+      "tags": [
+        "live music",
+        "brewery",
+        "outdoors"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-feather-oaks-double-play-2026-12-26",
+      "title": "Live Music & Farmers Market at The Hub at Feather Oaks",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "The Hub at Feather Oaks, 6500 Miccosukee Rd",
+      "neighborhood": "Northeast Tallahassee",
+      "startTime": "3:00 PM",
+      "hook": "Browse the farmers market from 3 to 6 PM, catch Double Play live on stage at 4 PM, and grab food from Rustic Grub.",
+      "url": "https://www.thehubatfeatheroaks.com/event-details/live-music-ben-baggett",
+      "imageUrl": "https://static.wixstatic.com/media/f3138a_a1af9cfd2d614ffb957a351ce306eef3~mv2.png/v1/fill/w_1080,h_1080,al_c/f3138a_a1af9cfd2d614ffb957a351ce306eef3~mv2.png",
+      "tags": [
+        "live music",
+        "farmers market",
+        "food"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-kwanzaa-halisiafrica-2026-12-26",
+      "title": "7th Annual Kwanzaa at HalisiAfrica",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "Halisi Africa, 625-16 Railroad Square",
+      "neighborhood": "Railroad Square",
+      "startTime": "6:00 PM",
+      "hook": "7th annual Kwanzaa celebration in Railroad Square.",
+      "url": "https://happeningnext.com/event/7th-annual-kwanzaa-at-halisiafrica-eid3a0e6t6skc",
+      "imageUrl": "https://cdn.happeningnext.com/events5/banners/c146ce309f3b6baad66508ad96fbb3924758d28f1b9bdf9ca616f5033568a37c-rimg-w1024-h1536-dcf8d8a8-gmir?v=1792423847",
+      "tags": [
+        "culture",
+        "community",
+        "Railroad Square",
+        "holiday"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-dog-haus-holiday-movie-night-2026-12-26",
+      "title": "Holiday Movie Night: The Holiday",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "The Dog Haus, 495 S Blair Stone Rd",
+      "neighborhood": "East Tallahassee",
+      "startTime": "6:30 PM",
+      "hook": "Outdoor beer garden screening of The Holiday from 6:30 to 8:30 PM. Free for people ($12 day pass for dogs).",
+      "url": "https://doghaustlh.com/events/movie-night-4/",
+      "imageUrl": "https://doghaustlh.com/wp-content/uploads/2026/12/images-2.jpg",
+      "tags": [
+        "movie",
+        "beer garden",
+        "free"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-trap-rb-bingo-christmas-2026-12-26",
+      "title": "Trap & R&B Bingo: The Christmas Edition",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "Jackson Masonic Lodge No. 1, 2818 Apalachee Pkwy",
+      "neighborhood": "East Tallahassee",
+      "startTime": "8:00 PM",
+      "hook": "21+ Christmas weekend music bingo party from 8 PM to midnight hosted by 850 Records.",
+      "url": "https://www.eventbrite.com/e/trap-rb-bingo-tallahassee-the-christmas-edition-tickets-2005741116673",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199039761%2F734862931543%2F1%2Foriginal.20261202-043718?w=940&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C1445%2C2480%2C1240&s=612f1498582eb0af5727490d54e8ac8d",
+      "tags": [
+        "r&b",
+        "nightlife",
+        "21+"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-all-black-rnb-night-tezz-2026-12-26",
+      "title": "All Black R.N.B Night at Signature Lounge",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "Signature Lounge, 242 E Orange Ave",
+      "neighborhood": "Southside",
+      "startTime": "9:00 PM",
+      "hook": "Late-night all-black attire R&B party running from 9 PM to 1 AM at Signature Lounge.",
+      "url": "https://www.eventbrite.com/e/all-black-rnb-night-tezz-tickets-2005597024690",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198869635%2F280125512855%2F1%2Foriginal.20261129-191059?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2da16d87ba2e6ac0ca79814f9b525232",
+      "tags": [
+        "r&b",
+        "nightlife",
+        "music"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-john-stringer-unity-2026-12-27",
+      "title": "John Stringer: Live Music & Message",
+      "day": "Sun",
+      "date": "2026-12-27",
+      "venue": "Unity of Tallahassee, 2850 Unity Ln",
+      "neighborhood": "Northwest Tallahassee",
+      "startTime": "11:00 AM",
+      "hook": "Billboard-charting singer-songwriter John Stringer shares live music and a Sunday morning message at Unity of Tallahassee.",
+      "url": "https://allevents.in/tallahassee/john-stringer-shares-music-and-message-at-unity-of-tallahassee/200031104353055",
+      "imageUrl": "https://cdn-az.allevents.in/events10/banners/fd779668608b9c568096b72f697269c42b6d17226311fe74efaa505278377796-rimg-w960-h540-dc081828-gmir?v=1795423675",
+      "tags": [
+        "live music",
+        "free",
+        "sunday"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-926-drag-brunch-2026-12-27",
+      "title": "Drag Brunch @ 926 — Victor Huzzah Late but Great Gay Christmas Brunch",
+      "day": "Sun",
+      "date": "2026-12-27",
       "venue": "926 Bar & Grill, 926 W Tharpe St",
       "neighborhood": "Midtown / West Tharpe",
-      "startTime": "9:00 PM",
-      "hook": "Cover-free open karaoke from 9 PM to 1 AM for anyone looking for cold drinks and a lively Christmas Eve crowd.",
-      "url": "https://www.926bar.com/events",
-      "imageUrl": "https://www.926bar.com/images/weblogo-lite.png",
+      "startTime": "11:00 AM",
+      "hook": "Sunday drag brunch with food, mimosas, and a post-Christmas show.",
+      "url": "https://allevents.in/tallahassee/drag-brunch-926-victor-huzzah-late-but-great-gay-christmas-brunch/200031213311852",
+      "imageUrl": "https://cdn-az.allevents.in/events7/banners/4a73ea9ed4ebec116ec5c21a072f04fd58c0efe5ec5ca5b97a2bc087c0869975-rimg-w1080-h1350-dcb80808-gmir?v=1797752019",
       "tags": [
-        "karaoke",
-        "nightlife",
-        "free"
+        "brunch",
+        "drag",
+        "live show",
+        "food"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-tallahassee-museum-zoo-day-2026-12-27",
+      "title": "Visit the Zoo Day at Tallahassee Museum",
+      "day": "Sun",
+      "date": "2026-12-27",
+      "venue": "Tallahassee Museum, 3945 Museum Dr",
+      "neighborhood": "Southwest Tallahassee",
+      "startTime": "11:00 AM",
+      "hook": "Walk the outdoor wildlife trail from 11 AM to 5 PM to spot native Florida animals on Visit the Zoo Day. Free parking, regular admission applies.",
+      "url": "https://tallahasseemuseum.org/visit/",
+      "imageUrl": "https://tallahasseemuseum.org/wp-content/uploads/2024/06/alligator-1-1-e1724771198438-1024x465.jpg",
+      "tags": [
+        "outdoors",
+        "wildlife",
+        "museum"
       ],
       "sample": false
     }
