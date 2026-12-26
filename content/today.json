@@ -64,18 +64,19 @@
     "weatherNote": "Tallahassee: patchy frost before 9 AM, then sunny, high near 47. Tonight clear, widespread frost, low around 28."
   },
   "surprise": {
-    "kind": "golden-hour",
-    "eyebrow": "Golden hour · Christmas Day · Tallahassee",
-    "title": "Crisp post-front winter light from 5:07 to 5:43 PM ET",
-    "body": "After yesterday's Christmas Eve rain, dry north air clears Tallahassee completely today with 0% rain chance, a sunny afternoon high near 48F, and a gentle 5 mph north breeze. Golden hour runs from 5:07 to 5:43 PM ET as the sun drops along its low winter track at 243 degrees WSW, followed by blue hour from 5:59 to 6:09 PM ET when civil twilight ends. Temperatures sit near 46F at 5 PM and 43F at 6 PM, so it is a quick, jacket-weather window for sharp Grad Arena test frames or reflections at Lake Ella or Cascades Park. After dark, a 96% waning gibbous moon rises at 7:46 PM ET into a calm, clear 36 to 40F sky.",
+    "kind": "show",
+    "eyebrow": "Tonight in Tallahassee · Free holiday lights",
+    "title": "Dorothy B. Oven Park's free garden light display",
+    "body": "More than six acres of camellias, azaleas, palms, and a 1930s manor house on Thomasville Road are lit up every night through New Year's Day, completely free. The property started as part of the 1824 Lafayette Land Grant awarded by Congress to General Marquis de Lafayette, and Will J. Oven, Jr. donated the estate to the City of Tallahassee in 1985 on the condition that it stay a public park preserving the grounds. Weekend hours run from 5:30 to 11:00 PM at 3205 Thomasville Road, which leaves plenty of room for an evening stroll after 8 PM. NWS Tallahassee calls for a sunny day near 57F and a mostly cloudy, dry evening before any slight rain chance arrives after 4 AM (overnight low around 40F, light wind). It is an easy, zero-cost spot to test wide-aperture night bokeh among the garden lights or scout a spring portrait backdrop.",
     "link": {
-      "label": "Tallahassee NWS Hourly Forecast",
-      "url": "https://forecast.weather.gov/MapClick.php?lat=30.4383&lon=-84.2807"
+      "label": "Event details on Visit Tallahassee",
+      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/"
     },
     "source": {
-      "label": "NWS Tallahassee, USNO, and sunrise-sunset.org",
-      "url": "https://sunrise-sunset.org/us/tallahassee-fl"
-    }
+      "label": "Visit Tallahassee, City of Tallahassee Parks (Talgov), NWS Tallahassee; photo: City of Tallahassee",
+      "url": "https://www.talgov.com/parks/centers-oven"
+    },
+    "imageUrl": "https://www.talgov.com/uploads/public/images/parks/centers/oven-6.jpg"
   },
   "bills": {
     "asOf": "2026-12-26",
