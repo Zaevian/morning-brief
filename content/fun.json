@@ -1,86 +1,12 @@
 {
   "mode": "weekend",
   "range": {
-    "start": "2026-12-25",
+    "start": "2026-12-26",
     "end": "2026-12-27",
-    "label": "Fri-Sun, Dec 25-27, 2026"
+    "label": "Sat-Sun, Dec 26-27, 2026"
   },
-  "updatedNote": "Refreshed Friday morning for Christmas weekend (combining Diablo's scout and Chika's picks): a Fort Braden trail hike, free holiday lights (102.1 FM verified for Allison), and DJ DEMP tonight; Soul Veg, a Nic Cage marathon, live music, Kwanzaa, an outdoor movie, and R&B nightlife Saturday; plus live music, drag brunch, and the Tallahassee Museum wildlife trail Sunday.",
+  "updatedNote": "Refreshed Saturday morning for the rest of Christmas weekend: Soul Veg, a Nic Cage movie marathon, live music, free Oven Park holiday lights, Kwanzaa at Railroad Square, an outdoor screening of The Holiday, and R&B nightlife today; plus live music at Unity and Feather Oaks, Drag Brunch at 926, Tallahassee Museum's wildlife trail, and the Allison drive-through light show Sunday.",
   "events": [
-    {
-      "id": "fri-fort-braden-christmas-hike-2026-12-25",
-      "title": "Christmas Day Hike (Apalachee Chapter, Florida Trail Association)",
-      "day": "Fri",
-      "date": "2026-12-25",
-      "venue": "Fort Braden Trails, Blountstown Hwy (SR 20)",
-      "neighborhood": "West Tallahassee",
-      "startTime": "10:15 AM",
-      "hook": "Leisurely ~6-mile Christmas morning trail hike through the woods to Lake Talquin ($2 day pass; RSVP online, no dogs). Runs 10:15 AM to 1:15 PM.",
-      "url": "https://www.meetup.com/apalachee-florida-trail-hiking/events/317690836/",
-      "imageUrl": "https://secure.meetupstatic.com/photos/event/c/8/e/9/600_537411433.jpeg",
-      "tags": [
-        "outdoors",
-        "hiking",
-        "trails",
-        "holiday"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-dorothy-b-oven-park-lights-2026-12-25",
-      "title": "Holiday Light Display at Dorothy B. Oven Park",
-      "day": "Fri",
-      "date": "2026-12-25",
-      "venue": "Dorothy B. Oven Park, 3205 Thomasville Rd",
-      "neighborhood": "Northeast Tallahassee",
-      "startTime": "6:00 PM",
-      "hook": "Free walk-through or drive-through holiday lights nightly through Jan 1, weather permitting (6 to 10 PM weekdays, 5:30 to 11 PM weekends).",
-      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
-      "imageUrl": "https://www.talgov.com/uploads/public/images/parks/centers/oven-6.jpg",
-      "tags": [
-        "holiday",
-        "outdoors",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-allison-christmas-spectacular-2026-12-25",
-      "title": "The Allison Christmas Spectacular",
-      "day": "Fri",
-      "date": "2026-12-25",
-      "venue": "Havana Christmas Tree Farm, 2867 Florida Georgia Hwy",
-      "neighborhood": "Havana (north of Tallahassee)",
-      "startTime": "6:00 PM",
-      "hook": "Free drive-through show with 1.3 million lights synced to 102.1 FM, running nightly from 6 to 10 PM rain or shine through Jan 1.",
-      "url": "https://www.allisonchristmasspectacular.com/schedule.html",
-      "imageUrl": "https://www.allisonchristmasspectacular.com/uploads/1/0/7/0/107060927/website-2026-3_orig.png",
-      "tags": [
-        "holiday",
-        "lights",
-        "free"
-      ],
-      "sample": false
-    },
-    {
-      "id": "fri-dj-demp-moon-christmas-2026-12-25",
-      "title": "How The Moon Stole Christmas (Hosted by DJ DEMP)",
-      "day": "Fri",
-      "date": "2026-12-25",
-      "venue": "The Moon, 1105 E Lafayette St",
-      "neighborhood": "East Tallahassee",
-      "startTime": "10:00 PM",
-      "hook": "Christmas night party at The Moon hosted by DJ DEMP (general admission starts at $10).",
-      "url": "https://www.moonevents.com/events/detail/how-the-moon-stole-christmas-1727313",
-      "imageUrl": "https://www.moonevents.com/assets/img/HTMSC-564x564-1e369af146.png",
-      "tags": [
-        "nightlife",
-        "DJ",
-        "party",
-        "holiday"
-      ],
-      "sample": false
-    },
     {
       "id": "sat-soul-veg-fuzzy-pineapple-2026-12-26",
       "title": "Soul Veg Pop-Up & Shop at The Fuzzy Pineapple (+ FREE Dessert!)",
@@ -151,6 +77,24 @@
         "live music",
         "farmers market",
         "food"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sat-dorothy-b-oven-park-lights-2026-12-26",
+      "title": "Holiday Light Display at Dorothy B. Oven Park",
+      "day": "Sat",
+      "date": "2026-12-26",
+      "venue": "Dorothy B. Oven Park, 3205 Thomasville Rd",
+      "neighborhood": "Northeast Tallahassee",
+      "startTime": "5:30 PM",
+      "hook": "Free nightly holiday light display across the Oven Park gardens, open 5:30 to 11 PM on weekends through New Year's Day.",
+      "url": "https://visittallahassee.com/events/holiday-light-display-at-dorothy-b-oven-park/",
+      "imageUrl": "https://www.talgov.com/uploads/public/images/parks/centers/oven-6.jpg",
+      "tags": [
+        "holiday",
+        "outdoors",
+        "free"
       ],
       "sample": false
     },
@@ -247,7 +191,7 @@
     },
     {
       "id": "sun-926-drag-brunch-2026-12-27",
-      "title": "Drag Brunch @ 926 — Victor Huzzah Late but Great Gay Christmas Brunch",
+      "title": "Drag Brunch @ 926: Victor Huzzah Late but Great Gay Christmas Brunch",
       "day": "Sun",
       "date": "2026-12-27",
       "venue": "926 Bar & Grill, 926 W Tharpe St",
@@ -279,6 +223,42 @@
         "outdoors",
         "wildlife",
         "museum"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-feather-oaks-sunday-funday-2026-12-27",
+      "title": "Sunday Funday & Live Music by Joshua Travis",
+      "day": "Sun",
+      "date": "2026-12-27",
+      "venue": "The Hub at Feather Oaks, 6500 Miccosukee Rd",
+      "neighborhood": "Northeast Tallahassee",
+      "startTime": "3:00 PM",
+      "hook": "Outdoor Sunday Funday with NFL games, food from Rustic Grub, a farmers market, and live music by Joshua Travis from 3 to 6 PM.",
+      "url": "https://www.thehubatfeatheroaks.com/event-details/sunday-funday-live-music-3",
+      "imageUrl": "https://static.wixstatic.com/media/f3138a_e99a5db22f6f4468b5ed912e8f48fd9f~mv2.png/v1/fill/w_1080,h_1080,al_c/f3138a_e99a5db22f6f4468b5ed912e8f48fd9f~mv2.png",
+      "tags": [
+        "live music",
+        "farmers market",
+        "outdoors"
+      ],
+      "sample": false
+    },
+    {
+      "id": "sun-allison-christmas-spectacular-2026-12-27",
+      "title": "The Allison Christmas Spectacular",
+      "day": "Sun",
+      "date": "2026-12-27",
+      "venue": "Havana Christmas Tree Farm, 2867 Florida Georgia Hwy",
+      "neighborhood": "Havana (north of Tallahassee)",
+      "startTime": "6:00 PM",
+      "hook": "Free drive-through synchronized Christmas light show synced to 102.1 FM, running 6 to 10 PM nightly through January 1.",
+      "url": "https://www.allisonchristmasspectacular.com/schedule.html",
+      "imageUrl": "https://www.allisonchristmasspectacular.com/uploads/1/0/7/0/107060927/website-2026-3_orig.png",
+      "tags": [
+        "holiday",
+        "lights",
+        "free"
       ],
       "sample": false
     }
